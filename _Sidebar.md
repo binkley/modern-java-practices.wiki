@@ -11,6 +11,7 @@ of contents for a page, or for a search box on page title.
 ## [[Reusing this project]]
 ## [[Contributing]]
 ## [[You and your project]]
+## [[Commits]]
 ## [[Getting your project started]]
 ## [[The JDK]]
 ## [[Use Gradle or Maven]]
