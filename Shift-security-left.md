@@ -40,8 +40,8 @@ call, so check with your organization or external services**
 
 [DependencyCheck](https://owasp.org/www-project-dependency-check/) is the
 current _best tool_ for JVM projects to verify that your project does not rely
-on external code with known security vulnerabilities ([CVEs](https://cve.mitre.
-org/)) from the NVD.
+on external code with known security vulnerabilities
+([CVEs](https://cve.mitre.org/)) from the NVD.
 That said, DependencyCheck does impact build times.
 It is smart about caching, but will once a day may take time to download 
 data on any new NVD CVEs, and occasionally the site is down for maintenance.
