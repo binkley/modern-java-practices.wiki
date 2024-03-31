@@ -1,4 +1,4 @@
-## Commit
+## Commits
 
 Have you looked at a PR on a project that long, complex, and touched many
 files?
