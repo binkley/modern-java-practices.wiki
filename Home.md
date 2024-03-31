@@ -9,3 +9,22 @@ into separate wiki pages (11k words and counting).
 
 Some hints on leveraging GitHub wikis for code projects:
 https://github.com/binkley/wiki-docs.
+
+---
+
+<a title="Changes">
+<img src="./images/changes.png" alt="Changes"
+align="right" width="20%" height="auto"/>
+</a>
+
+## Recent significant changes
+
+- Batect: Remove support for Batect as the author has archived that project.
+  Please use _Earthly_ for local containerized builds.
+  Advice remains the same: Run your local build in a container for
+  reproducibility, and have CI do the same to exactly repeat your local
+  builds.
+- Gradle: build with Gradle 8.x.
+- Gradle: remove use of `testsets` plugin for integration testing in favor of
+  native Gradle.
+  This is in support of Gradle 8.
