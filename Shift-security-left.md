@@ -1,6 +1,6 @@
 ## Shift security left
 
-* [Find known code security issues](https://find-sec-bugs.github.io/) &mdash; a
+* [Find known bad code patterns](https://find-sec-bugs.github.io/) &mdash; a
   plugin for SpotBugs
 * [DependencyCheck](https://owasp.org/www-project-dependency-check/) &mdash;
   verify your project dependencies against know security issues
