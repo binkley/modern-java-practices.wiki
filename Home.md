@@ -17,8 +17,7 @@ into separate wiki pages (11k words and counting).
 ---
 
 <a title="Changes">
-<img src="./images/changes.png" alt="Changes"
-align="right" width="20%" height="auto"/>
+<img src="changes.png" alt="Changes" align="right" width="20%" height="auto"/>
 </a>
 
 ## Recent significant changes
