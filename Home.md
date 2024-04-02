@@ -7,8 +7,12 @@ This is presently a work in progress as I break up the huge
 [`README.md`](https://github.com/binkley/modern-java-practices/blob/master/README.md)
 into separate wiki pages (11k words and counting).
 
-Some hints on leveraging GitHub wikis for code projects:
-https://github.com/binkley/wiki-docs.
+> [!NOTE]
+> Some hints on leveraging GitHub wikis for code projects:
+> https://github.com/binkley/wiki-docs.
+> This applies not just to _wiki pages_ but also to your `README.md`:
+> you can apply all formatting rules for wikis to your "front door" for your
+> projects.
 
 ---
 
