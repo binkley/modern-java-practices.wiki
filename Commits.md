@@ -16,7 +16,7 @@ For projects I'm on, I want commits like this:
      This is a good discussion with contributors to your project
    - Be sensible for others
      <a href="https://xkcd.com/1296/">
-     <img src="./git_commit.svg" alt="Git Commit" align="center" width="20%" height="auto"/>
+     <img src="./git_commit.png" alt="Git Commit" align="center" width="20%" height="auto"/>
      </a>
 - Be able to easily check the build pipeline for _every_ commit
 
