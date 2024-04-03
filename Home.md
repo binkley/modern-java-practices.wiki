@@ -14,6 +14,56 @@ into separate wiki pages (11k words and counting).
 > you can apply all formatting rules for wikis to your "front door" for your
 > projects.
 
+[_Go and try it!_](#try-it)
+
+---
+
+<a title="Try it">
+<img src="./try.png" alt="Run from a local script"
+align="right" width="20%" height="auto"/>
+</a>
+
+## Try it
+
+You should "kick the tires" and get a feel for what parts of this project
+you'd like to pull into your own projects and builds.
+You run across lots of projects:
+Let's make this one helpful for you.
+
+After cloning or forking this project to your machine, try out the local build
+that makes sense for you:
+
+```shell
+$ ./gradlew build  # Local-only build
+$ earthly +build-with-gradle  # CI build with Earthly
+$ ./mvnw verify  # Local-only build
+$ earthly +build-with-maven  # CI build with Earthly
+```
+
+Notice that you can run the build purely localy, or _in a container_?
+
+I want to convince you that running your builds in a container fixes the "it
+worked on my machine" problem, and show you how to pick up improvements for
+your build that helps you and others be _awesome_.
+
+See what the starter "run" program does:
+
+```shell
+$ ./run-with-gradle.sh
+$ ./run-with-maven.sh
+```
+
+A "starter" program is the simplest of all possible ["smoke
+tests"](https://en.wikipedia.org/wiki/Smoke_testing_(software)), meaning,
+the minimal things _just work_, and when you check other things, maybe smoke
+drifts from your computer as circuits burn out\[\*\].
+
+\[\*\] No, I'm just kidding.
+Amazon or Microsoft or Google cloud would have quite different problems than
+"white smoke" from computers \[\*\*\].
+
+\[\*\*\] Actually, this really happened me in a data center before the cloud.
+
 ---
 
 <a href="https://modernagile.org/" title="Modern Agile">

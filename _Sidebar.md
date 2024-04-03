@@ -5,7 +5,6 @@ count next to it) to navigate to any pages not here, or to navigate the table
 of contents for a page, or for a search box on page title.
 
 ## [[Home]]
-## [[Try it]]
 ## [[Reusing this project]]
 ## [[Contributing]]
 ## [[You and your project]]
