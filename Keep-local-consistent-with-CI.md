@@ -2,7 +2,7 @@
 title="On Pipelines">
 <img src="./pipeline.png" alt="Pipeline consistent from development to
 production"
-align="right" width="20%" height="auto"/>
+align="right" width="30%" height="auto"/>
 </a>
 
 ## Keep local consistent with CI
