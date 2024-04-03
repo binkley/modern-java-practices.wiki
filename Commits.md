@@ -22,5 +22,7 @@ For projects I'm on, I want commits like this:
 
 ### Tips
 
-* For command-line commits, out-of-the-box `vim` does very well, and colorizes
-  for you when you break recommendations.
+* For command-line commits, out-of-the-box `vim` does very well when opened
+  with a simple `git commit`.
+  When in "visual" (full terminal) mode, `vim` colorizes for you when you
+  break recommendations on formatting for a commit message.
