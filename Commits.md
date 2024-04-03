@@ -14,7 +14,7 @@ For projects I'm on, I want commits like this:
      See the [official Git
      documentation](https://git-scm.com/docs/git-commit#_discussion).
      This is a good discussion with contributors to your project
-   - Be sensible for others
+   - Be sensible for others<br>
      <a href="https://xkcd.com/1296/">
      <img src="./git_commit.png" alt="Git Commit" align="center" width="20%" height="auto"/>
      </a>
