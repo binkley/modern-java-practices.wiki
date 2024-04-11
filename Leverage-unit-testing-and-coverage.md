@@ -96,13 +96,15 @@ Current limitations:
       for checking STDOUT and STDERR, program exits, and use of system
       properties (_eg_, validate logging), also a dependency for the sample
       projects.
-      > [!NOTE] Tese are generally not parallelizable tests as they alter the
-      > state of the JVM.
-      > Another is the [JUnit Pioneer](https://junit-pioneer.org/) extension
-      > pack.
-      > If you need these, be cautious about using parallel testing features,
-      > and avoiding
-      > [Flaky Tests](https://hackernoon.com/flaky-tests-a-war-that-never-ends-9aa32fdef359))
+
+> [!NOTE]
+> These are generally not parallelizable tests as they alter the state of the
+> JVM.
+> Another is the [JUnit Pioneer](https://junit-pioneer.org/) extension pack.
+> If you need these, be cautious about using parallel testing features, and
+> avoiding
+> [Flaky Tests](https://hackernoon.com/flaky-tests-a-war-that-never-ends-9aa32fdef359)).
+
 * To open the report for JaCoCo, build locally and use the
   `<project root>/build/reports/jacoco/test/html/` path.
   The path shown in a Docker build is relative to the interior of the
