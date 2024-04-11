@@ -19,7 +19,6 @@ ecosystem, and your project needs. In summary:
   project (perhaps shared across project for your team). If interested in custom
   plugins,
   [read more here](https://docs.gradle.org/current/userguide/custom_plugins.html)
-
 * Maven &mdash; your build scripts is written in XML; declarative and immutable;
   verbose but specific; it either works or not. Use of "parent" (umbrella)
   projects is simple with built-in support. You can locally extend your build
