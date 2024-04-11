@@ -7,13 +7,11 @@ align="right" width="20%" height="auto"/>
 
 Don't forget to [_fork
 me_](https://github.com/binkley/modern-java-practices/fork) or _clone_ me! This
-is [_Public Domain_](http://unlicense.org/) software: it is meant to be reused
-by you however is sensible.
-If you fork, I take care that upstream pulls work, but I'd like to [hear from
+is [**Public Domain**](http://unlicense.org/) software: it is meant to be
+reused by you however is sensible.
+If you fork, take care that upstream pulls work; I'd like to [hear from
 you](https://github.com/binkley/modern-java-practices/issues) if you have
-trouble.
-See also: [_Cleaning
-up_](https://github.com/binkley/modern-java-practices#cleaning-up).
+trouble with forking.
 
 Sensible approaches:
 
@@ -40,6 +38,11 @@ Your decision might depend on what merge conflicts you encounter.
 
 ### Tips
 
+* Before pulling from _upstream_ do [**clean
+  up**](Use-gradle-or-maven#cleaning-up) your local build to avoid mixed
+  results from different code versions.
+  CI does not typically face this issue since it should start fresh each
+  build.
 * Consider [_Clone git repository without
   history?_](https://stackoverflow.com/questions/30001304/clone-git-repository-without-history)
   to start at the current tip of this project. For example, some images in
