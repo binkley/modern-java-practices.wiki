@@ -5,6 +5,7 @@ of contents for a page, or for a search box on page title.
 Here is content in an order:
 
 ## [[Home]]
+## [[Try it]]
 ## [[Reusing this project]]
 ## [[Contributing]]
 ## [[You and your project]]
