@@ -1,7 +1,7 @@
 ## Problems
 
 <a href="https://xkcd.com/303/" title="Compiling">
-<img src="./images/compiling.png" alt="Compiling" align="right" width="20%"
+<img src="./compiling.png" alt="Compiling" align="right" width="20%"
 height="auto"/>
 </a>
 
