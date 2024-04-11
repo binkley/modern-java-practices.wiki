@@ -106,7 +106,5 @@ Current limitations:
 > [Flaky Tests](https://hackernoon.com/flaky-tests-a-war-that-never-ends-9aa32fdef359)).
 
 * To open the report for JaCoCo, build locally and use the
-  `<project root>/build/reports/jacoco/test/html/` path.
-  The path shown in a Docker build is relative to the interior of the
-  container.
-
+  `<project root>/build/reports/jacoco/test/html/` path (pick `index.html` or
+  `index.htm` depending on your platform and preference).
