@@ -46,9 +46,9 @@ This will show conflicting versions of dependencies.
 It is frustrating for local devs when something horrible happened during the
 build (say a production with "ERROR" output during a test), but:
 
-1. The build is **GREEN**, and developers should trust that
+1. The build is **GREEN**, and developers should trust that.
 2. There is too much output in the local build, so developers don't spot
-   telltale signs of trouble
+   telltale signs of trouble.
 
 There are many approaches to this problem. This project uses JDK logging as [an
 example](https://docs.oracle.com/en/java/javase/21/docs/api/java.logging/java/util/logging/FileHandler.html),
@@ -75,20 +75,20 @@ enough eyeballs, all bugs are shallow").
 
 ### Keep plugins and dependencies up-to-date
 
-* [Gradle](https://github.com/ben-manes/gradle-versions-plugin)
+* [Gradle](https://github.com/ben-manes/gradle-versions-plugin) &mdash;
   Benjamin Manes is kind enough in his plugin project to list alternatives.
   If you are moving towards [Gradle version
   catalogs](https://docs.gradle.org/current/userguide/platforms.html), you might
   consider
-  [refreshVersions](https://jmfayard.github.io/refreshVersions/)
+  [refreshVersions](https://jmfayard.github.io/refreshVersions/).
 * [Maven](https://www.mojohaus.org/versions-maven-plugin/)
 * Team agreement on release updates only, or if non-release plugins and
-  dependencies make sense for your situation
+  dependencies make sense for your situation.
 * Each of these plugins for Gradle or Maven have their quirks.  **Do not treat
   them as sources of truth but as recommendations**. _Use your judgment_. In
   parallel, take advantage of CI tooling such as
   [Dependabot (Github)](https://github.com/dependabot) or
-  [Dependabot (GitLab)](https://gitlab.com/dependabot-gitlab/dependabot)
+  [Dependabot (GitLab)](https://gitlab.com/dependabot-gitlab/dependabot).
 
 An example use which shows most outdated plugins and dependencies (note that one
 Maven example modifies your `pom.xml`, a fact you can choose or avoid):
@@ -115,12 +115,13 @@ can always revert changes, but some folks want to look before doing.
 
 * Gradle and Maven provide _default versions_ of bundled plugins. In both built
   tools, the version update plugins need you to be _explicit_ in stating
-  versions for bundled plugins, so those versions are visible for update
+  versions for bundled plugins, so those versions are visible for update.
 * Enable _HTML reports_ for local use; enable _XML reports_ for CI use in
-  integrating with report tooling
+  integrating with report tooling.
 * To open the report for Jdeps, build locally and use the
   `<project root>/build/reports/jdeps/` (Gradle) path.
-  The path shown in a Docker build is relative to the interior of the container
+  The path shown in a Docker build is relative to the interior of the
+  container.
 
 ### Automated dependency upgrade PRs
 
@@ -150,12 +151,12 @@ consider doing the same:
 
 * [`gradle.properties`](https://github.com/binkley/modern-java-practices/blob/master/gradle.properties)
   is the sole source of truth for version numbers, both plugins and
-  dependencies
+  dependencies.
 * [`settings.gradle`](https://github.com/binkley/modern-java-practices/blob/master/settings.gradle)
-  configures plugin versions using the properties
+  configures plugin versions using the properties.
 * [`build.gradle`](https://github.com/binkley/modern-java-practices/blob/master/build.gradle)
   uses plugins without needing version numbers, and dependencies refer to
-  their property versions
+  their property versions.
 
 The benefits of this approach grow for Gradle multi-project projects, where you
 may have plugin and dependency versions scattered across each `build.gradle`
@@ -210,8 +211,9 @@ well when using the paid enterprise version.
 Some shortcuts to speed up the red-green-refactor cycle:
 
 * Just validate code coverage; do not run other parts of the build:
-  - Gradle: `./gradlew clean jacocoTestReport jacocoTestCoverageVerification`
-  - Maven: `./mvnw clean test jacoco:report jacoco:check`
+  - Gradle &mdash; `./gradlew clean jacocoTestReport
+    jacocoTestCoverageVerification`
+  - Maven &mdash; `./mvnw clean test jacoco:report jacoco:check`.
 
 ### Tips
 
@@ -236,4 +238,3 @@ Some shortcuts to speed up the red-green-refactor cycle:
   [_Configuration option to fail build if stuff is out of
   date_](https://github.com/ben-manes/gradle-versions-plugin/issues/431#issuecomment-703286879)
   for details.
-
