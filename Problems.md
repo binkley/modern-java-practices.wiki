@@ -1,10 +1,5 @@
 ## Problems
 
-<a href="https://xkcd.com/303/" title="Compiling">
-<img src="./compiling.png" alt="Compiling" align="right" width="20%"
-height="auto"/>
-</a>
-
 ### Why is my build slow?
 
 See [Performance](Performance).

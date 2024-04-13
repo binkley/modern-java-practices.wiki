@@ -1,5 +1,10 @@
 ## Performance
 
+<a href="https://xkcd.com/303/" title="Compiling">
+<img src="./compiling.png" alt="Compiling" align="right" width="20%"
+height="auto"/>
+</a>
+
 ### Why is my local build slow?
 
 Both Gradle and Maven have tools to track performance time of steps in your
@@ -23,11 +28,23 @@ build:
 
 ### My local build is still too slow
 
-Congratulations!  You care, and you notice what is happening for your team.  
+Congratulations! 🎉<br>
+You care, and you notice what is happening to you and your team.  
+
 Local build time is _important_: gone are the days when a multi-hour, or even
-30+ minute build, are viewed in most cases as the "cost of doing business".
-And "compiling" is rarely any longer where your project takes most local build
-time.
+a 30+ minute build are viewed in most cases as the "cost of doing business".
+And "compiling" or "pulling dependencies" now sounds lame.
+
+> [!NOTE]
+> Are you always running a "clean" build from scratch after pulling changes,
+> or after your own changes?
+> This is a _smell_: your build system is letting you down:
+> **Fix your build** to speed you up, speed up others, and speed up your
+> pipeline.
+> All modern languages (not just JVM languages) have tools to help you.
+>
+> If you're smug, and say "my build doesn't recompile or recheck past builds",
+> then pat yourself on the back: your next project may not be so fortunate.
 
 Use the Gradle or Maven instructions
 in [keep your build fast](Maintain-your-build#keep-your-build-fast) to profile
