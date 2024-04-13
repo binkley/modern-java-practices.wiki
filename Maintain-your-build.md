@@ -4,7 +4,7 @@ align="right" width="20%" height="auto"/>
 ## Maintain your build
 
 Treat your build as you would your codebase: Maintain it, refactor as needed,
-run performance testing, _et al_.
+run [performance checks](Performance), _et al_.
 
 ### Know what your build does
 
