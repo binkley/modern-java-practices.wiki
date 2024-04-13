@@ -5,6 +5,18 @@
 * [DependencyCheck](https://owasp.org/www-project-dependency-check/) &mdash;
   verify your project dependencies against know security issues
 
+> [!NOTE]
+> DependencyCheck works out of the box.
+> However, for faster build times (especially when local), consider using an
+> [_API key_](https://github.com/jeremylong/DependencyCheck/issues/6117) for
+> faster pulls of NVD (CVE security issue) data.
+>
+> It is tempting to hard-code the API key into your Gradle or Maven build
+> scripts: **avoid this**; better is to put it into your CI environment
+> configuration, and help local developers in their setups.
+> (This is a mistake I've made, and now have to figure out how to get the API
+> key out of my git history.)
+
 ### Checking dependencies
 
 Use checksums and signatures: verify what your build and project downloads!
