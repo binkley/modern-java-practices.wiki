@@ -3,9 +3,7 @@ align="right" width="20%" height="auto"/> </a>
 
 Welcome to the modern-java-practices wiki!
 
-This is presently a work in progress as I break up the huge
-[`README.md`](https://github.com/binkley/modern-java-practices/blob/master/README.md)
-into separate wiki pages (11k words and counting).
+[_Go and try it!_](#try-it)
 
 > [!NOTE]
 > Some hints on leveraging GitHub wikis for code projects:
@@ -13,8 +11,6 @@ into separate wiki pages (11k words and counting).
 > This applies not just to _wiki pages_ but also to your `README.md`:
 > you can apply all formatting rules for wikis to your "front door" for your
 > projects.
-
-[_Go and try it!_](#try-it)
 
 ---
 
