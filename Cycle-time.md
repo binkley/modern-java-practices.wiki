@@ -7,6 +7,7 @@ portions of development.
 
 Each project should develop their own notion of cycle time(s)!
 This is a great discussion with others on "ways of working":
+
 - What do we measure during development?
 - Who is interested in improving these measurements?
 - Who benefits from going faster?
@@ -21,4 +22,11 @@ This is a great discussion with others on "ways of working":
 For this project, I'm focused on:
 _How long from when programmers start work until it is ready to deploy from
 CI._
+So discussion is **not** about:
+
+- Time from forming a new idea until turning that into work you can start
+- Time from a deployable CI build until when users see your changes
+- Time for management to track different kinds of work
+
 This is my focus because I am focused on your build pipeline.
+You should have _awesome_ build pipelines that make you happy!
