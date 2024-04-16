@@ -32,3 +32,41 @@ This is my focus because I am focused on your build pipeline.
 You should have _awesome_ build pipelines that make you happy!
 The above "not" list is important, and worth your effort, but not what I'm
 writing about.
+
+## In pictures
+
+Here might be a picture of Cycle Time end-to-end:
+
+```mermaid
+flowchart TB
+
+idea("Idea for improvement")
+card("Work turning idea into playable card")
+process("Discussion and moving card to "ready"")
+dev("Programmers pick up card")
+progress("Programmers make idea into reality")
+push("Work goes to CI pipeline")
+ci("CI pipeline builds work")
+ready("Work ready to deploy")
+deploy("Work goes into production")
+users("Users benefit from idea")
+
+subgraph idea_steps [Idea]
+  idea-->card
+  card-->process
+end
+
+subgraph work_steps [Work]
+  process-->dev
+  dev-->progress
+  progress-->push
+  push-->ci
+  ci-->ready
+end
+
+subgraph deploy_steps [Users]
+  ready-->deploy
+  deploy-->users
+  users-->idea
+end
+```
