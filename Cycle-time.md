@@ -51,6 +51,11 @@ ready("Work ready to deploy")
 deploy("Work goes into production")
 users("Users benefit from idea")
 
+subgraph idea_steps [Idea]
+  idea-->card
+  card-->process
+end
+
 subgraph deploy_steps [Users]
   ready-->deploy
   deploy-->users
@@ -63,10 +68,5 @@ subgraph work_steps [Work]
   progress-->push
   push-->ci
   ci-->ready
-end
-
-subgraph idea_steps [Idea]
-  idea-->card
-  card-->process
 end
 ```
