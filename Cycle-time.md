@@ -76,9 +76,9 @@ And here is a more focused picture:
 ```mermaid
 flowchart TB
 
-red("Work on programming")
-green("Local tests pass -- unit, et al")
-refactor("Improve and clean up code")
+red("RED:<br>Work on programming")
+green("GREEN:<br>Local tests pass (unit, et al)")
+refactor("REFACTOR:<br>Improve and clean up code")
 
 coverage("Local coverage passes")
 local_checks("Local checks pass")
@@ -89,9 +89,9 @@ ci("Run full build")
 ci_checks("Same checks as local plus CI-specific ones")
 ready("Result ready to deploy")
 
-subgraph local_steps [Red-green-refactor]
+subgraph work_steps [Red-green-refactor]
   red-->green
-  green->refactor
+  green-->refactor
   refactor-->red
 end
 
@@ -99,13 +99,12 @@ subgraph push_steps [Push to CI]
   green-->coverage
   coverage-->local_checks
   local_checks-->push
-  push-->pushed
 end
 
 subgraph ci_steps [CI]
+  push-->pushed
   pushed-->ci
   ci-->ci_checks
   ci_checks-->ready
 end
 ```
-
