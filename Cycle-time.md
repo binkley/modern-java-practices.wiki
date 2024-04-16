@@ -45,25 +45,19 @@ Here might be a picture of Cycle Time end-to-end:
 flowchart TB
 
 idea("Idea for improvement")
-card("Work turning idea into playable card")
-process("Discussion and moving card to "ready"")
-dev("Programmers pick up card")
-progress("Programmers make idea into reality")
+card("Turn idea into work")
+process("Discussion and moving work to "ready"")
+dev("Programmers pick up work")
+progress("Programmers turn work into reality")
 push("Work goes to CI pipeline")
 ci("CI pipeline builds work")
 ready("Work ready to deploy")
 deploy("Work goes into production")
-users("Users benefit from idea")
+users("Users benefit from work")
 
 subgraph idea_steps [Idea]
   idea-->card
   card-->process
-end
-
-subgraph deploy_steps [Users]
-  ready-->deploy
-  deploy-->users
-  users-->idea
 end
 
 subgraph work_steps [Work]
@@ -72,5 +66,11 @@ subgraph work_steps [Work]
   progress-->push
   push-->ci
   ci-->ready
+end
+
+subgraph deploy_steps [Users]
+  ready-->deploy
+  deploy-->users
+  users-->idea
 end
 ```
