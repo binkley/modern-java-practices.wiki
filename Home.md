@@ -122,13 +122,11 @@ value of the Agile approach to software.
   for Modern Java/JVM projects. However, if you use a different build tool, the
   principals still apply
 
-I want to help with the question:
+I want to help with:
 _I am in Day 1 on my project_:
 How do I begin with a local build that supports my team through the project
 lifetime?
 And how do I make others awesome on an existing project?
-
-### Goal of this project
 
 [_Make people awesome_](https://modernagile.org/) (that means _you_).
 This project is based on the experiences of many, and experiments with Modern
