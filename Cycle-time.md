@@ -84,7 +84,7 @@ coverage("Local coverage passes")
 local_checks("Local checks pass")
 push("Push to shared CI")
 
-pushed("New changes")
+pushed("New changes in CI")
 ci("Run full build")
 ci_checks("Same checks as local plus CI-specific ones")
 ready("Result ready to deploy")
