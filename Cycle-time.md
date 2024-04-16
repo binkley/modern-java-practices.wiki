@@ -35,10 +35,6 @@ writing about.
 
 ## In pictures
 
-> [!NOTE]
-> While working around layout from Mermaid for graphs in the wiki, I'd put the
-> "Idea" phase at the top.
-
 Here might be a picture of Cycle Time end-to-end:
 
 ```mermaid
@@ -74,3 +70,40 @@ subgraph deploy_steps [Users]
   users-->idea
 end
 ```
+
+And here is a more focused picture:
+
+```mermaid
+flowchart TB
+
+red("Work on programming")
+green("Local tests pass -- unit, et al")
+refactor("Improve and clean up code")
+
+coverage("Local coverage passes")
+local("Local checks pass")
+push("Push to shared CI")
+
+pushed("New changes")
+ci("Run full build")
+checks("Same checks as local plus CI-specific ones")
+ready("Result ready to deploy")
+
+subgraph local_steps [Local]
+  red-->green
+  green->refactor
+  refactor-->red
+
+  green-->coverage
+  coverage-->local
+  local-->push
+  push-->pushed
+end
+
+subgraph ci_steps [CI]
+  pushed-->ci
+  ci-->checks
+  checks-->ready
+end
+```
+
