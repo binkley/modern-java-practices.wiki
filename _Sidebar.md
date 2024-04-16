@@ -10,6 +10,7 @@ Here is content in an order:
 ## [[Contributing]]
 ## [[You and your project]]
 ## [[Commits]]
+## [[Cycle time]]
 ## [[Getting your project started]]
 ## [[The JDK]]
 ## [[Use Gradle or Maven]]

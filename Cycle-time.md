@@ -1,0 +1,24 @@
+# Cycle time
+
+An important concept for writing programs is _cycle time_.
+This is how long it takes from having an idea until users see benefits.
+There are other definitions that break up this general concept into specific
+portions of development.
+
+Each project should develop their own notion of cycle time(s)!
+This is a great discussion with others on "ways of working":
+- What do we measure during development?
+- Who is interested in improving these measurements?
+- Who benefits from going faster?
+- Do benefits depend on particular kinds of work? (documentation, deployments,
+  new features, managing projects, etc)
+- Are folks on project _happy_?
+  Do they like the pace of improving the project?
+  (No one finds slow work fun.
+  I wanted to say "slow work is unfun", but maybe it should be _anti-fun_, the
+  enemy of enjoying your work.)
+
+For this project, I'm focused on:
+_How long from when programmers start work until it is ready to deploy from
+CI._
+This is my focus because I am focused on your build pipeline.
