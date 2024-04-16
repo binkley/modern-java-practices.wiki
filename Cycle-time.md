@@ -35,6 +35,10 @@ writing about.
 
 ## In pictures
 
+> [!NOTE]
+> While working around layout from Mermaid for graphs in the wiki, I'd put the
+> "Idea" phase at the top.
+
 Here might be a picture of Cycle Time end-to-end:
 
 ```mermaid
