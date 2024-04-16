@@ -1,8 +1,5 @@
 ## Contributing
 
-(This section is repeated in [the project
-README](https://github.com/binkley/modern-java-practices/#contributing).)
-
 See
 [`CONTRIBUTING.md`](https://github.com/binkley/modern-java-practices/blob/master/CONTRIBUTING.md).
 Please [file issues](https://github.com/binkley/modern-java-practices/issues),
