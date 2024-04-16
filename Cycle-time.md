@@ -81,29 +81,31 @@ green("Local tests pass -- unit, et al")
 refactor("Improve and clean up code")
 
 coverage("Local coverage passes")
-local("Local checks pass")
+local_checks("Local checks pass")
 push("Push to shared CI")
 
 pushed("New changes")
 ci("Run full build")
-checks("Same checks as local plus CI-specific ones")
+ci_checks("Same checks as local plus CI-specific ones")
 ready("Result ready to deploy")
 
-subgraph local_steps [Local]
+subgraph local_steps [Red-green-refactor]
   red-->green
   green->refactor
   refactor-->red
+end
 
+subgraph push_steps [Push to CI]
   green-->coverage
-  coverage-->local
-  local-->push
+  coverage-->local_checks
+  local_checks-->push
   push-->pushed
 end
 
 subgraph ci_steps [CI]
   pushed-->ci
-  ci-->checks
-  checks-->ready
+  ci-->ci_checks
+  ci_checks-->ready
 end
 ```
 
