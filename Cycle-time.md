@@ -86,7 +86,7 @@ push("Push to shared CI")
 
 pushed("New changes in CI")
 ci("Run full build")
-ci_checks("Same checks as local plus CI-specific ones")
+ci_checks("Same checks as local + CI-specific checks")
 ready("Result ready to deploy")
 
 subgraph work_steps [Red-green-refactor]
