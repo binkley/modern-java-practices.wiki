@@ -24,7 +24,7 @@ _How long from when programmers start work until it is ready to deploy from
 CI._
 So discussion is **not** about:
 
-- Time from forming a new idea until turning that into work you can start
+- Time from forming a new idea until turning it into work you can start
 - Time from a deployable CI build until when users see your changes
 - Time for management to track different kinds of work
 
