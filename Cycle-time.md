@@ -95,14 +95,16 @@ subgraph work_steps [Red-green-refactor]
   refactor-->red
 end
 
+work_steps-->push_steps
+
 subgraph push_steps [Prepare Git push]
-  green-->coverage
   coverage-->local_checks
   local_checks-->push
 end
 
+push_steps-->ci_steps
+
 subgraph ci_steps [CI]
-  push-->pushed
   pushed-->ci
   ci-->ci_checks
   ci_checks-->ready
