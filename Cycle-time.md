@@ -30,3 +30,5 @@ So discussion is **not** about:
 
 This is my focus because I am focused on your build pipeline.
 You should have _awesome_ build pipelines that make you happy!
+The above "not" list is important, and worth your effort, but not what I'm
+writing about.
