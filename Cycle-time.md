@@ -90,9 +90,9 @@ ci_checks("Same checks as local plus CI-specific ones")
 ready("Result ready to deploy")
 
 subgraph work_steps [Red-green-refactor]
-  red-->green
-  green-->refactor
   refactor-->red
+  green-->refactor
+  red-->green
 end
 
 work_steps-->push_steps
