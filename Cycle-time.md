@@ -93,16 +93,17 @@ subgraph work_steps [Red-green-refactor]
   red-->green
   green-->refactor
   refactor-->red
-  green-->push_steps
 end
 
 subgraph push_steps [Push to CI]
+  green-->coverage
   coverage-->local_checks
   local_checks-->push
-  push-->ci_steps
 end
 
 subgraph ci_steps [CI]
+  push-->pushed
+  pushed-->ci
   ci-->ci_checks
   ci_checks-->ready
 end
