@@ -8,6 +8,7 @@ Here is content in an order:
 ## [[Try it]]
 ## [[Reusing this project]]
 ## [[Contributing]]
+## [[What is a build pipeline]]
 ## [[You and your project]]
 ## [[Commits]]
 ## [[Cycle time]]
