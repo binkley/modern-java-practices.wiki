@@ -3,8 +3,11 @@
 The point of this project is to show you ways to improve your _build
 pipeline_.
 But what is a build pipeline?
-Essentially it is the software steps that takes you from an idea to something
-relilable and useful for your users.
+Essentially it is:
+
+> The software steps that take you from an idea to something relilable and
+> useful for your users.
+
 But that definition begs further questions:
 
 * What is a "user"?
