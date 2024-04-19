@@ -52,3 +52,114 @@ end
 OK, this is complicated, but where do I fit in, and how do I improve this
 process?
 How do me and my fellows be happy about the work that we do?
+
+Now let me draw a second diagram that drills down on the "work" part:
+
+```mermaid
+flowchart TB
+
+red("Work on programming")
+green("Local tests pass (unit, et al)")
+refactor("Clean up code before sharing")
+
+coverage("Local coverage passes")
+local_checks("Local checks pass")
+push("Push to shared CI")
+
+pushed("New changes in CI")
+ci("Run full build")
+ci_checks("Same checks as local + CI-specific checks")
+ready("Result ready to deploy")
+
+subgraph work_steps [Red-green-refactor]
+  refactor-->red
+  green-->refactor
+  red-->green
+end
+
+work_steps-->push_steps
+
+subgraph push_steps [Prepare Git push]
+  coverage-->local_checks
+  local_checks-->push
+end
+
+push_steps-->ci_steps
+
+subgraph ci_steps [CI]
+  pushed-->ci
+  ci-->ci_checks
+  ci_checks-->ready
+end
+```
+
+Now there is too much detail!
+
+So in this project I want to walk you through your "build pipeline", and break
+down the parts.
+The goal is to make your project _awesome_ for yourself, for other developers,
+and for your users.
+
+## Really answer the questions
+
+Enough teasing, let's answer the questions. Notice that each answer to a
+question gets more open-ended:
+
+<dl>
+  <dt>What is a "user"?<dt>
+  <dd>This is anyone or any other system that benefits from your changes to
+  your software or system.
+  For a web frontend, this is obvious&mdash;people using your web application
+  or site!
+  For integration to other systems, this may be indirect&mdash;the remote
+  system&mdash;but ultimately people are enjoying your work even when they do
+  not know it.
+  And it can be a manager (an actual person) in operations wanting to monitor
+  your system and compare to other systems.</dd>
+
+  <dt>What are "steps"?</dt>
+  <dd>This is a tough question.
+  "Steps" are anything in your process that can be discusssed and evaluated
+  separately from other steps.
+  Yep, this is vague.
+
+  At an immediate level, you may consider compiling your code as a separate
+  step from automated code quality checks even though you have compiler
+  plugins that are checking for quality (confusing, yes, more on this in
+  another chapter). At a higher level, you may talk about local work on your
+  machine as a separate step from what your CI system does to build your code.
+
+  So "step" is context-dependent.</dd>
+
+  <dt>What is "reliable"?</dt>
+  <dd>Now we are getting into a truly open-ended area, one where answers ask
+  more questions:
+  <ul>
+    <li>If someone wants to measure code quality, can they do so (metrics)?
+    What if they compare apples to oranges, and match your numbers against
+    other projects?</li>
+    <li>There's a new dependency vulnerability problem in the press.
+    How is your software affected (security)?</li>
+    <li>Can your system be down more than 0.01% of the year (SLA)?</li>
+    <li>When there are bugs (and all software has bugs), how fast do fixes
+    deploy to production (cycle time)?</li>
+  </ul>
+  This project does not answer these, but points you to tools to help you
+  with answers.</dd>
+
+  <dt>What is an "idea"?</dt>
+  <dd>There are lots of great ideas to improve your softare or system; they
+  come from all sorts of places: users, other developers, product owners,
+  managers, other systems, cool thing you recently read about.
+  How to you sort and manage these, and decide on what is important to work on
+  now or later? _This is outside the scope of this project._
+
+  For this writing, assume you've had discussions, and relevant stakeholders
+  are agreed on ordering of software changes: magically assume that work
+  (cards) have all needed information.
+  When you have a fast, reliable build pipeline, you can tell others in
+  confidence that "yes, we can do that, and show you the result".
+  This project shows you means to approach that happy place.</dd>
+</dl>
+
+**Let's dig in together!**
