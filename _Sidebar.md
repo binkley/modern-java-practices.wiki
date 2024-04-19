@@ -7,8 +7,8 @@ Here is content in an order:
 ## [[Home]]
 ## Using this project
 ### [[Try it]]
-### [[Reusing this project]]
 ### [[You and your project]]
+### [[Reusing this project]]
 ### [[Contributing]]
 ## [[What is a build pipeline]]
 ## [[Commits]]
