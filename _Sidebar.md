@@ -5,10 +5,11 @@ of contents for a page, or for a search box on page title.
 Here is content in an order:
 
 ## [[Home]]
-## [[Try it]]
-## [[Reusing this project]]
-## [[Contributing]]
-## [[You and your project]]
+## Using this project
+### [[Try it]]
+### [[Reusing this project]]
+### [[You and your project]]
+### [[Contributing]]
 ## [[What is a build pipeline]]
 ## [[Commits]]
 ## [[Cycle time]]
