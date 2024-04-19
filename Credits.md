@@ -2,6 +2,7 @@
 
 Many thanks to:
 
+* Dan Wallach for discussions on security
 * [Sam Gammon](https://github.com/sgammon)
 * [Kristoffer Haugsbakk](https://github.com/LemmingAvalanche)
 * [Sergei Bukharov](https://github.com/Bukharovsi)
