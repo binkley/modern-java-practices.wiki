@@ -11,7 +11,12 @@ Welcome to the modern-java-practices wiki!
 [_Go and try it!_](#try-it)
 
 > [!NOTE]
-> Some hints on leveraging GitHub wikis for code projects:
+> This project's wiki is the size of a small book or pamphlet, all written in
+> [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
+> including any
+> [diagrams](https://github.blog/2022-02-14-include-diagrams-markdown-files-mermaid/).
+>
+> If you'd like to see other ways to leverage your project wiki:
 > https://github.com/binkley/wiki-docs.
 > This applies not just to _wiki pages_ but also to your `README.md`:
 > you can apply all formatting rules for wikis to your "front door" for your
