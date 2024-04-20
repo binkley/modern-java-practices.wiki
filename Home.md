@@ -105,9 +105,10 @@ This article is for you regardless of how your team approaches software.
 The point is to _"make people awesome"_ for any project, possibly the most key
 value of the Agile approach to software.
 
-### Principles in designing these builds
+### Principles for your build
 
 1. _Make it work_
+    - Can I build deployable software that I believe in?
     - Can I as a Day 1 developer build the project locally?
     - Can I hand the project off to someone else to try?
 2. _Make it right_
