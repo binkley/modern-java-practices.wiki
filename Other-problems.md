@@ -1,8 +1,8 @@
-## Problems
+## Other problems
 
 ### Why is my build slow?
 
-See [Performance](Performance).
+See [[Performance problems]].
 
 ### It fails in CI, but passes locally
 

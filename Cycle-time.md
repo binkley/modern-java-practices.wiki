@@ -35,7 +35,8 @@ writing about.
 
 ## In pictures
 
-Here might be a picture of Cycle Time end-to-end:
+Here might be a picture of Cycle Time end-to-end (these are **duplicated** in
+[[What is cycle time]]):
 
 ```mermaid
 flowchart TB
@@ -110,3 +111,23 @@ subgraph ci_steps [CI]
   ci_checks-->ready
 end
 ```
+
+## But what should I do?
+
+The key tools for improving cycle time are _measure_ and _decide_.
+Yes, that is all!
+With such generic advice, maybe examples would help.
+
+### Example 1 &mdash; nothing to decide
+
+Everything works as expected:
+
+* Developers are happy with local build times.
+* CI completes quick enough to meet everyone's expectations.
+* Project quality and security are solid.
+
+This really is the _happy path_, and what you strive for.
+And ... _there is nothing to change_.
+Your project is in a sweet spot, so be happy.
+However, **keep measuring**: you want to stay in this place, and tracking is
+minimal effort so worth it to stay on top of things.
