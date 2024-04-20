@@ -115,9 +115,11 @@ value of the Agile approach to software.
     - Can I reproduce issues in the CI build, and fix it locally?
     - Can I find code and security issues from running the build?
     - Is the code clean? Am I happy to explore the project?
+    - Do I have metrics on the build I can use to drive improvement?
 3. _Make it fast_
     - Can I run the local build as frequently as I like, and be productive?
-    - Can I have a fast cycle of code &amp; test? What about red-green-refactor?
+    - Can I have [a fast cycle of code &amp; test](Cycle-time)? What about
+      red-green-refactor?
     - Can I update my dependencies and plugins quickly and easily?
 
 ### Goals for this project
