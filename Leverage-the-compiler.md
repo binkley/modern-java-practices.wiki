@@ -19,6 +19,15 @@ For `javac`, disabled warnings might include `serial` or `deprecation`.
 JVM compilers support `-Werror` (_eg_, `javac`, `kotlinc`, `scalac`, _et al_);
 enabling/disabling specific warnings may be compiler-specific.
 
+## Going further
+
+[ErrorProne](https://errorprone.info/) is an excellent quality-checking tool
+from Google that extends the standard Java compiler (via compiler plugins),
+and has optional features to automatically fix problems in code.
+It is worth time investigating if it is right for your project.
+Internally, Google uses ErrorProne in Java projects to avoid common coding
+mistakes and pitfalls.
+
 ### Tips
 
 * Consider using [_Error Prone_](https://errorprone.info/).
