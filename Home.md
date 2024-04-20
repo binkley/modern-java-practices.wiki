@@ -1,12 +1,12 @@
 <a href="./LICENSE"> <img src="./public-domain.svg" alt="Public Domain"
 align="left" width="10%" height="auto"/> </a>
 
-Welcome to the modern-java-practices wiki!
-
 <a href="https://modernagile.org/" title="Modern Agile">
 <img src="./modern-agile-wheel-english.png" alt="Modern Agile"
 align="right" width="20%" height="auto"/>
 </a>
+
+Welcome to the modern-java-practices wiki!
 
 [_Go and try it!_](#try-it)
 
