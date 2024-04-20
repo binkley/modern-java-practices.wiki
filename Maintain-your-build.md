@@ -4,7 +4,15 @@ align="right" width="20%" height="auto"/>
 ## Maintain your build
 
 Treat your build as you would your codebase: Maintain it, refactor as needed,
-run [performance checks](Performance), _et al_.
+run [performance checks](Performance-problems), _et al_.
+
+The key mindset for maintaining your build is _measuring_ and _metrics_.
+This means you take advantage of tools that:
+
+* Show you what your build does at every step
+* Show you how long steps take
+* Give you data relevant to each step
+* Automate most busy work, and only want attention when needed
 
 ### Know what your build does
 
