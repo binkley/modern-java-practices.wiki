@@ -45,11 +45,15 @@ subgraph work_steps [Work]
   ci-->ready
 end
 
+work_steps-->|New ideas|idea_steps
+
 subgraph deploy_steps [Users]
   ready-->deploy
   deploy-->users
   users-->|Start again|idea
 end
+
+deploy_steps-->|New ideas|idea_steps
 ```
 
 OK, this is complicated, but where do I fit in, and how do I improve this
