@@ -56,6 +56,13 @@ OK, this is complicated, but where do I fit in, and how do I improve this
 process?
 How do me and my fellows be happy about the work that we do?
 
+> [!NOTE]
+> The above diagram shows the ["value stream
+> map"](https://en.wikipedia.org/wiki/Value-stream_mapping) at a high-level
+> for your work.
+> More detailed analysis breaks down these into individual areas; this page is
+> interested in the work for developers.
+
 Now let me draw a second diagram that drills down on the "work" part:
 
 ```mermaid
