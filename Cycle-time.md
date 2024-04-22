@@ -36,7 +36,7 @@ writing about.
 ## In pictures
 
 Here might be a picture of Cycle Time end-to-end (these are **duplicated** in
-[[What is cycle time]]):
+[[What is a build pipeline]]):
 
 ```mermaid
 flowchart TB
