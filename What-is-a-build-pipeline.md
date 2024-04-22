@@ -23,6 +23,7 @@ flowchart TB
 
 idea("Idea for improvement")
 card("Turn idea into potential work")
+analysis("Flesh out work needed")
 process("Discussion and moving work to &quot;ready&quot;")
 dev("Programmers pick up ready work")
 progress("Programmers turn work into reality")
@@ -34,7 +35,8 @@ users("Users benefit from work")
 
 subgraph idea_steps [Idea]
   idea-->card
-  card-->process
+  card-->analysis
+  analysis-->process
 end
 
 subgraph work_steps [Work]
