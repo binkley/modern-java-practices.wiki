@@ -45,6 +45,8 @@ subgraph work_steps [Work]
   ci-->ready
 end
 
+style work_steps stroke:black,stroke-width:4px
+
 work_steps-->|New ideas|idea_steps
 
 subgraph deploy_steps [Users]
