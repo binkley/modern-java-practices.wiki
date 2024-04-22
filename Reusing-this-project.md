@@ -15,16 +15,15 @@ trouble with forking.
 
 Sensible approaches:
 
-- Fork this project, and work from there, pulling down improvements (usually 
-  version bumps on tools and dependencies)
-- Clone this project to a new repository, and work from there. Manually pull 
-  over improvements (there is [tooling to
-  help](https://github.com/binkley/modern-java-practices#keep-plugins-and-dependencies-up-to-date))
-- Read through this repository's code and changes, and update your own 
-  repository by hand, useful for existing repositories
+- Fork this project, and work from there.
+  You are using this project as a _starter_.
+  Keep an eye on improvements (usually version bumps on tools and
+  dependencies) that may apply to you.
+  Watch the [wiki](https://github.com/binkley/modern-java-practices/wiki)
+  pages that interest you most: the wiki is continually updated.
+- Clone this project locally _if you want to contribute)_.
 
-If you cloned this project as a starter, you may want to stay updated on
-improvements:
+If you cloned this project as a starter, keep up-to-date on improvements:
 
 ```
 git remote add upstream https://github.com/binkley/modern-java-practices.git
