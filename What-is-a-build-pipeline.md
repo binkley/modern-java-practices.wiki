@@ -70,6 +70,17 @@ How do me and my fellows be happy about the work that we do?
 > for your work.
 > More detailed analysis breaks down these into individual areas; this page is
 > interested in the work for developers.
+>
+> _Your_ ideas are a key part of this!
+> They can be anything.
+> Some examples but **not limited to**:
+> - UI changes
+> - API changes
+> - Deployment changes
+> - Monitoring &amp; alerting changes
+> - Workflow process changes ("ways of working")
+> - Business process changes
+> - [Tech debt](https://en.wikipedia.org/wiki/Technical_debt)
 
 Now let me draw a second diagram that drills down on the "work" part:
 
