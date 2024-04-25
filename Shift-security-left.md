@@ -16,6 +16,12 @@
 > configuration, and help local developers in their setups.
 > (This is a mistake I've made, and now have to figure out how to get the API
 > key out of my git history.)
+>
+> I had an email conversation with NVD on this, and their recommendation was
+> along the lines of:
+> - Use separate NVD API keys for each public or shared project.
+> - For personal projects, it is OK to use a single key for yourself across
+>   your personal projects.
 
 ### Checking dependencies
 
