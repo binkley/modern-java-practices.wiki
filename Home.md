@@ -128,7 +128,7 @@ value of the Agile approach to software.
 
 ### Goals for this project
 
-* A **containerized** [^3] build that I can run on my laptop and in CI so I have
+* A **containerized**[^3] build that I can run on my laptop and in CI so I have
   confidence in the results, and can deploy to production for real users of my
   work.
 * Shift _problems to the left_ ("to the left" meaning earlier in the development
@@ -144,7 +144,7 @@ value of the Agile approach to software.
   However, if you use a different build tool, the principals still apply.
 
 [^3]: This is the most technical goal, and discussed throughout.
-Think "Docker" for my build.
+  Think "Docker" for my build.
 
 I want to help with:
 _I am in Day 1 on my project_:
