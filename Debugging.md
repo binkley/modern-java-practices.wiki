@@ -27,6 +27,14 @@ So the typical fallback for debugging builds is to:
 1. Capture output from the build.
 2. Diff the "old" and "new" outputs contrasting changes to your build.
 
+Building with a container shines here!
+While changing your build (especially versions of tooling and dependencies),
+you can directly compare your local "direct" build (`./gradlew build` and
+`./mvn verify`) against what CI does using Earthly or similar containerized
+build tools.
+This avoids the problem of "my build works, but CI fails" (modulo environment
+issues such as database connectivity).
+
 #### Capturing build output
 
 Typically this comes down to two main approaches:
