@@ -34,6 +34,14 @@ upload: be a good netizen, and help others trust code downloaded from you
 Read more at [_Verifying
 dependencies_](https://docs.gradle.org/current/userguide/dependency_verification.html).
 
+> [!NOTE]
+> When running a Gradle build, you may see the `dependencyCheckAnalyze` task
+> take a while.
+> This is as the DependencyCheck plugin pulls down updates for CVEs, the
+> plugin does not notify you of progress.
+> (Contrast with the equivalent Maven plugin which does notify you of
+> progress.)
+
 #### Maven
 
 _Always_ run with the `--strict-checksums` (or `-C`) flag. See
