@@ -128,7 +128,7 @@ value of the Agile approach to software.
 
 ### Goals for this project
 
-* A **containerized**[^1] build that I can run on my laptop and in CI so I have
+* A **containerized** [^3] build that I can run on my laptop and in CI so I have
   confidence in the results, and can deploy to production for real users of my
   work.
 * Shift _problems to the left_ ("to the left" meaning earlier in the development
@@ -143,7 +143,7 @@ value of the Agile approach to software.
   for Modern Java/JVM projects.
   However, if you use a different build tool, the principals still apply.
 
-[^1]: This is the most technical goal, and discussed throughought.
+[^3]: This is the most technical goal, and discussed throughout.
 Think "Docker" for my build.
 
 I want to help with:
