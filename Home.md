@@ -107,6 +107,10 @@ value of the Agile approach to software.
 
 ### Principles for your build
 
+0. _Build agreement_
+    - Is the team onboard with your software build practices?
+    - Do stakeholders understand the broad picture and agree?
+    - Does the build contribute to meeting project goals?
 1. _Make it work_
     - Can I build deployable software that I believe in?
     - Can I as a Day 1 developer build the project locally?
@@ -124,16 +128,23 @@ value of the Agile approach to software.
 
 ### Goals for this project
 
+* A **containerized**[^1] build that I can run on my laptop and in CI so I have
+  confidence in the results, and can deploy to production for real users of my
+  work.
+* Shift _problems to the left_ ("to the left" meaning earlier in the development
+  cycle).
+  You'll get earlier feedback while still having a fast local build.
+  Time spent fixing issues locally is better than waiting on CI to fail, or
+  worse, finding problems when production fails.
 * Starter build scripts for Modern Java/JVM builds in Gradle and Maven, helpful
   for new projects, or refurbishing existing projects
 * Quick solutions for raising project quality and security in your local build
-* Shift _problems to the left_ ("to the left" meaning earlier in the development
-  cycle). You'll get earlier feedback while still having a fast local build.
-  Time spent fixing issues locally is better than waiting on CI to fail, or
-  worse, for production to fail
 * The article focuses on Gradle and Maven: these are the most used build tools
-  for Modern Java/JVM projects. However, if you use a different build tool, the
-  principals still apply
+  for Modern Java/JVM projects.
+  However, if you use a different build tool, the principals still apply.
+
+[^1]: This is the most technical goal, and discussed throughought.
+Think "Docker" for my build.
 
 I want to help with:
 _I am in Day 1 on my project_:
