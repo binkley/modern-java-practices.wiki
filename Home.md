@@ -8,7 +8,7 @@ align="right" width="20%" height="auto"/>
 
 Welcome to the modern-java-practices wiki!
 
-[_Go and try it!_](#try-it)
+[_Go and try it!_](#try-it) &#8592; _for developers_
 
 > [!NOTE]
 > This project's wiki is the size of a small book or pamphlet, all written in
