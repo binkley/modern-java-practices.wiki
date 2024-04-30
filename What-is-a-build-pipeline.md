@@ -161,7 +161,20 @@ question gets more open-ended:
   So "step" is context-dependent.</dd>
 
   <dt>What is "reliable"?</dt>
-  <dd>Now we are getting into a truly open-ended area, one where answers ask
+  <dd>This is really **2 questions**:
+  1. Is my _build_ reliable? Can I trust it from local through production?
+  2. Is my _code_ reliable? Do users and stakeholders have confidence?
+  This project talks about both questions.
+
+  A _key point_ is to **containerize** your build, that is, be able to run
+  your build via Docker in some form (or potentially a VM&mdash;virtual
+  machine) that is identical between local and CI environments.
+  This is what a reliable build looks like.
+  It is the same regardless of running the build on a laptop on a disconnected
+  airplane flight, and running in a multi-machine parallel CI environment.
+
+  Reliable code is much tougher to ensure.
+  Now we are getting into a truly open-ended area, one where answers ask
   more questions:
   <ul>
     <li>If someone wants to measure code quality, can they do so (metrics)?
@@ -173,8 +186,8 @@ question gets more open-ended:
     <li>When there are bugs (and all software has bugs), how fast do fixes
     deploy to production (cycle time)?</li>
   </ul>
-  This project does not answer these, but points you to tools to help you
-  with answers.</dd>
+  This project does not answer these open questions, but points you to tools
+  to help you with answers.</dd>
 
   <dt>What is an "idea"?</dt>
   <dd>There are lots of great ideas to improve your softare or system; they
