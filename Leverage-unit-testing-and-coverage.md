@@ -45,6 +45,43 @@ Current limitations:
 - Maven builds only
 - Single module builds only
 
+### Local tweaks to coverage
+
+It is common to be working on new code, or refactoring existing code, and see
+coverage drop **temporarily**.
+Sometimes you want to work on production code before working on unit tests to
+try out new ideas, etc.
+In this situation, failing the build for low coverage gets in your way.
+
+This project uses properties for picking coverage values so you can get a
+green build before you are ready to make a commit or push commits to share
+with others.
+
+Gradle (a decimal from 0.00 to 1.00 representing percentage):
+- `coverageBranches`
+- `coverageInstructions`
+- `coverageLines`
+
+Maven (a percentage from 0 to 100):
+- `coverage.branches`
+- `coverage.instructions`
+- `coverage.lines`
+
+An example with Maven:
+```
+# Completely disable coverage minimums temporarily
+$ ./mvnw clean verify -Dcoverage.branches=0 -Dcoverage.instructions=0 -Dcoverage.lines=0
+```
+
+### Showing coverage in a badge
+
+One nice feature of systems like GitHub or GitLabs is showing _project badges_
+in the `README.md`, ie, the front page when users look at a project.
+There is no standard badge for showing coverage, but there are several good
+options.
+The example for this project is from Vincent A. Cicirello:
+[jacoco-badge-generator](https://github.com/cicirello/jacoco-badge-generator).
+
 ### Tips
 
 * With Maven, _do use_ the available BOM (bill of materials) for JUnit.
