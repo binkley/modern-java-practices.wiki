@@ -172,6 +172,14 @@ for dependencies.
   and should be a top priority to address. In this project, BCEL is used by
   Spotbugs.
 
+## Going further
+
+OK, you have built software that you trust.
+How do you share that trust with others so they also trust your software?
+
+A good overview comes from GitHub: [_Where does your software (really) come
+from?_](https://github.blog/2024-04-30-where-does-your-software-really-come-from/).
+
 ### TODOs
 
 * How to automate the `-C` (checksum) flag in Maven? See
