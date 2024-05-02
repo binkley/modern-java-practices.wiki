@@ -54,6 +54,18 @@ from this project.
 
 ### Tips
 
+* Ignore edits to `README.md` and similar files in our code repository.
+  This is a simple edit to your CI workflow file:
+  - [GitHub](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#onpushpull_requestpull_request_targetpathspaths-ignore)
+    ```yaml
+    on:
+      push:
+        paths-ignore:
+          # Note the double asterisk; a single asterisk does not suffice
+          - '**.md'
+    ```
+  - [GitLab](https://docs.gitlab.com/ee/ci/yaml/#ruleschanges) is more complex
+    but you can also ignore `README.md` changes to avoid unnecessary CI runs.
 * To disable ASCII colorizing printing as control sequences in CI, or
   Gradle trying to overwrite lines (control sequences make for hard-to-read 
   CI logs), a simple approach is to use an environment setting:
