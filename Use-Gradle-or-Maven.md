@@ -88,6 +88,58 @@ If you have cloned the project, some renames/deletions to consider:
 
 You are ready to make great software.
 
+### Smart configuration
+
+Both Gradle and Maven support a tiered approach to project configuration:
+
+- [Gradle](https://docs.gradle.org/current/userguide/build_environment.html)
+- [Maven](https://books.sonatype.com/mvnref-book/reference/resource-filtering-sect-properties.html)
+
+Take advantage of this!
+That means to lean on configuration settings that follow this sequence of
+preference:
+1. Command-line settings &mdash; use of `-Dfoo=bar` (both) or `-Pfoo=bar`
+   (Gradle) so developers can make immediate changes locally.
+2. Environment settings &mdash; use of settings exported to the local
+   shell/IDE (per developer) or to CI (for project builds for the team).
+3. Project file settings &mdash; **careful** not to share secrets in files
+   committed to source!
+4. System settings &mdash; use of system configuration that goes across
+   projects.
+   A common example might be an environment variable for a shared corporate
+   repository to pull dependencies from.
+
+This project has a simple example providing only command-line and environment
+settings using the NVD API key for OWASP (pulling down CVE data for validating
+dependencies).
+In the examples Gradle and Maven check for settings in this order:
+1. Overrides from the command-line using `owasp.nvdApiKey`.
+2. Fallback to an environment variable using `OWASP_NVD_API_KEY`.
+3. Default to `null` or empty string which the build plugins for Gradle and
+   Maven take to mean "no key provided".
+
+#### Gradle
+
+```groovy
+apiKey = findProperty("owasp.nvdApiKey") ?: System.getenv("OWASP_NVD_API_KEY")
+```
+
+Gradle is a bit subtle here, and you may need to experiment to find the right
+calls for achieving your prefered ordering of values and overrides (for
+example, `providers.environmentVariable("OWASP_NVD_API_KEY")` compiled, but
+did not behave as I hoped even though it is documented in the Gradle guide).
+
+#### Maven
+
+```xml
+<owasp.nvdApiKey>${env.OWASP_NVD_API_KEY}</owasp.nvdApiKey>
+<!-- and further down -->
+<nvdApiKey>${owasp.nvdApiKey}</nvdApiKey>
+```
+
+This was easy and worked out of the box: the declarative syntax for Maven
+shines in this example.
+
 ### Keeping Gradle or Maven up to date
 
 #### Gradle

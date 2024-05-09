@@ -16,6 +16,8 @@
 > configuration, and help local developers in their setups.
 > (This is a mistake I've made, and now have to figure out how to get the API
 > key out of my git history.)
+> See [_Smart configuration_](Use-Gradle-or-Maven#smart-configuration) for
+> more discussion on configuring your API key.
 >
 > I had an email conversation with NVD on this, and their recommendation was
 > along the lines of:
