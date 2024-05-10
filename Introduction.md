@@ -1,0 +1,82 @@
+<a href="https://modernagile.org/" title="Modern Agile">
+<img src="./modern-agile-wheel-english.png" alt="Modern Agile"
+align="right" width="20%" height="auto"/>
+</a>
+
+## Introduction
+
+Hi! I want you to have _awesome builds_ 🟢.
+If you're on a *Java* project, or a project on any [JVM
+language](https://en.wikipedia.org/wiki/List_of_JVM_languages) (Clojure,
+Groovy, JRuby, Java, Jython, Kotlin, Scala, _et al_), this article is for you.
+This article assumes you are using Gradle or Maven for your build locally, and
+in CI.
+Some of you are using other build systems native to your source language.
+Please follow along!
+
+**What is the goal of this article?** I want to highlight modern practies in
+building Java/JVM projects with Gradle or Maven, and provide guidance, or at
+least food for thought.
+The sample Gradle and Maven projects use Java, but most recommendations apply to
+builds for _any_ JVM language.
+I'll never be as clever or as talented as [_why the lucky
+stiff_](http://poignant.guide/book/), but I hope writing this makes you,
+developers, and others happy.
+
+See the wheel to the right?
+_No, you do not need to be agile!_
+(But I encourage you to explore the benefits of Agile.)
+This article is for you regardless of how your team approaches software.
+The point is to _"make people awesome"_ for any project, possibly the most key
+value of the Agile approach to software.
+
+### Principles for your build
+
+0. _Build agreement_
+    - Is the team onboard with your software build practices?
+    - Do stakeholders understand the broad picture and agree?
+    - Does the build contribute to meeting project goals?
+1. _Make it work_
+    - Can I build deployable software that I believe in?
+    - Can I as a Day 1 developer build the project locally?
+    - Can I hand the project off to someone else to try?
+2. _Make it right_
+    - Can I reproduce issues in the CI build, and fix it locally?
+    - Can I find code and security issues from running the build?
+    - Is the code clean? Am I happy to explore the project?
+    - Do I have metrics on the build I can use to drive improvement?
+3. _Make it fast_
+    - Can I run the local build as frequently as I like, and be productive?
+    - Can I have [a fast cycle of code &amp; test](Cycle-time)? What about
+      red-green-refactor?
+    - Can I update my dependencies and plugins quickly and easily?
+
+### Goals for this project
+
+* A **containerized**[^3] build that I can run on my laptop and in CI so I have
+  confidence in the results, and can deploy to production for real users of my
+  work.
+* Shift _problems to the left_ ("to the left" meaning earlier in the development
+  cycle).
+  You'll get earlier feedback while still having a fast local build.
+  Time spent fixing issues locally is better than waiting on CI to fail, or
+  worse, finding problems when production fails.
+* Starter build scripts for Modern Java/JVM builds in Gradle and Maven, helpful
+  for new projects, or refurbishing existing projects
+* Quick solutions for raising project quality and security in your local build
+* The article focuses on Gradle and Maven: these are the most used build tools
+  for Modern Java/JVM projects.
+  However, if you use a different build tool, the principals still apply.
+
+[^3]: This is the most technical goal, and discussed throughout.
+  Think "Docker" for my build.
+
+I want to help with:
+_I am in Day 1 on my project_:
+How do I begin with a local build that supports my team through the project
+lifetime?
+And how do I make others awesome on an existing project?
+
+[_Make people awesome_](https://modernagile.org/) (that means _you_).
+This project is based on the experiences of many, and experiments with Modern
+Java/JVM builds, and shares lessons learned with you.

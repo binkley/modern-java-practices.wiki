@@ -5,9 +5,8 @@ of contents for a page, or for a search box on page title.
 Here is content in an order:
 
 ## Front matter
-### [[Home]]
+### [[Introduction]]
 ### [[Try it]]
-### [Introduction](Home#introduction)
 ### [Recent significant changes](Home#recent-significant-changes)
 ## Preparation topics
 ### [[You and your project]]

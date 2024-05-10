@@ -94,4 +94,6 @@ person using binary installers. Popular choices include:
 [direnv](https://direnv.net/) is more general. Rather than specifying a Java
 version, you edit a `.envrc` file and add JDK-specific environment settings
 (and another other environment settings) just as you would on the command-line.
-Typically set are `PATH` to find `java` and `javac` programs, and `JAVA_HOME`.
+Typically set are `PATH` to find `java` and `javac` programs, and sometimes
+`JAVA_HOME` to find the JDK libraries (though modern `java` and `javac`
+programs typically work this out for themselves).
