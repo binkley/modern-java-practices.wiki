@@ -4,39 +4,39 @@ of contents for a page, or for a search box on page title.
 
 Here is content in an order:
 
-# Front matter
-## [[Home]]
-## [[Try it]]
-## [Introduction](Home#introduction)
-## [Recent significant changes](Home#recent-significant-changes)
-# Preparation topics
-## [[You and your project]]
-## [[Reusing this project]]
-## [[What is a build pipeline]]
-## [[Commits]]
-## [[Cycle time]]
-## [[Getting your project started]]
-## [[The JDK]]
-## [[Use Gradle or Maven]]
-# Pipeline topics
-## [[Setup your CI]]
-## [[Keep local consistent with CI]]
-## [[Maintain your build]]
-## [[Choose your code style]]
-## [[Generate code]]
-## [[Leverage the compiler]]
-## [[Use linting]]
-## [[Use static code analysis]]
-## [[Shift security left]]
-## [[Leverage unit testing and coverage]]
-## [[Use mutation testing]]
-## [[Use integration testing]]
-# Other topics
-## [[Debugging]]
-## [[Performance problems]]
-## [[Other problems]]
-## [[Going further]]
-## [[Samples]]
-# Thank you!
-## [[Contributing]]
-## [[Credits]]
+## Front matter
+### [[Home]]
+### [[Try it]]
+### [Introduction](Home#introduction)
+### [Recent significant changes](Home#recent-significant-changes)
+## Preparation topics
+### [[You and your project]]
+### [[Reusing this project]]
+### [[What is a build pipeline]]
+### [[Commits]]
+### [[Cycle time]]
+### [[Getting your project started]]
+### [[The JDK]]
+### [[Use Gradle or Maven]]
+## Pipeline topics
+### [[Setup your CI]]
+### [[Keep local consistent with CI]]
+### [[Maintain your build]]
+### [[Choose your code style]]
+### [[Generate code]]
+### [[Leverage the compiler]]
+### [[Use linting]]
+### [[Use static code analysis]]
+### [[Shift security left]]
+### [[Leverage unit testing and coverage]]
+### [[Use mutation testing]]
+### [[Use integration testing]]
+## Other topics
+### [[Debugging]]
+### [[Performance problems]]
+### [[Other problems]]
+### [[Going further]]
+### [[Samples]]
+## Thank you!
+### [[Contributing]]
+### [[Credits]]
