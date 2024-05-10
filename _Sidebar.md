@@ -4,9 +4,11 @@ of contents for a page, or for a search box on page title.
 
 Here is content in an order:
 
+# Introduction
 ## [[Home]]
 ## Using this project
 ### [[Try it]]
+# Preparation topics
 ### [[You and your project]]
 ### [[Reusing this project]]
 ### [[Contributing]]
@@ -16,6 +18,7 @@ Here is content in an order:
 ## [[Getting your project started]]
 ## [[The JDK]]
 ## [[Use Gradle or Maven]]
+# Pipeline topics
 ## [[Setup your CI]]
 ## [[Keep local consistent with CI]]
 ## [[Maintain your build]]
@@ -28,9 +31,11 @@ Here is content in an order:
 ## [[Leverage unit testing and coverage]]
 ## [[Use mutation testing]]
 ## [[Use integration testing]]
+# Other topics
 ## [[Debugging]]
 ## [[Performance problems]]
 ## [[Other problems]]
 ## [[Going further]]
 ## [[Samples]]
+# Thank you!
 ## [[Credits]]
