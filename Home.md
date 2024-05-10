@@ -176,9 +176,9 @@ Java/JVM builds, and shares lessons learned with you.
 > features (how you do this depends on the tech for your card/task tracking) to
 > include updating your documentation.
 
-- **IN PROGRESS**: Move sections from `README.md` to the GitHub wiki.
-  This is for breaking up an overlong (11k words) README into digestible
-  sections.
+- Move sections from `README.md` to GitHub wiki pages.
+  This is for breaking up an overlong (14k words and counting) README into
+  digestible sections.
 - Batect: Remove support for Batect as the author has archived that project.
   Please use _Earthly_ for local containerized builds.
   I'll be researching other options, and updating to show those and examples.
