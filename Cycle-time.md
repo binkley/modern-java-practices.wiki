@@ -139,3 +139,29 @@ And ... _there is nothing to change_.
 Your project is in a sweet spot, so be happy.
 However, **keep measuring**: you want to stay in this place, and tracking is
 minimal effort so worth it to stay on top of things.
+
+## Tips
+
+Let says you are most interested locally in the red-green-refactor cycle as
+you write unit tests and passing code, and want to wait until time to push for
+a full local build with style checks and static analysis.
+You can do this!
+
+```bash
+# Run only tests, no other tools to check your code.
+# Wait until "push" time for a full build including all checks
+$ ./gradlew test 
+# OR
+$ ./mvnw test
+```
+
+Then after you are happy with the tests and code, you can look for other
+concerns before sharing work with others:
+
+```bash
+$ ./gradlew clean build
+# OR
+$ ./mvnw clean verify
+# THEN if all is green
+$ git push  # Your commits
+```
