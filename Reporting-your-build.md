@@ -17,18 +17,20 @@ configured your build.
 
 ### Common report formats
 
-You may likely want to save various result reports for example to share with a
-security team at your company.
-There has been progress on this in the open source community with support from
-signicant software companies such as Microsoft and others:
-[SARIF specification and documentation](https://sarifweb.azurewebsites.net/)
-(yes, the home page is _that geeky_ ☺).
-The results file(s) are in JSON.
+#### SARIF
 
-This not a sure thing: a lot of tooling is catching up to provide results in
-this format, so it's a work in progress but a good way to provide common
-result files usable and interchangeabe with other languages (such as
-JavaScript) and tools.
+You may want to save build reports for sharing with other projects or teams,
+or for aggregated reporting, for example to share with a security team at your
+company.
+There has been progress on this in the open source community (OASIS) with
+support from signicant software companies (Microsoft and others):
+[SARIF specification and documentation](https://sarifweb.azurewebsites.net/).
+SARIF writes build result files in JSON.
+
+Tooling is catching up to provide their results as SARIF format when projects
+decide to use this format.
+It is a good way to provide common result files usable and interchangeable
+independent of source language (such as JavaScript) and tools.
 
 There are many sources for reading more, some are:
 - [_SARIF support for code
@@ -39,7 +41,8 @@ There are many sources for reading more, some are:
 - [_How to Get Nice Error Reports Using SARIF in GitHub_](https://dzone.com/articles/how-to-get-nice-error-reports-using-sarif-in-githu)
 
 Presently the _Checkstyle_ plugin for Gradle supports SARIF output.
-As more tooling supports SARIF, I'll update the build and documentation.
+As more tooling supports SARIF, I'll update the sample build scripts and
+documentation.
 
 ### Gradle
 
