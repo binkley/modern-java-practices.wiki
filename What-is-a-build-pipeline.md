@@ -228,34 +228,38 @@ Let's break that up into more detail:
 ```mermaid
 flowchart TB
 
+headerMain["MAIN CODE"]
 generateMain("Possibly generate code<br>(such as with annotations)")
 
 preCompileMain("Pre-compile linting<br>of production code<br>such as code style")
 compileMain("Compiler builds production code<br>or fails with suggestions")
 staticMain("Static analysis of built code<br>such as security and bugs")
 
+headerTest["UNIT TEST"]
 generateTest("Possibly generate code")
 preCompileTest("Pre-compile linting<br>of unit tests")
 compileTest("Compiler builds unit test code")
 staticTest("Static analysis of built code<br>(uncommon for tests but helpful)")
 runTest("Run unit tests<br>THESE are where you spend most time")
 
+headerIntegration["INTEGRATION TEST"]
 generateIntegration("Possibly generate code")
 preCompileIntegration("Pre-compile linting<br>of integration tests")
 compileIntegration("Compiler builds integration test code")
 staticIntegration("Static analysis of built code")
 runIntegration("Run integration tests<br>THESE are often a pain point")
 
+systemIntegration["SYSTEM TEST"]
 generateSystem("Possibly generate code")
 preCompileSystem("Pre-compile linting<br>of system tests")
 compileSystem("Compiler builds system test code")
 staticSystem("Static analysis of built code")
 runSystem("Run system tests<br>THESE need a lot of setup")
 
-generateMain-->preCompileMain-->compileMain-->staticMain
-generateTest-->preCompileTest-->compileTest-->staticTest-->runTest
-generateIntegration-->preCompileIntegration-->compileIntegration-->staticIntegration-->runIntegration
-generateSystem-->preCompileSystem-->compileSystem-->staticSystem-->runSystem
+mainHeader~~~generateMain-->preCompileMain-->compileMain-->staticMain
+testHeader~~~generateTest-->preCompileTest-->compileTest-->staticTest-->runTest
+integrationHeader~~~generateIntegration-->preCompileIntegration-->compileIntegration-->staticIntegration-->runIntegration
+systemHeader~~~generateSystem-->preCompileSystem-->compileSystem-->staticSystem-->runSystem
 ```
 
 And all of this is local **before** pushing to CI!
