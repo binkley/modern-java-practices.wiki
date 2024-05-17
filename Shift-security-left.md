@@ -10,9 +10,35 @@ formats_](Reporting-your-build#common-report-formats), especially SARIF.
 
 ### Checking dependencies
 
-Use checksums and signatures: verify what your build and project downloads!
-When publishing for consumption by others, provide MD5 (checksum) files in your
-upload: be a good netizen, and help others trust code downloaded from you.
+**This is CRITICAL if you have any direct, indirect, or through-plugin
+dependencies on Log4j. Beyond your project, you may be impacted by services you
+call, so check with your organization or external services**
+
+[DependencyCheck](https://owasp.org/www-project-dependency-check/) is the
+current _best tool_ for JVM projects to verify that your project does not rely
+on external code with known security vulnerabilities
+([CVEs](https://cve.mitre.org/)) from the NVD.
+That said, DependencyCheck does impact build times.
+It is smart about caching, but will once a day may take time to download 
+data on any new NVD CVEs, and occasionally the site is down for maintenance.
+You may consider leaving this check in CI-only if you find local build times 
+overly impacted.
+Leaving these checks to CI-only is a tradeoff between "shifting security left", 
+and speed for local builds.
+I lean towards _security first_; however, you know your circumstances
+best.
+
+> [!IMPORTANT]
+> This project fails the build if finding any CVEs for the current version of
+> any dependency.
+
+Your build should fail, too. It is a _red flag_ to you to consider the CVE, what
+impact the vulnerable dependency has, and if you are comfortable with a
+vulnerable dependency.
+It is rarely (if ever) the case you keep a vulnerable version of a dependency.
+However, there are also "false positives": see
+[`config/owasp-suppressions.xml`](https://github.com/binkley/modern-java-practices/blob/master/config/owasp-suppressions.xml)
+for examples of handling these.
 
 The best current tooling with Gradle or Maven uses the [DependencyCheck
 plugin](https://owasp.org/www-project-dependency-check/).
@@ -85,37 +111,6 @@ An alternative is to declare _each_ repository in your user `settings.xml` and
 ([Earthly](#keep-local-consistent-with-ci)
 and [GitHub Actions](#setup-your-ci) are discussed both above.)
 
-### Dependency check
-
-**This is CRITICAL if you have any direct, indirect, or through-plugin
-dependencies on Log4j. Beyond your project, you may be impacted by services you
-call, so check with your organization or external services**
-
-[DependencyCheck](https://owasp.org/www-project-dependency-check/) is the
-current _best tool_ for JVM projects to verify that your project does not rely
-on external code with known security vulnerabilities
-([CVEs](https://cve.mitre.org/)) from the NVD.
-That said, DependencyCheck does impact build times.
-It is smart about caching, but will once a day may take time to download 
-data on any new NVD CVEs, and occasionally the site is down for maintenance.
-You may consider leaving this check in CI-only if you find local build times 
-overly impacted.
-Leaving these checks to CI-only is a tradeoff between "shifting security left", 
-and speed for local builds.
-I lean towards _security first_; however, you know your circumstances
-best.
-
-**This project fails the build if finding any CVEs for the current version of
-any dependency.**
-
-Your build should fail, too. It is a _red flag_ to you to consider the CVE, what
-impact the vulnerable dependency has, and if you are comfortable with a
-vulnerable dependency.
-It is rarely (if ever) the case you keep a vulnerable version of a dependency.
-However, there are also "false positives": see
-[`config/owasp-suppressions.xml`](https://github.com/binkley/modern-java-practices/blob/master/config/owasp-suppressions.xml)
-for examples of handling these.
-
 ### Automate scanning for secrets
 
 One key to shifting security left is avoiding secrets (passwords, private
@@ -153,6 +148,12 @@ earlier, first run `./gradlew dependencyCheckPurge` to clear out the local
 cache schema of CVEs.
 DependencyCheck moved to schema v2 in 7.x.x from v1 in 6.x.x and earlier, 
 and the 7.0.0 Gradle plugin fails with the older schema version.
+
+### Verifying your project to others
+
+Use checksums and signatures: verify what your build and project downloads!
+When publishing for consumption by others, provide MD5 (checksum) files in your
+upload: be a good netizen, and help others trust code downloaded from you.
 
 ### Dependabot
 
