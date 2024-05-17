@@ -217,8 +217,54 @@ flowchart LR
 
 local("Local build")
 ci("CI build")
-ready("Ready to deploy")
+ready("Ready to show users")
 
 local-->|Push code|ci
 ci-->|Green build|ready
 ```
+
+Let's break that up into more detail:
+
+```mermaid
+flowchart TB
+
+generateMain("Possibly generate code<br>(such as with annotations)")
+
+preCompileMain("Pre-compile linting<br>of production code<br>such as code style")
+compileMain("Compiler builds production code<br>or fails with suggestions")
+staticMain("Static analysis of built code<br>such as security and bugs")
+
+generateTest("Possibly generate code")
+preCompileTest("Pre-compile linting<br>of unit tests")
+compileTest("Compiler builds unit test code")
+staticTest("Static analysis of built code<br>(uncommon for tests but helpful)")
+runTest("Run unit tests<br>THESE is where you spend most time")
+
+generateIntegration("Possibly generate code")
+preCompileIntegration("Pre-compile linting<br>of integration tests")
+compileIntegration("Compiler builds integration test code")
+staticIntegration("Static analysis of built code")
+runIntegration("Run integration tests<br>THESE is often a pain point")
+
+generateSystem("Possibly generate code")
+preCompileSystem("Pre-compile linting<br>of system tests")
+compileSystem("Compiler builds system test code")
+staticSystem("Static analysis of built code")
+runSystem("Run system tests<br>THESE need a lot of setup")
+
+generateMain-->preCompileMain-->compileMain-->staticMain
+generateTest-->preCompileTest-->compileTest-->staticTest-->runTest
+generateIntegration-->preCompileIntegration-->compileIntegration-->staticIntegration-->runIntegration
+generateSystem-->preCompileSystem-->compileSystem-->staticSystem-->runSystem
+```
+
+And all of this is local **before** pushing to CI!
+
+Everything depends on how you arrange the different layers of your test
+pyramid:
+![test pyramid](./test-pyramid.png).
+
+Common examples range from "everything in CI can be done local" including
+setting up other databases and remote systems, to "only CI can talk to other
+systems" in which case you need to babysit code pushes in CI to ensure they
+worked (a _build monitor_ is helpful for this).
