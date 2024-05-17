@@ -215,8 +215,8 @@ A pipeline for local developers through CI ready to deploy looks like:
 ```mermaid
 flowchart LR
 
-local("Local build")
-ci("CI build")
+local("Local all green")
+ci("CI all green")
 ready("Ready to show users")
 
 local-->|Push code|ci
