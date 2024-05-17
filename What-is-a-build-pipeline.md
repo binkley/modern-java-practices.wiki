@@ -262,12 +262,10 @@ headerSystem~~~generateSystem-->preCompileSystem-->compileSystem-->staticSystem-
 ```
 
 And all of this is local **before** pushing to CI!
+But your _build_ does this for you: you are writing the code and tests, and
+adjusting the build to meet your needs.
 
-Everything depends on how you arrange the different layers of your test
-pyramid:
-![test pyramid](./test-pyramid.png).
-
-Common examples range from "everything in CI can be done local" including
-setting up other databases and remote systems, to "only CI can talk to other
-systems" in which case you need to babysit code pushes in CI to ensure they
-worked (a _build monitor_ is helpful for this).
+Common examples of local-vs-CI steps range from "everything in CI can be done
+local" including setting up other databases and remote systems, to "only CI
+can talk to other systems" in which case you need to babysit code pushes in CI
+to ensure they worked (a _build monitor_ is helpful for this).
