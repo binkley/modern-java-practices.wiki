@@ -39,6 +39,15 @@ Current tooling that support SARIF report format includes:
 When looking for SARIF files in your build directory, typical file names are
 `*.sarif`.
 
+Here are sample files from Gradle:
+- [Checkstyle main](./sarif-gradle-checkstyle-main.json)
+- [Checkstyle test](./sarif-gradle-checkstyle-test.json)
+- [Checkstyle integrationTest](./sarif-gradle-checkstyle-integrationTest.json)
+- [SpotBugs main](./sarif-gradle-spotbugs-main.json)
+
+And from Maven:
+- [SpotBugs main](./sarif-maven-spotbugs-main.json)
+
 There are many sources for reading more, some are:
 - [_SARIF support for code
   scanning_](https://docs.github.com/en/code-security/code-scanning/integrating-with-code-scanning/sarif-support-for-code-scanning)
