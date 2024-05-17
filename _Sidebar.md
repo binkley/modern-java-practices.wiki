@@ -11,7 +11,7 @@ Here is content in an order:
 ## Preparation topics
 ### [[You and your project]]
 ### [[Reusing this project]]
-### [[What is a build pipeline]]
+### [What is a build pipeline?](What-is-a-build-pipeline)
 ### [[Cycle time]]
 ### [[Commits]]
 ### [[Getting your project started]]
