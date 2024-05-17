@@ -1,5 +1,9 @@
 # What is a build pipeline?
 
+## The 10k-foot view
+
+(_Jump to the [ground view](#ground-view)._)
+
 The point of this project is to show you ways to improve your _build
 pipeline_.
 But what is a build pipeline?
@@ -16,7 +20,7 @@ But that definition begs further questions:
 * What is an "idea"?
 
 Rather than overload you with a bunch of text, let me show you some diagrams
-(imagine you and I are together at a whiteboard):
+to explain the questions (imagine you and I are together at a whiteboard):
 
 ```mermaid
 flowchart TB
@@ -129,7 +133,7 @@ down the parts.
 The goal is to make your project _awesome_ for yourself, for other developers,
 and for your users.
 
-## Really answer the questions
+### Really answer the questions
 
 Enough teasing, let's answer the questions. Notice that each answer to a
 question gets more open-ended:
@@ -204,4 +208,17 @@ question gets more open-ended:
   This project shows you means to approach that happy place.</dd>
 </dl>
 
-**Let's dig in together!**
+## The ground view
+
+A pipeline for local developers through CI ready to deploy looks like:
+
+```mermaid
+flowchart LR
+
+local("Local build")
+ci("CI build")
+ready("Ready to deploy")
+
+local-->|Push code|ci
+ci-->|Green build|ready
+```
