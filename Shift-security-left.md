@@ -14,27 +14,44 @@ Use checksums and signatures: verify what your build and project downloads!
 When publishing for consumption by others, provide MD5 (checksum) files in your
 upload: be a good netizen, and help others trust code downloaded from you.
 
+The best current tooling with Gradle or Maven uses the [DependencyCheck
+plugin](https://owasp.org/www-project-dependency-check/).
+
 > [!NOTE]
 > As per the [Attribution request from
 > NVD](https://nvd.nist.gov/developers/request-an-api-key):
 > _This product uses the NVD API but is not endorsed or certified by the NVD_.
 
+DependencyCheck works out of the box.
+However, for faster build times (especially when local), consider using an
+_API key_ for faster pulls of NVD data (CVE security issues).
+
+[Requesting a key](https://nvd.nist.gov/developers/request-an-api-key) is
+simple:
+0. Check if your project already has an NVD API key to use.
+   If not:
+1. Go to the linked request page.
+2. Fill in the fields.
+3. Accept the terms.
+4. Check for an email to the address you provided.
+5. In the email, use the link and **save** the API key in the resulting web
+   page.
+6. Include the key in your build but _do not share_ the key and _do not commit
+   it to source_.
+
+Repeat for each separate project.
+
+The sample code uses the `OWASP_NVD_API_KEY` environment variable and Gradle
+and Maven automatically pick this up.
+In single projects you can use the key in your `~/.bashrc` file (loaded each
+time you log in):
+```bash
+export OWASP_NVD_API_KEY=<the key you got from NVD>
+```
+
 > [!NOTE]
-> DependencyCheck works out of the box.
-> However, for faster build times (especially when local), consider using an
-> [_API key_](https://github.com/jeremylong/DependencyCheck/issues/6117) for
-> faster pulls of NVD (CVE security issue) data.
->
-> It is tempting to hard-code the API key into your Gradle or Maven build
-> scripts: **avoid this**; better is to put it into your CI environment
-> configuration, and help local developers in their setups.
-> (This is a mistake I've made, and now have to figure out how to get the API
-> key out of my git history.)
-> See [_Smart configuration_](Use-Gradle-or-Maven#smart-configuration) for
-> more discussion on configuring your API key.
->
-> I had an email conversation with NVD on this, and their recommendation was
-> along the lines of:
+> I had an email conversation with NVD on how best to use the key, and their
+> recommendation was along the lines of:
 > - Use separate NVD API keys for each public or shared project.
 > - For personal projects, it is OK to use a single key for yourself across
 >   your personal projects.
@@ -93,8 +110,11 @@ any dependency.**
 
 Your build should fail, too. It is a _red flag_ to you to consider the CVE, what
 impact the vulnerable dependency has, and if you are comfortable with a
-vulnerable dependency. It is rarely (if ever) the case you keep a vulnerable
-version of a dependency.
+vulnerable dependency.
+It is rarely (if ever) the case you keep a vulnerable version of a dependency.
+However, there are also "false positives": see
+[`config/owasp-suppressions.xml`](https://github.com/binkley/modern-java-practices/blob/master/config/owasp-suppressions.xml)
+for examples of handling these.
 
 ### Automate scanning for secrets
 
@@ -104,18 +124,6 @@ identifiers, etc.) in your source code, commit history, and so on.
 GitHub and other repository services offer secrets scanning out of the box:
 [Secret scanning alerts are now available (and free) for all public
 repositories](https://github.blog/2023-02-28-secret-scanning-alerts-are-now-available-and-free-for-all-public-repositories/).
-
-#### Tips
-
-* To open the report for DependencyCheck, build locally and use the
-  `<project root>/build/reports/` (Gradle) or
-  `<project root/target/` (Maven) path.
-  The path shown in a Docker build is relative to the interior of the container
-* Sometimes you may want to refresh your local cache of the NVD files
-  (DependencyCheck may suggest this):
-  - Gradle: `./gradlew dependencyCheckPurge depenedencyCheckUpdate`
-  - Maven: `./mvnw dependency-check:purge dependency-check:update-only`
-* Note that this project uses the latest version of to DependencyCheck 
 
 #### Notes
 
@@ -159,14 +167,30 @@ for dependencies.
 
 ### Tips
 
-* See the "Tips" section of [Gradle or Maven](#use-gradle-or-maven)
+It is tempting to hard-code the API key into your Gradle or Maven build
+scripts: **avoid this**; better is to put it into your CI environment
+configuration, and help local developers in their setups.
+(This is a mistake I've made, and now have to figure out how to get the API
+key out of my git history.)
+
+* To open the report for DependencyCheck, build locally and use the
+  `<project root>/build/reports/` (Gradle) or
+  `<project root/target/` (Maven) path.
+  The path shown in a Docker build is relative to the interior of the container
+* Sometimes you may want to refresh your local cache of the NVD files
+  (DependencyCheck may suggest this):
+  - Gradle: `./gradlew dependencyCheckPurge depenedencyCheckUpdate`
+  - Maven: `./mvnw dependency-check:purge dependency-check:update-only`
+* See [_Smart configuration_](Use-Gradle-or-Maven#smart-configuration) for
+  more discussion on configuring your API key.
+* See the "Tips" section of [Gradle or Maven](#use-gradle-or-maven).
 * With GitHub actions, consider adding a tool such as
   [Dependabot](https://dependabot.com/), which automatically files GitHub issues
   for known dependency vulnerabilities. See
-  [earlier in this document](#dependabot) for an example
+  [earlier in this document](#dependabot) for an example.
 * You can _temporarily_ disable OWASP dependency checking via
   `-Dowasp.skip=true` for either Gradle or Maven, for example if the OWASP site
-  is down for maintenance, and you cannot update the local CVE cache
+  is down for maintenance, and you cannot update the local CVE cache.
 * The *log4shell security vulnerabilities*
   ([CVE-2021-44228](https://nvd.nist.gov/vuln/detail/CVE-2021-44228),
   [CVE-2021-45046]((https://nvd.nist.gov/vuln/detail/CVE-2021-45046)),
@@ -176,7 +200,7 @@ for dependencies.
   use `log4j`, local testing shows that the `DependencyCheck` plugin for either
   Gradle or Maven fails build when you use an older, insecure version
   of `log4j-core` indirectly. Note that Gradle 7.3.3+ itself fails your build if
-  it detect a dependency on a vulnerable version of `log4j-core`
+  it detect a dependency on a vulnerable version of `log4j-core`.
 * The *BCEL security vulnerability*
   ([CVE-2022-42920](https://www.opencve.io/cve/CVE-2022-42920)) is critical,
   and should be a top priority to address. In this project, BCEL is used by
