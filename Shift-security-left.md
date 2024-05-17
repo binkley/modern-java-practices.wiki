@@ -25,8 +25,13 @@
 > - For personal projects, it is OK to use a single key for yourself across
 >   your personal projects.
 
+> [!NOTE]
+> As per the [Attribution request from
+> NVD](https://nvd.nist.gov/developers/request-an-api-key):
+> _This product uses the NVD API but is not endorsed or certified by the NVD_.
+
 See also [_Common report
-formats_](Reporting-your-build#common-report-formats).
+formats_](Reporting-your-build#common-report-formats), especially SARIF.
 
 ### Checking dependencies
 
