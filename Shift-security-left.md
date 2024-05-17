@@ -5,6 +5,20 @@
 * [DependencyCheck](https://owasp.org/www-project-dependency-check/) &mdash;
   verify your project dependencies against know security issues
 
+See also [_Common report
+formats_](Reporting-your-build#common-report-formats), especially SARIF.
+
+### Checking dependencies
+
+Use checksums and signatures: verify what your build and project downloads!
+When publishing for consumption by others, provide MD5 (checksum) files in your
+upload: be a good netizen, and help others trust code downloaded from you.
+
+> [!NOTE]
+> As per the [Attribution request from
+> NVD](https://nvd.nist.gov/developers/request-an-api-key):
+> _This product uses the NVD API but is not endorsed or certified by the NVD_.
+
 > [!NOTE]
 > DependencyCheck works out of the box.
 > However, for faster build times (especially when local), consider using an
@@ -24,20 +38,6 @@
 > - Use separate NVD API keys for each public or shared project.
 > - For personal projects, it is OK to use a single key for yourself across
 >   your personal projects.
-
-> [!NOTE]
-> As per the [Attribution request from
-> NVD](https://nvd.nist.gov/developers/request-an-api-key):
-> _This product uses the NVD API but is not endorsed or certified by the NVD_.
-
-See also [_Common report
-formats_](Reporting-your-build#common-report-formats), especially SARIF.
-
-### Checking dependencies
-
-Use checksums and signatures: verify what your build and project downloads!
-When publishing for consumption by others, provide MD5 (checksum) files in your
-upload: be a good netizen, and help others trust code downloaded from you
 
 #### Gradle
 
