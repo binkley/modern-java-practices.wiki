@@ -42,8 +42,10 @@ When looking for SARIF files in your build directory, typical file names are
 Here are sample files from Gradle:
 - [Checkstyle main](./sarif-gradle-checkstyle-main.json)
 - [Checkstyle test](./sarif-gradle-checkstyle-test.json)
-- [Checkstyle integrationTest](./sarif-gradle-checkstyle-integrationTest.json)
+- [Checkstyle integration test](./sarif-gradle-checkstyle-integrationTest.json)
 - [SpotBugs main](./sarif-gradle-spotbugs-main.json)
+- [SpotBugs test](./sarif-gradle-spotbugs-test.json)
+- [SpotBugs integration test](./sarif-gradle-spotbugs-integrationTest.json)
 
 > [!NOTE]
 > The Checkstyle SARIF files show no results as there were no style
