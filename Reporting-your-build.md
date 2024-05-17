@@ -45,6 +45,10 @@ Here are sample files from Gradle:
 - [Checkstyle integrationTest](./sarif-gradle-checkstyle-integrationTest.json)
 - [SpotBugs main](./sarif-gradle-spotbugs-main.json)
 
+> [!NOTE]
+> The Checkstyle SARIF files show no results as there were no style
+> violations.
+
 And from Maven:
 - [SpotBugs main](./sarif-maven-spotbugs-main.json)
 
