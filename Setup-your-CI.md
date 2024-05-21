@@ -82,6 +82,6 @@ from this project.
 * With Maven, use the `--no-transfer-progress` flag for CI: this avoids spamming
   CI logs with download progress messages
 * For GitHub Actions, you may find a tool like
-  [`act`](https://github.com/nektos/act) useful for running CI actions locally
-  (it may not work for all projects, however, depending on your actions)
+  [`act`](https://nektosact.com/introduction.html) useful for locally trying
+  your CI before you push `.github/workflow` changes
 
