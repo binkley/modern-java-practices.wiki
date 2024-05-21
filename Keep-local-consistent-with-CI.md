@@ -19,15 +19,15 @@ development process before commits are shared.
 
 > [!NOTE]
 > The image for this chapter came from whiteboard discussion with teammates.
-> The idea is that:
-> - Code should flow from developers to production as quickly as possible so
+> The key ideas are:
+> - _Code_ should flow from developers to production as quickly as possible so
 >   they can address as many issues as possible before users see those, and
 >   minimize current work clashing with future work.
-> - The environment should flow from production to developers (ie, local and
+> - The _environment_ should flow from production to developers (ie, local and
 >   CI are very similar to production) so that code and tests match what users
 >   will see.
 >
-> These counter directions together increase quality and decrease surprises.
+> These counter directions together increase quality, and decrease surprises.
 
 ### Setup local CI
 
