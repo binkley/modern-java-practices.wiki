@@ -17,6 +17,18 @@ Ideally, excepting truly environment-specific, your local build should fail
 when CI would also fail so that you can catch problems earlier in your
 development process before commits are shared.
 
+> [!NOTE]
+> The image for this chapter came from whiteboard discussion with teammates.
+> The idea is that:
+> - Code should flow from developers to production as quickly as possible so
+>   they can address as many issues as possible before users see those, and
+>   minimize current work clashing with future work.
+> - The environment should flow from production to developers (ie, local and
+>   CI are very similar to production) so that code and tests match what users
+>   will see.
+>
+> These counter directions together increase quality and decrease surprises.
+
 ### Setup local CI
 
 Reflecting the principle that local builds should be like CI builds, some
