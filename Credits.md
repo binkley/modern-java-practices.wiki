@@ -6,6 +6,7 @@ Many thanks to:
 * [Sam Gammon](https://github.com/sgammon)
 * [Kristoffer Haugsbakk](https://github.com/LemmingAvalanche)
 * [Sergei Bukharov](https://github.com/Bukharovsi)
+* [John Libby](https://github.com/jwlibby)
 * [Thoughtworks](https://www.thoughtworks.com/radar/techniques/build-pipelines)
   and many, many colleagues from whom I learned everything
 
