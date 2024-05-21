@@ -39,4 +39,4 @@ Here is content in an order:
 ### [[Samples]]
 ## Thank you!
 ### [[Contributing]]
-### [[Credits]]
+### [[Acknowledgements]]

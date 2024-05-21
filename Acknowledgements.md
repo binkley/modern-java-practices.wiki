@@ -1,4 +1,4 @@
-## Credits
+## Acknowledgements
 
 Many thanks to:
 
