@@ -13,10 +13,8 @@ When using GitHub, a simple starting point is
 [`ci-earthly-gradle.yml`](https://github.com/binkley/modern-java-practices/blob/master/.github/workflows/ci-earthly-gradle.yml)
 or
 [`ci-earthly-maven.yml`](https://github.com/binkley/modern-java-practices/blob/master/.github/workflows/ci-earthly-maven.yml)
-(GitLab is similar, but as this project is hosted in GitHub, there is not a 
-simple means to demonstrate CI for GitLab).
-This project includes a workflows for Gradle and Maven in a container such as
-_Earthly_.
+This project includes a workflows for Gradle and Maven in the _Earthly_
+container.
 
 If you use GitLab, read about the equivalent pipelines in
 [_GitLab CI/CD_](https://docs.gitlab.com/ee/ci/), or for Jenkins in
@@ -81,7 +79,3 @@ from this project.
   for details
 * With Maven, use the `--no-transfer-progress` flag for CI: this avoids spamming
   CI logs with download progress messages
-* For GitHub Actions, you may find a tool like
-  [`act`](https://nektosact.com/introduction.html) useful for locally trying
-  your CI before you push `.github/workflow` changes
-

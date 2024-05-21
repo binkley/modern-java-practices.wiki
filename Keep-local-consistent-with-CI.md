@@ -22,17 +22,20 @@ development process before commits are shared.
 Reflecting the principle that local builds should be like CI builds, some
 tools that greatly help:
 
+* [Earthly](https://earthly.dev/) ensures your build is in a container, and
+  reproducible for everyone.
+  Earthly assumes a local install of the command-line tool: there is no
+  automated install from a script (_ie_, no equivalent of `./gradlew` or
+  `./mvnw`).
+  You can install Earthly locally with [_Get
+  Earthly_](https://earthly.dev/get-earthly) page.
 * [Dagger](https://dagger.io/) ensures your build is in a container, and
   reproducible for everyone.
   If you like programming your build with Gradle, you may appreciate
   programming your pipeline in Dagger.<br>
-  **TODO** Provide an example script for Dagger.
-* [Earthly](https://earthly.dev/) ensures your build is in a container, and
-  reproducible for everyone.
-  Earthly assumes a local install:
-  there is no automated install from a script.
-  You can install Earthly locally from [_Get
-  Earthly_](https://earthly.dev/get-earthly) page.
+* For GitHub Actions, you may find a tool like
+  [`act`](https://nektosact.com/introduction.html) useful for locally trying
+  your CI before you push `.github/workflows` changes.
 
 > [!NOTE]
 > For a long while, this project relied on [Batect](https://batect.dev/).
