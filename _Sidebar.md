@@ -31,7 +31,7 @@ Here is content in an order:
 ### [[Use mutation testing]]
 ### [[Use integration testing]]
 ## Other topics
-### [[Reporting your build]]
+### [[Logging and reporting your build]]
 ### [[Debugging]]
 ### [[Performance problems]]
 ### [[Other problems]]
