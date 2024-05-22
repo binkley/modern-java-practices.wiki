@@ -8,6 +8,33 @@
 See also [_Common report
 formats_](Reporting-your-build#common-report-formats), especially SARIF.
 
+### Use secrets wisely
+
+There are many examples of builds needing secrets such as cloud credentials,
+passwords, sensitive user information, etc.
+This project uses the `OWASP_NVD_API_KEY` as an example to both illustrate
+safe passing of secrets to local and CI builds, and how a containerized build
+(Earthly) can help you with this.
+
+For Earthly and GitHub, some helpful documentation:
+- https://docs.earthly.dev/docs/guides/best-practices#use-secret-not-args-to-pass-secrets-to-the-build
+- https://docs.earthly.dev/docs/guides/secrets
+- https://docs.github.com/en/actions/security-guides/using-secrets-in-github-actions
+
+The sample build scripts for Gradle and Maven assume an `OWASP_NVD_API_KEY`
+environment variable &mdash; but still work without one, just more slowly when
+updating CVEs for dependency checking.
+And the sample Earthly configuration and sample command-line scripts show how
+to pass secrets from an environment variable into your containerized build.
+And the sample GitHub workflow files for CI bring the secret from your GitHub
+project configuration into the build pipeline.
+
+The end result is that `OWASP_NVD_API_KEY` is handled as a secret when:
+- Building locally directly (calling `./gradlew` or `./mvnw`)
+- Building locally with a containerized build (Earthly)
+- Building in CI directly in Gradle or Maven
+- Building in CI with a containerized build
+
 ### Checking dependencies
 
 **This is CRITICAL if you have any direct, indirect, or through-plugin
