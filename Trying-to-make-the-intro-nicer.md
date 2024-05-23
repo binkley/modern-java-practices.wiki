@@ -1,5 +1,5 @@
 ![A typical build pyramid](https://raw.githubusercontent.com/wiki/binkley/modern-java-practices/img/pyramid.png)
-_Ex. 1 A typical build pyramid_
+_Ex. 1 -  A typical build pyramid_
 
 Consider the above diagram for what a typical build/test pyramid might look like.  Many developers may be familiar with something like this, but upon starting a new project, working with a new client or even starting a new job, one of the first questions might be: when should these things happen?  Should my IDE do some of these things automatically?  Do I want them to happen before I make a local commit, before I push to a server somewhere or even later?  There are many tradeoffs to consider with regards to this question.  For instance, the more types of tests you run locally, the faster you get feedback.  On the other hand, the more time you spend gathering feedback, the less time you spend coding.
 
