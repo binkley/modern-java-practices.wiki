@@ -53,7 +53,7 @@ value of the Agile approach to software.
 
 ### Goals for this project
 
-* A **containerized**[^3] build that I can run on my laptop and in CI so I have
+* A **containerize build**[^3] that I can run on my laptop and in CI so I have
   confidence in the results, and can deploy to production for real users of my
   work.
 * Shift _problems to the left_ ("to the left" meaning earlier in the development
