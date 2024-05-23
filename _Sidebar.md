@@ -5,6 +5,7 @@ of contents for a page, or for a search box on page title.
 Here is content in an order:
 
 ## Front matter
+### [[Acknowledgements]]
 ### [[Introduction]]
 ### [[Try it]]
 ### [Recent significant changes](Home#recent-significant-changes)
@@ -39,4 +40,3 @@ Here is content in an order:
 ### [[Samples]]
 ## Thank you!
 ### [[Contributing]]
-### [[Acknowledgements]]
