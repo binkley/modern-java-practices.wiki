@@ -1,7 +1,44 @@
 ## Monitoring and reporting your build
 
+There are several senses of "how to track" your build:
+- (monitoring) I want to see build results locally.<br>
+  Your local command line or IDE does that now, but maybe you focus elsewhere
+  for a time, and would like notification.
+- (monitoring) I want to see my build work in CI.<br>
+  You can monitor the web page for your build in CI, but again, you'd like to
+  focus elsewhere.
+- (reporting) When you check your build outcome, you'd like relevant
+  information when it fails, and ignore things when it passes.
+- (reporting) You'd like build reports that you can share, or use as inputs to
+  other tools.
+
+[_Logging_](#logging) is a key topic for monitoring and reporting.
+The easiest sense of "logging" is _did it pass or fail_?
+All tooling supports pass/fail checking: it is simply checking the _exit
+status_ of Gradle or Maven.
+
+> [!NOTE]
+> _Exit status_ is simply **a numeric code**.
+> For containers and command line, with Linux/Mac/Windows, a `0` exit code is
+> success, and any non-zero exit code is a failure.
+> (And older Windows does not always respect the exit code though Gradle and
+> Maven do.)
+> Typically a failure exit code refers to some kind of message with more
+> information, however this is hit-or-miss as systems and tools disagree on
+> what non-0 codes should indicate.
+> This is akin to the [xkcd _Traffic Lights_ joke](https://xkcd.com/1116/).
+
+### Monitoring
+
+### Reporting
+
 Both Gradle and Maven plugins produce reports in multiple formats for you to
-peruse and reuse.
+peruse and reuse, however they do not notify you on your desktop or mobile
+device.
+And there will be a wealth of information in the reports, so you need to scan
+carefully to find reasons for a build breaking, or for ways to improve the
+build.
+
 If you are unsure where a report appears, try searching in the `build`
 (Gradle) or `target` (Maven) directories.
 An example with the command line after a full local build:
@@ -15,7 +52,7 @@ $ find ./target -name \*.html  # Maven
 Exact reporting formats and file extensions in your search depend on how you
 configured your build.
 
-### Logging
+#### Logging
 
 There are two kinds of logging from the build:
 1. Output you want to see
@@ -31,9 +68,9 @@ success and not the details; and even for a green build, if you are working on
 tuning build performance, you may want to see everything.
 How is are build scripts to know what you want to see?
 
-### Common report formats
+#### Common report formats
 
-#### SARIF
+##### SARIF
 
 You may want to save build reports for sharing with other projects or teams,
 or for aggregated reporting, for example to share with a security team at your
