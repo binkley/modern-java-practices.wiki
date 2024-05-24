@@ -8,7 +8,9 @@ Many thanks to:
 * [Sergei Bukharov](https://github.com/Bukharovsi)
 * [John Libby](https://github.com/jwlibby)
 * [Thoughtworks](https://www.thoughtworks.com/radar/techniques/build-pipelines)
-  and many, many colleagues from whom I learned everything
+  and many, many colleagues from whom I learned everything.
+  Special thanks to Brandon Byars and Martin Fowler for inspiriation and
+  advice.
 
 All suggestions and ideas welcome!
 Please [file an
