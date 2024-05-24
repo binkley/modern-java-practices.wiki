@@ -1,4 +1,4 @@
-## Logging and reporting your build
+## Monitoring and reporting your build
 
 Both Gradle and Maven plugins produce reports in multiple formats for you to
 peruse and reuse.
