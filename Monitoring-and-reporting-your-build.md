@@ -21,8 +21,7 @@ status_ of Gradle or Maven.
 > _Exit status_ is simply **a numeric code**.
 > For containers and command line, with Linux/Mac/Windows, a `0` exit code is
 > success, and any non-zero exit code is a failure.
-> (And older Windows does not always respect the exit code though Gradle and
-> Maven do.)
+>
 > Typically a failure exit code refers to some kind of message with more
 > information, however this is hit-or-miss as systems and tools disagree on
 > what non-0 codes should indicate.
