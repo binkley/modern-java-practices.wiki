@@ -1,5 +1,7 @@
 ## Shift security left
 
+_Special thanks to Dan Wallach for ideas and review of this chapter._
+
 * [Find known bad code patterns](https://find-sec-bugs.github.io/) &mdash; a
   plugin for SpotBugs
 * [DependencyCheck](https://owasp.org/www-project-dependency-check/) &mdash;
