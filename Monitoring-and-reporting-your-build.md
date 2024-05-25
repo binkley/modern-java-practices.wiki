@@ -29,6 +29,24 @@ status_ of Gradle or Maven.
 
 ### Monitoring
 
+A useful feature of modern CI systems is **chatops**, that is, interacting
+with remote systems over online chat.
+Some examples (and the landscape of options is huge):
+- Notifications for build status in CI
+- Creating project issues "on the fly" over chat
+- Using chat conversations with others as comments on PRs or issues
+- Deploying from CI without going to a web page
+
+There are too many features and combinations of systems to mention them all
+(the topic is worth a book in itself).
+You should research what add-ons or plugins are available for your chat
+system.
+
+An obvious one to try is integration with your source forge (GitHub, GitLabs,
+etc) or CI system (Jenkins, etc.).
+GitHub itself provides chatops features in PRs and Issues, for example, asking
+Dependabot to rescan your dependencies.
+
 ### Reporting
 
 Both Gradle and Maven plugins produce reports in multiple formats for you to
