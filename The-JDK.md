@@ -34,24 +34,6 @@ choice for the JDK.
 > keep your project up to date, and pickup key improvements and security
 > fixes.
 
-### Tips
-
-* In Maven, use a property to _fix_ the version of Java in place. But note
-  naming for that property: `java.version` is defined by the JVM, and Maven
-  creates a matching property. Recommended is to define your Java version with
-  the `jdk.version` property, which has no collision with pre-defined
-  properties.
-* In Gradle, use the `javaToolchains` task to investigate issues with
-  mismatching or confusing build paths, project configuration, and Gradle
-  sorting it out. This is an issue for local-only builds; local builds using a
-  container (such as via
-  [_Earthly_](Keep-local-consistent-with-CI#setup-local-ci)) lower these
-  concerns.
-* In GitHub Actions, building supports cross-checking multiple JVM versions,
-  use
-  [the `matrix` feature](https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs).
-  See [the example GitHub actions](./.github/workflows/ci-earthly-maven.yml).
-
 ### Managing your Java environment
 
 Two best-of-class tools come to mind to manage your JDK environment in projects:
@@ -97,3 +79,21 @@ version, you edit a `.envrc` file and add JDK-specific environment settings
 Typically set are `PATH` to find `java` and `javac` programs, and sometimes
 `JAVA_HOME` to find the JDK libraries (though modern `java` and `javac`
 programs typically work this out for themselves).
+
+### Tips
+
+* In Maven, use a property to _fix_ the version of Java in place. But note
+  naming for that property: `java.version` is defined by the JVM, and Maven
+  creates a matching property. Recommended is to define your Java version with
+  the `jdk.version` property, which has no collision with pre-defined
+  properties.
+* In Gradle, use the `javaToolchains` task to investigate issues with
+  mismatching or confusing build paths, project configuration, and Gradle
+  sorting it out. This is an issue for local-only builds; local builds using a
+  container (such as via
+  [_Earthly_](Keep-local-consistent-with-CI#setup-local-ci)) lower these
+  concerns.
+* In GitHub Actions, building supports cross-checking multiple JVM versions,
+  use
+  [the `matrix` feature](https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs).
+  See [the example GitHub actions](./.github/workflows/ci-earthly-maven.yml).

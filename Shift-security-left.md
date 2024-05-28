@@ -240,7 +240,7 @@ key out of my git history.)
   In this project, BCEL is used by SpotBugs: you **should update** to recent
   versions of SpotBugs that resolve the dependency on BCEL.
 
-## Going further
+### Going further
 
 OK, you have built software that you trust.
 How do you share that trust with others so they also trust your software?
@@ -248,9 +248,8 @@ How do you share that trust with others so they also trust your software?
 A good overview comes from GitHub: [_Where does your software (really) come
 from?_](https://github.blog/2024-04-30-where-does-your-software-really-come-from/).
 
-### TODOs
+### TODO
 
 * How to automate the `-C` (checksum) flag in Maven? See
   [_Maven Artifact Checksums -
   What?_](https://dev.to/khmarbaise/maven-artifact-checksums---what-396j)
-

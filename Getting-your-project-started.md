@@ -44,8 +44,7 @@ existing project:
 * Pick a common code style, and stay consistent.
   Update tooling to complain on style violations:
     * The team should agree on a common code style, _eg_, SUN, Google, _et al_
-    * See [Use
-      linting](https://github.com/binkley/modern-java-practices#use-linting)
+    * See [[Choose your code style]]
 
 ### Tips
 

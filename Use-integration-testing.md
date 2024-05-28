@@ -50,4 +50,3 @@ Clearly in a production project, you would have only one of these.
 * Baeldung
   has [a good introduction article](https://www.baeldung.com/maven-failsafe-plugin)
   on Maven Failsafe
-

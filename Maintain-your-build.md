@@ -118,19 +118,6 @@ and you should do the same.
 
 Since your `pom.xml` is in Git, `versions:update-properties` is _safe_ as you
 can always revert changes, but some folks want to look before doing.
-
-#### Tips
-
-* Gradle and Maven provide _default versions_ of bundled plugins. In both built
-  tools, the version update plugins need you to be _explicit_ in stating
-  versions for bundled plugins, so those versions are visible for update.
-* Enable _HTML reports_ for local use; enable _XML reports_ for CI use in
-  integrating with report tooling.
-* To open the report for Jdeps, build locally and use the
-  `<project root>/build/reports/jdeps/` (Gradle) path.
-  The path shown in a Docker build is relative to the interior of the
-  container.
-
 ### Automated dependency upgrade PRs
 
 *NB* &mdash;
@@ -225,6 +212,15 @@ Some shortcuts to speed up the red-green-refactor cycle:
 
 ### Tips
 
+* Gradle and Maven provide _default versions_ of bundled plugins. In both built
+  tools, the version update plugins need you to be _explicit_ in stating
+  versions for bundled plugins, so those versions are visible for update.
+* Enable _HTML reports_ for local use; enable _XML reports_ for CI use in
+  integrating with report tooling.
+* To open the report for Jdeps, build locally and use the
+  `<project root>/build/reports/jdeps/` (Gradle) path.
+  The path shown in a Docker build is relative to the interior of the
+  container.
 * Both [_dependency vulnerability
   checks_](Shift-security-left#dependency-check) and [_mutation
   testing_](Use-mutation-testing) can take a while, depending on your project.

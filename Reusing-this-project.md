@@ -35,23 +35,6 @@ Once you are happy with your project, you should think about removing the
 upstream remote, and reviewing changes in this repository by hand.
 Your decision might depend on what merge conflicts you encounter.
 
-### Tips
-
-* Before pulling from _upstream_ do [**clean
-  up**](Use-gradle-or-maven#cleaning-up) your local build to avoid mixed
-  results from different code versions.
-  CI does not typically face this issue since it should start fresh each
-  build.
-* Consider [_Clone git repository without
-  history?_](https://stackoverflow.com/questions/30001304/clone-git-repository-without-history)
-  to start at the current tip of this project. For example, some images in
-  `README.md` started overlarge in earlier versions, something you may not want
-  in a clone.
-* _Caution_: Not all the images used in `README.md` may be in the Public
-  Domain (this is challenging to research). Use due diligence before sharing
-  your clone, and other licenses may apply for these images in a global
-  .context
-
 ### Irrelevant files
 
 This project includes files which are helpful for maintaining itself, but may 
@@ -76,3 +59,20 @@ noted:
 - [`run-with-maven.sh`](https://github.com/binkley/modern-java-practices/blob/master/run-with-maven.sh)
   &mdash; If you are a Maven project, you will likely rename this to just
   `run` or similar.
+
+### Tips
+
+* Before pulling from _upstream_ do [**clean
+  up**](Use-gradle-or-maven#cleaning-up) your local build to avoid mixed
+  results from different code versions.
+  CI does not typically face this issue since it should start fresh each
+  build.
+* Consider [_Clone git repository without
+  history?_](https://stackoverflow.com/questions/30001304/clone-git-repository-without-history)
+  to start at the current tip of this project. For example, some images in
+  `README.md` started overlarge in earlier versions, something you may not want
+  in a clone.
+* _Caution_: Not all the images used in `README.md` may be in the Public
+  Domain (this is challenging to research). Use due diligence before sharing
+  your clone, and other licenses may apply for these images in a global
+  .context

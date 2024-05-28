@@ -49,4 +49,3 @@ This project provides the PIT report as part of Maven's project report.
   `<project root>/build/reports/pitest/` (Gradle) or
   `<project root>/target/pit-reports/` (Maven) path.
   The path shown in a Docker build is relative to the interior of the container
-

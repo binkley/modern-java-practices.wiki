@@ -1,4 +1,4 @@
-## Use static code analysis
+## Use static analysis
 
 There are different stages or phases to static code analysis depending on (1)
 what is analyzed (source, compiled code, etc), and (2) the purpose of the
@@ -85,7 +85,7 @@ for [SpotBugs](https://spotbugs.github.io/).
 * CPD for Gradle &mdash; see https://github.com/aaschmid/gradle-cpd-plugin. CPD
   works for MavenA
 
-#### Tips
+### Tips
 
 * Edit
   [`config/pmd/custom-rules.xml`](https://github.com/binkley/modern-java-practices/blob/master/config/pmd/custom-rules.xml)
