@@ -142,8 +142,7 @@ question gets more open-ended:
   <dt>What is a "user"?<dt>
   <dd>This is anyone or any other system that benefits from your changes to
   your software or system.
-  For a web frontend, this is obvious&mdash;people using your web application
-  or site!
+  For a web frontend, this is obvious&mdash;people using your web application!
   For integration to other systems, this may be indirect&mdash;the remote
   system&mdash;but ultimately people are enjoying your work even when they do
   not know it.
