@@ -4,7 +4,7 @@ There are different stages or phases to static code analysis depending on (1)
 what is analyized (source, compiled code, etc), and (2) the purpose of the
 analysis (bugs, code style, etc).
 
-| Phase | Focus | Example |
+| Analysis subject | Analysis type | Example |
 |-------|-------|---------|
 | Source | Build tool version | Maven enforcer |
 | Source | Security (dependencies) | DependencyCheck |
