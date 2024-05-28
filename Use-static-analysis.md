@@ -44,6 +44,32 @@ See [[Choose your code style]] for more in depth.
 
 See the section [_Checkstyle_](#checkstyle) for more details on enforcement.
 
+### Enforcing versions
+
+Ultimately you want to have consistent build tools for all environments; that
+is, every build is the same in local and in CI so that you trust outcomes.
+This means keeping versions the same not just for dependencies but for the
+_tools themselves_.
+
+From this need comes the "enforcer" plugins which let you require specific
+versions of Gradle or Maven.
+
+#### Gradle
+
+Gradle will complain at you when there is a newer Gradle version to use, but
+this is not quite what you want.
+So, it complains at you when you are using an older Gradle version.
+For you, there is [_Enforcer Gradle
+Plugin_](https://kordamp.org/enforcer-gradle-plugin/).
+
+#### Maven
+
+The [_Maven Enforcer
+Plugin_](https://maven.apache.org/enforcer/maven-enforcer-plugin/) lets you
+put hard restrictions in your `pom.xml` for an exact version of Maven.
+You are looking at the `maven-enforcer-plugin` plugin configuration in
+`pom.xml`.
+
 ### Modernizer
 
 Another static code analysis tool is _Modernizer_ to check of use of obsolete
