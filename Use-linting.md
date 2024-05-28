@@ -1,11 +1,12 @@
 ## Use linting
 
-"Linting" is static code analysis with an eye towards style and dodgy code
-constructs. The term
-[derives from early UNIX](https://en.wikipedia.org/wiki/Lint_(software)).
+"Linting" is static code analysis with an eye towards style and dodgy source
+code constructs.
+The term [derives from early
+UNIX](https://en.wikipedia.org/wiki/Lint_(software)).
 
-Linting for modern languages is simple: the compiler complains on your behalf.
-This is the case, for example, in Golang. 
+Some languages and their compilers do this for you; this is the case, for
+example, in Golang.
 See [[Leverage the compiler]] for more in depth on this.
 
 On the style and formatting side, having common team agreements is a boon for

@@ -1,5 +1,21 @@
 ## Use static code analysis
 
+There are different stages or phases to static code analysis depending on (1)
+what is analyized (source, compiled code, etc), and (2) the purpose of the
+analysis (bugs, code style, etc).
+
+| Phase | Focus | Example |
+|-------|-------|---------|
+| Source | Build tool version | Maven enforcer |
+| Source | Security (dependencies) | DependencyCheck |
+| Source | Bugs | PMD |
+| Source | Style | Checkstyle |
+| Source | Legacy code | Modernizer |
+| Compiling | | The compiler |
+| Compiling | Bugs | error\_prone compiler |
+| Bytecode | Bugs | SpotBugs |
+| Bytecode | Security | FindSecurityBugs extension to SpotBugs |
+
 ### Spotbugs
 
 _Static code analysis_ is important in your build. This is analysis of your
