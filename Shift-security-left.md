@@ -152,11 +152,11 @@ repositories](https://github.blog/2023-02-28-secret-scanning-alerts-are-now-avai
 #### Notes
 
 DependencyCheck may be your slowest quality check in local builds (competing
-with mutation testing for that ignominious title). Sometimes it may fail when
-the upstream source for CVEs is offline. If this is a recurring problem for you,
-consider moving this check into CI. The downside that local work might use an
-insecure dependency for a while. Checking daily for updated dependencies can
-lessen this risk:
+with mutation testing for that ignominious title).
+Sometimes it may fail when the upstream source for CVEs is offline.
+If this is a recurring problem for you, consider moving this check into CI.
+The downside that local work might use an insecure dependency for a while.
+Checking daily for updated dependencies can lessen this risk:
 
 - Gradle: `./gradlew dependencyUpdates`
 - Maven: `./mvnw versions:update-properties`
@@ -168,9 +168,11 @@ For non-Windows platforms, you may see this warning when `DependencyCheck` runs:
 ```
 
 In most situations, you are running in a Linux-based Docker container, or using
-local Linux or Mac command line.  **In a Windows project, this is an issue to
-address, and may be a serious security concern** indicating you are missing
-critical Windows components. For other platforms, this is a nuisance message.
+local Linux or Mac command line.
+**In a native Windows project, this is an issue to address, and may be a
+serious security concern** indicating you are missing critical Windows
+components or updates.
+For other platforms, this is a nuisance message.
 
 On Gradle when updating to version 7.x.x of DependencyCheck from 6.x.x or 
 earlier, first run `./gradlew dependencyCheckPurge` to clear out the local 
@@ -229,12 +231,14 @@ key out of my git history.)
   you to address regardless of other priorities. Although this project does not
   use `log4j`, local testing shows that the `DependencyCheck` plugin for either
   Gradle or Maven fails build when you use an older, insecure version
-  of `log4j-core` indirectly. Note that Gradle 7.3.3+ itself fails your build if
-  it detect a dependency on a vulnerable version of `log4j-core`.
+  of `log4j-core` indirectly.
+  Note that Gradle 7.3.3+ itself fails your build if it detect a dependency on
+  a vulnerable version of `log4j-core`.
 * The *BCEL security vulnerability*
   ([CVE-2022-42920](https://www.opencve.io/cve/CVE-2022-42920)) is critical,
-  and should be a top priority to address. In this project, BCEL is used by
-  Spotbugs.
+  and should be a top priority to address.
+  In this project, BCEL is used by SpotBugs: you **should update** to recent
+  versions of SpotBugs that resolve the dependency on BCEL.
 
 ## Going further
 
