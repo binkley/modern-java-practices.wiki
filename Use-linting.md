@@ -23,6 +23,7 @@ anything thrown at it.
 However, humans reading code are not as well-equipped.
 
 **Pick a team style, stick to it, and _enforce_ it with tooling.**
+See [[Choose your code style]] for more in depth.
 
 See the section [_Checkstyle_](#checkstyle) for more details on enforcement.
 
