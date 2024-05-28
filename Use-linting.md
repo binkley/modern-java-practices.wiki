@@ -5,9 +5,12 @@ constructs. The term
 [derives from early UNIX](https://en.wikipedia.org/wiki/Lint_(software)).
 
 Linting for modern languages is simple: the compiler complains on your behalf.
-This is the case, for example, Golang. Having common team agreements on style
-and formatting is a boon for avoiding
-[bikeshedding](https://en.wikipedia.org/wiki/Law_of_triviality), and aids in:
+This is the case, for example, in Golang. 
+See [[Leverage the compiler]] for more in depth on this.
+
+On the style and formatting side, having common team agreements is a boon for
+avoiding [bikeshedding](https://en.wikipedia.org/wiki/Law_of_triviality), and
+aids in:
 
 * Reading a code base, relying on a similar style throughout
 * Code reviews, focusing on substantive over superficial changes
