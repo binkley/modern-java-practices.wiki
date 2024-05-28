@@ -1,7 +1,7 @@
 ## Use static code analysis
 
 There are different stages or phases to static code analysis depending on (1)
-what is analyized (source, compiled code, etc), and (2) the purpose of the
+what is analyzed (source, compiled code, etc), and (2) the purpose of the
 analysis (bugs, code style, etc).
 
 | Analysis subject | Analysis type | Example |
