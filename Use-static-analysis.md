@@ -82,34 +82,63 @@ suitable for any JVM language, not just Java.
 * [Gradle plugin](https://github.com/andygoossens/gradle-modernizer-plugin)
 * [Maven plugin](https://github.com/gaul/modernizer-maven-plugin)
 
+### PMD
+
+[PMD checks for common problems](https://docs.pmd-code.org/latest/) in the
+**source code** such as unused variables, empty catch blocks, or unneeded
+object creation.
+While [SpotBugs](#spotbugs) focuses on your compiled code, PMD focuses on your
+source code.
+See the [PMD _Best Practices_
+page](https://docs.pmd-code.org/latest/pmd_userdocs_best_practices.html) for
+more on what problems PMD focuses on.
+
+Both Gradle and Maven support PMD out of the box if enabled in your build
+(this project enables them).
+
+#### Gradle
+
+Documentation is in [Gradle plugin](https://docs.gradle.org/current/userguide/pmd_plugin.html).
+
+To open the report for PMD, build locally, then open
+`<project root>/build/reports/pmd/`.
+The reports are:
+- `main.html` (production code)
+- `test.html` (test code)
+- `integrationTest.html` (integration test code)
+
+Presently the PMD plugin for Gradle does not support CPD (copy-paste
+detector).
+An option is to use and external [CPD plugin for
+Gradle](https://github.com/aaschmid/gradle-cpd-plugin).
+
+#### Maven
+
+Documentation is in [Maven plugin](https://maven.apache.org/plugins/maven-pmd-plugin/).
+
+To open the report for PMD, build locally, then open
+`<project root/target/site/`.
+The reports are:
+- PMD: `pmd.html` (potential issues)
+- CPD: `cpd.html` (source code duplicates)
+
+Out of the box, the Maven PMD plugin supports CPD (copy-paste detection).
+
 ### SpotBugs
 
-_Static code analysis_ is important in your build. This is analysis of your
-source and compiled bytecode which finds known
-[issues](https://spotbugs.readthedocs.io/en/latest/bugDescriptions.html)
-ranging among other things:
+[SpotBugs checks for common problems](https://spotbugs.github.io/) in the
+**compiled code** such as anti-patterns, insecure code, or outdated code
+patterns.
+While [PMD](#pmd) focuses on your source code, SpotBugs focuses on your
+compiled code.
+See the [SpotBugs _Bug descriptions_
+page](https://spotbugs.readthedocs.io/en/latest/bugDescriptions.html) for more
+on what problems SpotBugs focuses on.
 
-* Idioms that your team finds poor or hard to read
-* Dangerous anti-patterns (_eg_, missing `null` checks in Java; your language
-  may aid you in this, _eg_, Kotlin or Scala)
-* Insecure code (see [Shift security
-  left](https://github.com/binkley/modern-java-practices/wiki/Shift-security-left))
-* Use of outdated code patterns (_eg_, Java 5 patterns might be better expressed
-  with Java 21 improvements)
-* [Fail your 
-  build](https://spotbugs.github.io/spotbugs-maven-plugin/examples/violationChecking.html)
-  if issues are detected
+#### Security
 
-The Gradle and Maven demonstration builds use these to help you:
-
-* [PMD](https://pmd.github.io/latest/)
-* [SpotBugs](https://spotbugs.github.io/)
-
-And use the [Find Security Bugs](https://find-sec-bugs.github.io/) extension
+Use the [Find Security Bugs](https://find-sec-bugs.github.io/) extension
 for [SpotBugs](https://spotbugs.github.io/).
-
-* CPD for Gradle &mdash; see https://github.com/aaschmid/gradle-cpd-plugin. CPD
-  works for MavenA
 
 ### Tips
 
@@ -121,10 +150,6 @@ for [SpotBugs](https://spotbugs.github.io/).
   `<project root>/build/reports/spotbugs/` (Gradle) or
   `<project root>/target/site/` (Maven) path.
   Run `./mvnw site` for the latter.
-  The path shown in a Docker build is relative to the interior of the container
-* To open the report for PMD, build locally and use the
-  `<project root>/build/reports/pmd/` (Gradle) or
-  `<project root/target/site/` (Maven) path.
   The path shown in a Docker build is relative to the interior of the container
 * If you use Google Java coding conventions, consider
   [Spotless](https://github.com/diffplug/spotless) which can autoformat your
