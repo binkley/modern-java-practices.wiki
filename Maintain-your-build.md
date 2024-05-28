@@ -1,5 +1,4 @@
-<img src="./maintain-build.jpg" alt="Maintain build"
-align="right" width="20%" height="auto"/>
+<img src="./img/maintain-build.jpg" alt="Maintain build" align="right" width="20%" height="auto"/>
 
 ## Maintain your build
 

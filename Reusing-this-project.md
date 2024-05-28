@@ -1,6 +1,5 @@
 <a href="https://github.com/binkley/modern-java-practices/fork" title="Reuse">
-<img src="./reuse.png" alt="Reuse"
-align="right" width="20%" height="auto"/>
+<img src="./img/reuse.png" alt="Reuse" align="right" width="20%" height="auto"/>
 </a>
 
 ## Reusing this project

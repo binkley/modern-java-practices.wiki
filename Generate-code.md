@@ -1,5 +1,4 @@
-<img src="./coffee-grinder.png" alt="Coffee grinder" align="right" width="20%"
-height="auto"/>
+<img src="./img/coffee-grinder.png" alt="Coffee grinder" align="right" width="20%" height="auto"/>
 
 ## Generate code
 

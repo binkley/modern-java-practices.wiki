@@ -1,5 +1,4 @@
-<img src="./gear.png" alt="Gear" align="right" width="20%" height="auto"/>
-
+<img src="./img/gear.png" alt="Gear" align="right" width="20%" height="auto"/>
 ## Leverage the compiler
 
 Compilers targeting the JVM generally provide warning flags for dodgy code, and

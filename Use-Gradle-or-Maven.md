@@ -1,10 +1,8 @@
 <!--- TODO: better formating for images vs text -->
 <a href="https://maven.apache.org/" title="Maven">
-<img src="./maven.png" alt="Maven"
-align="right" width="15%" height="auto"/></a>
+<img src="./img/maven.png" alt="Maven" align="right" width="15%" height="auto"/></a>
 <a href="https://gradle.org/" title="Gradle">
-<img src="./gradle.png" alt="Gradle"
-align="right" width="15%" height="auto"/></a> 
+<img src="./img/gradle.png" alt="Gradle" align="right" width="15%" height="auto"/></a>
 
 ## Use Gradle or Maven
 

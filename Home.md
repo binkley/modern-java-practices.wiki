@@ -2,7 +2,7 @@
 align="left" width="10%" height="auto"/> </a>
 
 <a href="https://modernagile.org/" title="Modern Agile">
-<img src="./modern-agile-wheel-english.png" alt="Modern Agile"
+<img src="./img/modern-agile-wheel-english.png" alt="Modern Agile"
 align="right" width="20%" height="auto"/>
 </a>
 
@@ -73,7 +73,7 @@ Amazon or Microsoft or Google cloud would have quite different problems than
 ---
 
 <a href="https://modernagile.org/" title="Modern Agile">
-<img src="./modern-agile-wheel-english.png" alt="Modern Agile"
+<img src="./img/modern-agile-wheel-english.png" alt="Modern Agile"
 align="right" width="20%" height="auto"/>
 </a>
 
@@ -159,7 +159,7 @@ Java/JVM builds, and shares lessons learned with you.
 ---
 
 <a title="Changes">
-<img src="changes.png" alt="Changes" align="right" width="20%" height="auto"/>
+<img src="./img/changes.png" alt="Changes" align="right" width="20%" height="auto"/>
 </a>
 
 ## Recent significant changes

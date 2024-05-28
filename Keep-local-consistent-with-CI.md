@@ -1,8 +1,6 @@
 <a href="https://github.com/binkley/html/blob/master/blog/on-pipelines.html"
 title="On Pipelines">
-<img src="./pipeline.png" alt="Pipeline consistent from development to
-production"
-align="right" width="30%" height="auto"/>
+<img src="./img/pipeline.png" alt="Pipeline consistent from development to production" align="right" width="30%" height="auto"/>
 </a>
 
 ## Keep local consistent with CI

@@ -10,8 +10,7 @@ local build.
 
 <a href="https://martinfowler.com/bliki/TestPyramid.html"
 title="TestPyramid">
-<img src="./test-pyramid.png" alt="The test pyramid"
-align="right" width="20%" height="auto"/>
+<img src="./img/test-pyramid.png" alt="The test pyramid" align="right" width="20%" height="auto"/>
 </a>
 
 What is the "Test Pyramid"? This is an important conceptual framework for

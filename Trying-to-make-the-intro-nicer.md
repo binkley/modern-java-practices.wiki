@@ -1,4 +1,4 @@
-![A typical build pyramid](./pyramid.png)
+![A typical build pyramid](./img/pyramid.png)
 _Ex. 1 -  A typical build pyramid_ <sup>1</sup>
 
 Consider the above diagram for what a typical build pyramid might look like.

@@ -1,5 +1,5 @@
 <a href="https://modernagile.org/" title="Modern Agile">
-<img src="./modern-agile-wheel-english.png" alt="Modern Agile"
+<img src="./img/modern-agile-wheel-english.png" alt="Modern Agile"
 align="right" width="20%" height="auto"/>
 </a>
 

@@ -1,7 +1,6 @@
 <a href="http://www.ambysoft.com/essays/whyAgileWorksFeedback.html"
 title="Why Agile Software Development Techniques Work: Improved Feedback">
-<img src="./bug-costs.jpg" alt="Length of Feedback Cycle"
-align="right" width="20%" height="auto"/>
+<img src="./img/bug-costs.jpg" alt="Length of Feedback Cycle" align="right" width="20%" height="auto"/>
 </a>
 
 ## Setup your CI

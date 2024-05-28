@@ -1,6 +1,5 @@
 <a title="Try it">
-<img src="./try.png" alt="Run from a local script"
-align="right" width="20%" height="auto"/>
+<img src="./img/try.png" alt="Run from a local script" align="right" width="20%" height="auto"/>
 </a>
 
 ## Try it

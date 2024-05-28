@@ -1,6 +1,5 @@
 <a href="https://adoptium.net/" title="Adoptium">
-<img src="./adoptium.png" alt="Adoptium"
-align="right" width="20%" height="auto"/>
+<img src="./img/adoptium.png" alt="Adoptium" align="right" width="20%" height="auto"/>
 </a>
 
 ## The JDK
