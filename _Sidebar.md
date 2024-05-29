@@ -2,7 +2,7 @@ You can always use the "Pages" UI control above this sidebar ☝ (it has a page
 count next to it) to navigate to any pages not here, or to navigate the table
 of contents for a page, or for a search box on page title.
 
-Here is content in an order:
+Here is the reading order:
 
 ## Front matter
 ### [[Acknowledgements]]
