@@ -1,4 +1,4 @@
-<a href="./LICENSE"> <img src="./public-domain.svg" alt="Public Domain"
+<a href="./LICENSE"> <img src="./img/public-domain.svg" alt="Public Domain"
 align="left" width="10%" height="auto"/> </a>
 
 <a href="https://modernagile.org/" title="Modern Agile">
