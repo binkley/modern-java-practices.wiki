@@ -175,6 +175,10 @@ Java/JVM builds, and shares lessons learned with you.
 > features (how you do this depends on the tech for your card/task tracking) to
 > include updating your documentation.
 
+- Drop use of Maven site.
+  Quite rarely these days does someone publish a Maven project with its
+  [_site_](https://maven.apache.org/guides/mini/guide-site.html).
+  Typically projects use other software for this.
 - Move sections from `README.md` to GitHub wiki pages.
   This is for breaking up an overlong (14k words and counting) README into
   digestible sections.
