@@ -24,6 +24,15 @@ recommend in production.
 In general, you will find that [Adoptium](https://adoptium.net) is a go-to
 choice for the JDK.
 
+There are many ways to install the JDK, most are platform-dependent. In general,
+your team will be better off using a "managed" approach, rather than with each
+person using binary installers. Popular choices include:
+
+* [Apt and friends](https://adoptium.net/installation.html#linux-pkg) for Linux
+  or WSL
+* [Homebrew](https://brew.sh/) for Mac
+* [SDKMAN](https://sdkman.io/jdks) for multiple platforms
+
 > [!NOTE]
 > This is [the last clean
 > commit](https://github.com/binkley/modern-java-practices/commit/039f6f45fade51da0c548bf5d61b8013423ab8b9)
@@ -35,7 +44,7 @@ choice for the JDK.
 
 ### Managing your Java environment
 
-Two best-of-class tools come to mind to manage your JDK environment in projects:
+Tools come to mind to manage your JDK environment in projects:
 
 * [jEnv](#jenv)
 * [Direnv](#direnv)
@@ -59,16 +68,9 @@ Do use `jenv enable-plugins export` and restart your shell. This ensures
 `JAVA_HOME` is exported to match your jEnv settings. Several tools use
 `JAVA_HOME` rather than the `java` or `javac` found in your `PATH`.
 
+Try out `jenv doctor` to validate your setup and environment.
+
 You may also find the `gradle` and `maven` plugins for jEnv useful.
-
-There are many ways to install the JDK, most are platform-dependent. In general,
-your team will be better off using a "managed" approach, rather than with each
-person using binary installers. Popular choices include:
-
-* [Apt and friends](https://adoptium.net/installation.html#linux-pkg) for Linux
-  or WSL
-* [Homebrew](https://brew.sh/) for Mac
-* [SDKMAN](https://sdkman.io/jdks) for multiple platforms
 
 #### Direnv
 
