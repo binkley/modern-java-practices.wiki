@@ -109,6 +109,7 @@ Current tooling that support SARIF report format includes:
 When looking for SARIF files in your build directory, typical file names are
 `*.sarif`.
 
+###### SARIF Examples
 Here are sample files from Gradle:
 - [Checkstyle main](./sarif-gradle-checkstyle-main.json)
 - [Checkstyle test](./sarif-gradle-checkstyle-test.json)
