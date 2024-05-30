@@ -44,12 +44,14 @@ authentication_.](https://github.community/t/download-from-github-package-regist
 
 ### Working with your source forge
 
-Each option for a source forge provides different tooling for remote work
-without leaving the command line.
+Several source forges provides different tooling for remote work without
+leaving the command line.
+Some kinds of work include issues/cards, check status on builds, etc.
 This may be important to you, or unimportant.
 
-An example is GitHub: GitHub provides [`gh`](https://cli.github.com/) to work
-with Issues (story cards), Actions (CI build outcomes), and so on.
+Some examples:
+- GitHub &mdash; [`gh`](https://cli.github.com/)
+- GitLab &mdash; [`glab`](https://gitlab.com/gitlab-org/cli)
 
 ### Save your CI artifacts
 
