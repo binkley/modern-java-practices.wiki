@@ -21,11 +21,8 @@ build:
   with `./mvnw -Dprofile <goals>` and open the local link in the output. This
   project includes the setup for [Maven
   extensions](https://github.com/binkley/modern-java-practices/blob/master/.mvn/extensions.xml)
-  <a
-  href="https://cdn.jsdelivr.net/gh/binkley/modern-java-practices/docs/profile-run/maven-profile.html"
-  title="A sample Maven profile for this project" type="text/html">
-  See a sample Maven profile for this project</a>.
-
+  * 
+    [Sample Maven profile reporrt](./maven-profiler-report-sample.html)
 ### My local build is still too slow
 
 Congratulations! 🎉<br>
