@@ -42,7 +42,7 @@ There are too many features and combinations of systems to mention them all
 You should research what add-ons or plugins are available for your chat
 system.
 
-An obvious one to try is integration with your source forge (GitHub, GitLabs,
+An obvious one to try is integration with your source forge (GitHub, GitLab,
 etc) or CI system (Jenkins, etc.).
 GitHub itself provides chatops features in PRs and Issues, for example, asking
 Dependabot to rescan your dependencies.

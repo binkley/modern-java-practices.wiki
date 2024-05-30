@@ -75,7 +75,7 @@ $ ./mvnw clean verify -Dcoverage.branches=0 -Dcoverage.instructions=0 -Dcoverage
 
 ### Showing coverage in a badge
 
-One nice feature of systems like GitHub or GitLabs is showing _project badges_
+One nice feature of systems like GitHub or GitLab is showing _project badges_
 in the `README.md`, ie, the front page when users look at a project.
 There is no standard badge for showing coverage, but there are several good
 options.

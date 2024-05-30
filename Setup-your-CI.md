@@ -10,7 +10,7 @@ _Everyone trusts a "green" CI build is solid_.
 
 Typically your CI runs in a [_source
 forge_](https://en.wikipedia.org/wiki/SourceForge) such as
-[GitHub](https://github.com/about/), [GitLabs](https://about.gitlab.com/) or
+[GitHub](https://github.com/about/), [GitLab](https://about.gitlab.com/) or
 [ADO](https://azure.microsoft.com/en-us/products/devops/).
 Your CI build pipeline most commonly uses features of the source forge (such
 as "actions" for GitHub), but you may prefer other options such as Jenkins,
