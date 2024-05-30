@@ -8,6 +8,17 @@ title="Why Agile Software Development Techniques Work: Improved Feedback">
 Your CI is your "source of truth" for successful builds. Your goal:
 _Everyone trusts a "green" CI build is solid_.
 
+Typically your CI runs in a [_source
+forge_](https://en.wikipedia.org/wiki/SourceForge) such as
+[GitHub](https://github.com/about/), [GitLabs](https://about.gitlab.com/) or
+[ADO](https://azure.microsoft.com/en-us/products/devops/).
+Your CI build pipeline most commonly uses features of the source forge (such
+as "actions" for GitHub), but you may prefer other options such as Jenkins,
+[and
+similiar](https://www.browserstack.com/guide/best-jenkins-alternatives-for-developer-teams).
+
+### Configuring build in CI
+
 When using GitHub, a simple starting point is
 [`ci-earthly-gradle.yml`](https://github.com/binkley/modern-java-practices/blob/master/.github/workflows/ci-earthly-gradle.yml)
 or
@@ -30,6 +41,15 @@ problems, and back to _it worked on my machine_ issues.
 For GitHub, note the limitations of
 [_Download from Github Package Registry without
 authentication_.](https://github.community/t/download-from-github-package-registry-without-authentication/14407)
+
+### Working with your source forge
+
+Each option for a source forge provides different tooling for remote work
+without leaving the command line.
+This may be important to you, or unimportant.
+
+An example is GitHub: GitHub provides [`gh`](https://cli.github.com/) to work
+with Issues (story cards), Actions (CI build outcomes), and so on.
 
 ### Save your CI artifacts
 
