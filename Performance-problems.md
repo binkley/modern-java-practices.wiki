@@ -22,7 +22,7 @@ build:
   project includes the setup for [Maven
   extensions](https://github.com/binkley/modern-java-practices/blob/master/.mvn/extensions.xml)
   * 
-    [Sample Maven profile reporrt](./maven-profiler-report-sample.html)
+    [Sample Maven profile report](./maven-profiler-report-sample.md)
 ### My local build is still too slow
 
 Congratulations! 🎉<br>
