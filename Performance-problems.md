@@ -22,7 +22,7 @@ build:
   extensions](https://github.com/binkley/modern-java-practices/blob/master/.mvn/extensions.xml).
   * [HTML example](example-mvn-profile.html) _(Note: HTML does not render properly in github wiki pages, please pardon the mess)_
   * [JSON example](example-mvn-profile-json.md)
-  * [Console example](example-mvn-profile.txt)
+  * [Console example](example-mvn-profile-console.md)
 
 <br/>
 ### My local build is still too slow
