@@ -21,7 +21,7 @@ build:
   project includes the setup for [Maven
   extensions](https://github.com/binkley/modern-java-practices/blob/master/.mvn/extensions.xml).
   * [HTML example](example-mvn-profile.html) _(Note: HTML does not render properly in github wiki pages, please pardon the mess)_
-  * [JSON example](example-mvn-profile.json)
+  * [JSON example](example-mvn-profile-json.md)
   * [Console example](example-mvn-profile.txt)
 
 <br/>

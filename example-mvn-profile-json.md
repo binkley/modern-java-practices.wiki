@@ -1,3 +1,4 @@
+```json
 {
   "name": "Modern Java/JVM build practices",
   "profile_name": "",
@@ -114,3 +115,4 @@
     }
   ]
 }
+```
