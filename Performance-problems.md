@@ -20,9 +20,9 @@ build:
   with `./mvnw -Dprofile <goals>` and open the local link in the output. This
   project includes the setup for [Maven
   extensions](https://github.com/binkley/modern-java-practices/blob/master/.mvn/extensions.xml).
-  * [HTML example](example-mvn-profile-html.md) _(Note: HTML does not render properly in github wiki pages, please pardon the mess)_
-  * [JSON example](example-mvn-profile-json.md)
-  * [Console example](example-mvn-profile-console.md)
+  * [HTML example](example-mvn-profile-html) _(Note: HTML does not render properly in github wiki pages, please pardon the mess)_
+  * [JSON example](example-mvn-profile-json)
+  * [Console example](example-mvn-profile-console)
 
 <br/>
 ### My local build is still too slow
