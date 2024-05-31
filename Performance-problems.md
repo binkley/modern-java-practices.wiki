@@ -13,20 +13,22 @@ build:
 * [Gradle build scans](https://scans.gradle.com/) &mdash; Not limited to
   Enterprise licenses, just build with `./gradlew --scan <tasks>` and follow the
   link in the output.
-  <a
-  href="https://cdn.jsdelivr.net/gh/binkley/modern-java-practices/docs/profile-run/gradle-profile.html"
-  title="A sample Gradle profile for this project" type="text/html">
-  See a sample Gradle profile for this project</a>.
+  <br/><tab/><sub>_Note: this will include a step where you will need to provide a valid email address which will be used to send the actual link to the report, which is hosted._</sub>
+
+  * [Example](./img/example-gradle-profile.png)
 * [Maven profiler](https://github.com/jcgay/maven-profiler) &mdash; run
   with `./mvnw -Dprofile <goals>` and open the local link in the output. This
   project includes the setup for [Maven
-  extensions](https://github.com/binkley/modern-java-practices/blob/master/.mvn/extensions.xml)
-  * 
-    [Sample Maven profile report](./maven-profiler-report-sample.md)
+  extensions](https://github.com/binkley/modern-java-practices/blob/master/.mvn/extensions.xml).
+  * [HTML example](example-mvn-profile.html) _(Note: HTML does not render properly in github wiki pages, please pardon the mess)_
+  * [JSON example](example-mvn-profile.json)
+  * [Console example](example-mvn-profile.txt)
+
+<br/>
 ### My local build is still too slow
 
 Congratulations! 🎉<br>
-You care, and you notice what is happening to you and your team.  
+You care, and you notice what is happening to you and your team.
 
 Local build time is _important_: gone are the days when a multi-hour, or even
 a 30+ minute build are viewed in most cases as the "cost of doing business".
