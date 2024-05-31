@@ -47,6 +47,12 @@ etc) or CI system (Jenkins, etc.).
 GitHub itself provides chatops features in PRs and Issues, for example, asking
 Dependabot to rescan your dependencies.
 
+One example is [GitHub+Slack
+integration](https://github.com/integrations/slack#readme).
+You should explore your options based on combination of _source forge_
+(GitHub, GitLab, ADO, etc), and your chat client.
+This project uses GitHub+Slack among the contributors.
+
 ### Reporting
 
 Both Gradle and Maven plugins produce reports in multiple formats for you to
