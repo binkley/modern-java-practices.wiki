@@ -8,7 +8,7 @@ Here is the reading order:
 ### [[Acknowledgements]]
 ### [[Introduction]]
 ### [[Try it]]
-### [Recent significant changes](Home#recent-significant-changes)
+### [Recent significant changes](Changelog)
 ## Preparation topics
 ### [[You and your project]]
 ### [[Reusing this project]]
