@@ -1,0 +1,1 @@
+![Example gradle build scan](./img/example-gradle-profile.png "Example gradle build scan")
