@@ -4,21 +4,22 @@ of contents for a page, or for a search box on page title.
 
 Here is the reading order:
 
-## Front matter
+## Introduction
 ### [[Acknowledgements]]
 ### [[Introduction]]
-### [[Try it]]
-### [Recent significant changes](Changelog)
-## Preparation topics
 ### [[You and your project]]
-### [[Reusing this project]]
 ### [What is a build pipeline?](What-is-a-build-pipeline)
-### [[Cycle time]]
+### [[A new way to consider the build process]]
+## Getting started with the example codebase
+### [[Try it]]
+### [[Reusing this project]]
 ### [[Commits]]
 ### [[Getting your project started]]
-### [[The JDK]]
 ### [[Use Gradle or Maven]]
+### [Recent significant changes](Changelog)
+### [[The JDK]]
 ## Pipeline topics
+### [[Cycle time]]
 ### [[Setup your CI]]
 ### [[Keep local consistent with CI]]
 ### [[Maintain your build]]
