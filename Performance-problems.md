@@ -15,7 +15,7 @@ build:
   link in the output.
   <br/><tab/><sub>_Note: this will include a step where you will need to provide a valid email address which will be used to send the actual link to the report, which is hosted._</sub>
 
-  * [Example](Example-gradle-build-scan.md)
+  * [Example](Example-gradle-build-scan)
 * [Maven profiler](https://github.com/jcgay/maven-profiler) &mdash; run
   with `./mvnw -Dprofile <goals>` and open the local link in the output. This
   project includes the setup for [Maven
