@@ -13,7 +13,6 @@ Here is the reading order:
 ## Getting started with the example codebase
 ### [[Try it]]
 ### [[Reusing this project]]
-### [[Commits]]
 ### [[Getting your project started]]
 ### [[Use Gradle or Maven]]
 ### [Recent significant changes](Changelog)
@@ -34,6 +33,7 @@ Here is the reading order:
 ## Other topics
 ### [[Monitoring and reporting your build]]
 ### [[Debugging]]
+### [[Commits]]
 ### [[Performance problems]]
 ### [[Other problems]]
 ### [[Example projects]]
