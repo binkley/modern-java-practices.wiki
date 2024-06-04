@@ -1,6 +1,6 @@
 <img src="./sample.svg" alt="Sample" align="right" width="20%" height="auto"/>
 
-## Samples
+## Example projects
 
 These samples are external projects, are at varying states of maturity, and
 are frequently updated (espcially for dependency versions).
