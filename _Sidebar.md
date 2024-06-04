@@ -9,7 +9,6 @@ Here is the reading order:
 ### [[Introduction]]
 ### [[You and your project]]
 ### [What is a build pipeline?](What-is-a-build-pipeline)
-### [[A new way to consider the build process]]
 ## Getting started with the example codebase
 ### [Try it](https://github.com/binkley/modern-java-practices#try-it)
 ### [[Reusing this project]]
