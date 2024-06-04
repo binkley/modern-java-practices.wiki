@@ -6,12 +6,13 @@ align="left" width="10%" height="auto"/> </a>
 align="right" width="20%" height="auto"/>
 </a>
 
-### &nbsp;&nbsp;&nbsp;Welcome to the modern-java-practices wiki!
+## Welcome to the modern-java-practices wiki!
 
-#### &nbsp;&nbsp;&nbsp;&nbsp;There are several directions you may wish to go from here:
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- _Familiarize yourself by [reading the wiki](Introduction.md)_<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- _Jump right in and [try out the example code](#try-it)_<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- _Browse the [project card wall](https://github.com/users/binkley/projects/1) to see upcoming changes_<br/>
+### There are several directions you may wish to go from here:
+
+- _Familiarize yourself by [reading the wiki](Introduction.md)_
+- _Jump right in and [try out the example code](#try-it)_
+- _Browse the [project card wall](https://github.com/users/binkley/projects/1) to see upcoming changes_
 
 > [!NOTE]
 > This project's wiki is the size of a small book or pamphlet, all written in
@@ -25,9 +26,13 @@ align="right" width="20%" height="auto"/>
 > you can apply all formatting rules for wikis to your "front door" for your
 > projects.
 
-## Changelog
+### Changelog
+
 Detailed information on changes made to this project can be found in the [CHANGELOG](Changelog.md).
-## Contributing
+
+### Contributing
+
 Would you like to contribute to this project? See the [CONTRIBUTING](CONTRIBUTING.md) page for details.
-## License
+
+### License
 Modern Java practices is [licensed](LICENSE.md) under [Unilicense](https://unlicense.org/).
