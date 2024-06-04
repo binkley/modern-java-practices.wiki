@@ -8,10 +8,10 @@ align="right" width="20%" height="auto"/>
 
 ## Welcome to the modern-java-practices wiki!
 
- Modern-java-practices is a hybrid book/working codebase to help you understand design and build your pipeline.  There are several directions you may wish to go from here:
+<br/><br/> Modern-java-practices is a hybrid wiki/working codebase to help you understand design and build your pipeline.  There are several directions you may wish to go from here:
 
 - _Familiarize yourself by [reading the wiki](Introduction.md)_
-- _Jump right in and [try out the example code](#try-it)_
+- _Jump right in and [try out the example code](https://github.com/binkley/modern-java-practices#try-it)_
 - _Browse the [project card wall](https://github.com/users/binkley/projects/1) to see upcoming changes_
 
 > [!NOTE]
@@ -28,7 +28,7 @@ align="right" width="20%" height="auto"/>
 
 ### Changelog
 
-Detailed information on changes made to this project can be found in the [CHANGELOG](Changelog.md).
+Detailed information on changes made to this project can be found in the [CHANGELOG](https://github.com/binkley/modern-java-practices#recent-significant-changes).
 
 ### Contributing
 
