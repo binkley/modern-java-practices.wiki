@@ -116,20 +116,22 @@ When looking for SARIF files in your build directory, typical file names are
 `*.sarif`.
 
 ###### SARIF Examples
+
 Here are sample files from Gradle:
-- [Checkstyle main](./sarif-gradle-checkstyle-main.json)
-- [Checkstyle test](./sarif-gradle-checkstyle-test.json)
-- [Checkstyle integration test](./sarif-gradle-checkstyle-integrationTest.json)
-- [SpotBugs main](./sarif-gradle-spotbugs-main.json)
-- [SpotBugs test](./sarif-gradle-spotbugs-test.json)
-- [SpotBugs integration test](./sarif-gradle-spotbugs-integrationTest.json)
+- [Checkstyle main](etc/sarif-gradle-checkstyle-main.json)
+- [Checkstyle test](etc/sarif-gradle-checkstyle-test.json)
+- [Checkstyle integration
+  test](etc/sarif-gradle-checkstyle-integrationTest.json)
+- [SpotBugs main](etc/sarif-gradle-spotbugs-main.json)
+- [SpotBugs test](etc/sarif-gradle-spotbugs-test.json)
+- [SpotBugs integration test](etc/sarif-gradle-spotbugs-integrationTest.json)
 
 > [!NOTE]
 > The Checkstyle SARIF files show no results as there were no style
 > violations.
 
 And from Maven:
-- [SpotBugs main](./sarif-maven-spotbugs-main.json)
+- [SpotBugs main](etc/sarif-maven-spotbugs-main.json)
 
 There are many sources for reading more, some are:
 - [_SARIF support for code
