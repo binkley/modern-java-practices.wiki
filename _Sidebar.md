@@ -7,7 +7,7 @@ Here is the reading order:
 ## Introduction
 ### [[Acknowledgements]]
 ### [[Introduction]]
-### [What is a build pipeline?](What-is-a-build-pipeline)
+### [[What is a build pipeline?]]
 ## Getting started
 ### [Try it](https://github.com/binkley/modern-java-practices#try-it)
 ### [[Reusing this project]]

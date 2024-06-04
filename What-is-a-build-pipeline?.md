@@ -1,5 +1,3 @@
-# What is a build pipeline?
-
 ## The 10k-foot view
 
 (_Jump to the [ground view](#ground-view)._)
