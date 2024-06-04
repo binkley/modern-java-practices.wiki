@@ -43,11 +43,6 @@ noted:
   &mdash; Helpful when CI has steps that local developers do not, and you want
   to reproduce or explore locally a CI problem. The script should match the 
   actions your CI takes on pushes (this project uses GitHub actions).
-- [`compare-tooling-versions.sh`](https://github.com/binkley/modern-java-practices/blob/master/compare-tooling-versions.sh)
-  &mdash; If your project supports _both_ Gradle and Maven builds (unlikely),
-  a quick way to look at dependency and plugin versions between the two.
-  Note that the ouput needs _human_ reading: the same tool version may appear
-  as different lines when comparing.
 - [`coverage.sh`](https://github.com/binkley/modern-java-practices/blob/master/coverage.sh)
   Checks if the local code passes at given levels of code coverage.
   The script is focused on Maven, but with edits would do the same for Gradle.
