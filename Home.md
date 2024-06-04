@@ -8,11 +8,15 @@ align="right" width="20%" height="auto"/>
 
 ## Welcome to the modern-java-practices wiki!
 
-<br/><br/> Modern-java-practices is a hybrid wiki/working codebase to help you understand design and build your pipeline.  There are several directions you may wish to go from here:
+Modern-java-practices is a hybrid wiki/working codebase to help you understand
+design and build your pipeline.  There are several directions you may wish to
+go from here:
 
 - _Familiarize yourself by [reading the wiki](Introduction.md)_
-- _Jump right in and [try out the example code](https://github.com/binkley/modern-java-practices#try-it)_
-- _Browse the [project card wall](https://github.com/users/binkley/projects/1) to see upcoming changes_
+- _Jump right in and [try out the example
+  code](https://github.com/binkley/modern-java-practices#try-it)_
+- _Browse the [project card wall](https://github.com/users/binkley/projects/1)
+  to see upcoming changes_
 
 > [!NOTE]
 > This project's wiki is the size of a small book or pamphlet, all written in
