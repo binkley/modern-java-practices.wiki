@@ -1,9 +1,7 @@
 <a href="https://modernagile.org/" title="Modern Agile">
 <img src="./img/modern-agile-wheel-english.png" alt="Modern Agile"
-align="right" width="20%" height="auto"/>
+ align="right" width="20%" height="auto"/>
 </a>
-
-## Introduction
 
 Hi! I want you to have _awesome builds_ 🟢.
 If you're on a *Java* project, or a project on any [JVM
@@ -13,8 +11,8 @@ This article assumes you are using Gradle or Maven for your build locally, and
 in CI.
 Some of you are using other build systems native to your source language.
 Please follow along!
----
-### What is the goal of this article?
+
+## What is the goal of this article?
 I want to highlight modern practices in
 building Java/JVM projects with Gradle or Maven, and provide guidance, or at
 least food for thought.
@@ -23,15 +21,15 @@ builds for _any_ JVM language.
 I'll never be as clever or as talented as [_why the lucky
 stiff_](http://poignant.guide/book/), but I hope writing this makes you,
 developers, and others happy.
----
-### See the wheel to the right?
+
+## See the wheel to the right?
 _No, you do not need to be agile!_
 (But I encourage you to explore the benefits of Agile.)
 This article is for you regardless of how your team approaches software.
 The point is to _"make people awesome"_ for any project, possibly the most key
 value of the Agile approach to software.
----
-### There are simple ways to make your project great. Some goals to strive for:
+
+## There are simple ways to make your project great. Some goals to strive for:
 * Visitors and new developers get off to a quick start, and can understand what
   the build does (if they are interested)
 * Users of your project trust it&mdash;the build does what it says on the
@@ -46,8 +44,8 @@ value of the Agile approach to software.
   my personal fears as a programmer)
 * Your project is "standard", meaning, the build is easily grasped by those
   familiar with standard techniques and tooling
----
-### Doesn't that sound great?
+
+## Doesn't that sound great?
 So let's start off with a few ideas of how to get there.
 First and foremost you  need to define what is important to you.  Build pipelines
 are not one size fits so it will help to define in advance what truly matters.
@@ -72,8 +70,8 @@ answers to them might be when designing your pipeline:
     - Can I have [a fast cycle of code &amp; test](Cycle-time)? What about
       red-green-refactor?
     - Can I update my dependencies and plugins quickly and easily?
----
-### With that in mind, follow us through this document using the accompanying codebase
+
+## With that in mind, follow us through this document using the accompanying codebase
 and in quick order you should be able to build something with:
 
 * A **containerize build**[^3] that I can run on my laptop and in CI so I have
@@ -93,8 +91,8 @@ and in quick order you should be able to build something with:
 
 _[^3]: This is the most technical goal, and discussed throughout.
 Think "Docker" for my build._
----
-### So good luck on your journey, and hopefully this article and the sample build scripts are helpful.
+
+## So good luck on your journey, and hopefully this article and the sample build scripts are helpful.
 
 I want to help with:
 _I am in Day 1 on my project_:
