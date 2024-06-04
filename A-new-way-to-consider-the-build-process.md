@@ -1,9 +1,8 @@
-![A typical build pyramid](./img/pyramid.png)
-_Ex. 1 -  A typical build pyramid_ <sup>1</sup>
+![Introducing the build pyramid](./img/pyramid.png)
+_Ex. 1 -  Introducing the build pyramid_ <sup>1</sup>
 
-Consider the above diagram for what a typical build pyramid might look like.
-Many developers may be familiar with something like this.
-But upon starting a new project, working with a new client or even starting a
+Consider the above diagram visualizing a build pipeline as a pyramid.
+Upon starting a new project, working with a new client or even starting a
 new job, one of the first questions might be: when should these steps happen?
 Should my IDE do some of the steps automatically?  Do I want them to happen
 before I make a local commit, before I push to a server somewhere or even
@@ -26,7 +25,7 @@ that will help your build process to align with those needs, which in turn
 will allow you to focus on your primary goal of writing good software.
 
 
-<sup>1</sup> _Although a build pyramid looks similar to a test pyramid,
+<sup>1</sup> _Although it may look similar to a test pyramid,
 there is an important distinction._
 _The shape of a test pyramid usually represents the **quantity** of tests for
 each layer._

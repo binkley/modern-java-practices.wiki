@@ -268,3 +268,5 @@ Common examples of local-vs-CI steps range from "everything in CI can be done
 local" including setting up other databases and remote systems, to "only CI
 can talk to other systems" in which case you need to babysit code pushes in CI
 to ensure they worked (a _build monitor_ is helpful for this).
+
+Wow, there is a lot to unpack here!  Maybe we need a simpler way to think about your build and how it affects you.
