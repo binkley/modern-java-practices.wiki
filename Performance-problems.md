@@ -13,14 +13,14 @@ build:
 * [Gradle build scans](https://scans.gradle.com/) &mdash; Not limited to
   Enterprise licenses, just build with `./gradlew --scan <tasks>` and follow the
   link in the output.
-  * [Example](etc/Example-gradle-build-scan)
+  * [Example](./Example-gradle-build-scan)
 * [Maven profiler](https://github.com/jcgay/maven-profiler) &mdash; run
   with `./mvnw -Dprofile <goals>` and open the local link in the output.
   This project includes the setup for [Maven
   extensions](https://github.com/binkley/modern-java-practices/blob/master/.mvn/extensions.xml).
-  * [HTML example](etc/Example-mvn-profile-html)
-  * [JSON example](etc/Example-mvn-profile-json)
-  * [Console example](etc/Example-mvn-profile-console)
+  * [HTML example](./Example-mvn-profile-html)
+  * [JSON example](./Example-mvn-profile-json)
+  * [Console example](./Example-mvn-profile-console)
 
 > [!IMPORTANT]
 > For Gradle reports, you are prompted for a valid email address to receive
