@@ -15,7 +15,6 @@ Here is the reading order:
 ### [[Reusing this project]]
 ### [[Getting your project started]]
 ### [[Use Gradle or Maven]]
-### [Recent significant changes](Changelog)
 ### [[The JDK]]
 ## Pipeline topics
 ### [[Cycle time]]
