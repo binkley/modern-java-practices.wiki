@@ -36,7 +36,7 @@ Here is the reading order:
 ### [[Debugging]]
 ### [[Performance problems]]
 ### [[Other problems]]
+### [[Example projects]]
 ### [[Going further]]
-### [[Samples]]
 ## Thank you!
 ### [[Contributing]]
