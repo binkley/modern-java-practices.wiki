@@ -12,9 +12,7 @@ build:
 
 * [Gradle build scans](https://scans.gradle.com/) &mdash; Not limited to
   Enterprise licenses, just build with `./gradlew --scan <tasks>` and follow the
-  link in the output.<br>
-  _Note: you are prompted for a valid email to receive the report link from a
-  hosted site._
+  link in the output.
   * [Example](etc/Example-gradle-build-scan)
 * [Maven profiler](https://github.com/jcgay/maven-profiler) &mdash; run
   with `./mvnw -Dprofile <goals>` and open the local link in the output.
@@ -23,6 +21,10 @@ build:
   * [HTML example](etc/Example-mvn-profile-html)
   * [JSON example](etc/Example-mvn-profile-json)
   * [Console example](etc/Example-mvn-profile-console)
+
+> [!NOTE]
+> For Gradle reports, you are prompted for a valid email address to receive
+> the report link from a hosted site.
 
 ### My local build is still too slow
 
