@@ -8,7 +8,7 @@ align="right" width="20%" height="auto"/>
 
 ## Welcome to the modern-java-practices wiki!
 
-### There are several directions you may wish to go from here:
+ Modern-java-practices is a hybrid book/working codebase to help you understand design and build your pipeline.  There are several directions you may wish to go from here:
 
 - _Familiarize yourself by [reading the wiki](Introduction.md)_
 - _Jump right in and [try out the example code](#try-it)_
