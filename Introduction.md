@@ -14,7 +14,8 @@ in CI.
 Some of you are using other build systems native to your source language.
 Please follow along!
 
-**What is the goal of this article?** I want to highlight modern practies in
+### What is the goal of this article?
+I want to highlight modern practices in
 building Java/JVM projects with Gradle or Maven, and provide guidance, or at
 least food for thought.
 The sample Gradle and Maven projects use Java, but most recommendations apply to
@@ -29,8 +30,30 @@ _No, you do not need to be agile!_
 This article is for you regardless of how your team approaches software.
 The point is to _"make people awesome"_ for any project, possibly the most key
 value of the Agile approach to software.
+---
+### There are simple ways to make your project great. Some goals to strive for:
 
-### Principles for your build
+* Visitors and new developers get off to a quick start, and can understand what
+  the build does (if they are interested)
+* Users of your project trust it&mdash;the build does what it says on the
+  tin&mdash;, and they feel safe relying on your project
+* You don't get peppered with questions that are answered "in the source"
+  &mdash;because not everyone wants to read the source, and you'd rather be
+  coding than answering questions ☺
+* Coding should feel easy. You solve _real_ problems, and do not spend overmuch
+  much time on build details: your build supports you
+* Your code passes "smell tests": no simple complaints, and you are proud of
+  what others see. _Hey!_ You're a professional, and it shows. (This is one of
+  my personal fears as a programmer)
+* Your project is "standard", meaning, the build is easily grasped by those
+  familiar with standard techniques and tooling
+---
+### Doesn't that sound great?
+So let's start off with a few ideas of how to get there.
+First and foremost you  need to define what is important to you.  Build pipelines
+are not one size fits so it will help to define in advance what truly matters.
+Here are some questions you should have a pretty good understanding of what the
+answers to them might be when designing your pipeline:
 
 0. _Build agreement_
     - Is the team onboard with your software build practices?
@@ -50,8 +73,9 @@ value of the Agile approach to software.
     - Can I have [a fast cycle of code &amp; test](Cycle-time)? What about
       red-green-refactor?
     - Can I update my dependencies and plugins quickly and easily?
-
-### Goals for this project
+---
+### With that in mind, follow us through this document using the accompanying codebase
+and in quick order you should be able to build something with:
 
 * A **containerize build**[^3] that I can run on my laptop and in CI so I have
   confidence in the results, and can deploy to production for real users of my
@@ -68,8 +92,10 @@ value of the Agile approach to software.
   for Modern Java/JVM projects.
   However, if you use a different build tool, the principals still apply.
 
-[^3]: This is the most technical goal, and discussed throughout.
-  Think "Docker" for my build.
+_[^3]: This is the most technical goal, and discussed throughout.
+Think "Docker" for my build._
+---
+### So good luck on your journey, and hopefully this article and the sample build scripts are helpful.
 
 I want to help with:
 _I am in Day 1 on my project_:
