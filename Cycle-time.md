@@ -1,5 +1,3 @@
-# Cycle time
-
 An important concept for writing programs is _cycle time_.
 This is how long it takes from having an idea until users see benefits.
 There are other definitions that break up this general concept into specific
@@ -33,7 +31,7 @@ You should have _awesome_ build pipelines that make you happy!
 The above "not" list is important, and worth your effort, but not what I'm
 writing about.
 
-## In pictures
+# In pictures
 
 Here might be a picture of Cycle Time end-to-end (these are **duplicated** in
 [[What is a build pipeline]]):
@@ -120,13 +118,13 @@ subgraph ci_steps [CI]
 end
 ```
 
-## But what should I do?
+# But what should I do?
 
 The key tools for improving cycle time are _measure_ and _decide_.
 Yes, that is all!
 With such generic advice, maybe examples would help.
 
-### Example 1 &mdash; nothing to decide
+## Example 1 &mdash; nothing to decide
 
 Everything works as expected:
 
@@ -140,7 +138,7 @@ Your project is in a sweet spot, so be happy.
 However, **keep measuring**: you want to stay in this place, and tracking is
 minimal effort so worth it to stay on top of things.
 
-### Tips
+## Tips
 
 Let says you are most interested locally in the red-green-refactor cycle as
 you write unit tests and passing code, and want to wait until time to push for

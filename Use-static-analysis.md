@@ -1,5 +1,3 @@
-## Use static analysis
-
 There are different stages or phases to static code analysis depending on (1)
 what is analyzed (source, compiled code, etc), and (2) the purpose of the
 analysis (bugs, code style, etc).
@@ -44,7 +42,7 @@ See [[Choose your code style]] for more in depth.
 
 See the section [_Checkstyle_](#checkstyle) for more details on enforcement.
 
-### Enforcing versions
+## Enforcing versions
 
 Ultimately you want to have consistent build tools for all environments; that
 is, every build is the same in local and in CI so that you trust outcomes.
@@ -54,7 +52,7 @@ _tools themselves_.
 From this need comes the "enforcer" plugins which let you require specific
 versions of Gradle or Maven.
 
-#### Gradle
+### Gradle
 
 Gradle will complain at you when there is a newer Gradle version to use, but
 this is not quite what you want.
@@ -62,7 +60,7 @@ So, it complains at you when you are using an older Gradle version.
 For you, there is [_Enforcer Gradle
 Plugin_](https://kordamp.org/enforcer-gradle-plugin/).
 
-#### Maven
+### Maven
 
 The [_Maven Enforcer
 Plugin_](https://maven.apache.org/enforcer/maven-enforcer-plugin/) lets you
@@ -70,7 +68,7 @@ put hard restrictions in your `pom.xml` for an exact version of Maven.
 You are looking at the `maven-enforcer-plugin` plugin configuration in
 `pom.xml`.
 
-### Modernizer
+## Modernizer
 
 Another static code analysis tool is _Modernizer_ to check of use of obsolete
 APIs and types; this is related to but not identical to _deprecated_ APIs. An
@@ -82,7 +80,7 @@ suitable for any JVM language, not just Java.
 * [Gradle plugin](https://github.com/andygoossens/gradle-modernizer-plugin)
 * [Maven plugin](https://github.com/gaul/modernizer-maven-plugin)
 
-### PMD
+## PMD
 
 [PMD checks for common problems](https://docs.pmd-code.org/latest/) in the
 **source code** such as unused variables, empty catch blocks, or unneeded
@@ -96,7 +94,7 @@ more on what problems PMD focuses on.
 Both Gradle and Maven support PMD out of the box if enabled in your build
 (this project enables them).
 
-#### Gradle
+### Gradle
 
 Documentation is in [Gradle plugin](https://docs.gradle.org/current/userguide/pmd_plugin.html).
 
@@ -112,7 +110,7 @@ detector).
 An option is to use and external [CPD plugin for
 Gradle](https://github.com/aaschmid/gradle-cpd-plugin).
 
-#### Maven
+### Maven
 
 Documentation is in [Maven plugin](https://maven.apache.org/plugins/maven-pmd-plugin/).
 
@@ -124,7 +122,7 @@ The reports are:
 
 Out of the box, the Maven PMD plugin supports CPD (copy-paste detection).
 
-### SpotBugs
+## SpotBugs
 
 [SpotBugs checks for common problems](https://spotbugs.github.io/) in the
 **compiled code** such as anti-patterns, insecure code, or outdated code
@@ -135,12 +133,12 @@ See the [SpotBugs _Bug descriptions_
 page](https://spotbugs.readthedocs.io/en/latest/bugDescriptions.html) for more
 on what problems SpotBugs focuses on.
 
-#### Security
+### Security
 
 Use the [Find Security Bugs](https://find-sec-bugs.github.io/) extension
 for [SpotBugs](https://spotbugs.github.io/).
 
-### Tips
+## Tips
 
 * Edit
   [`config/pmd/custom-rules.xml`](https://github.com/binkley/modern-java-practices/blob/master/config/pmd/custom-rules.xml)

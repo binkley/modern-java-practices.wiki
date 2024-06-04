@@ -2,8 +2,6 @@
 <img src="./img/try.png" alt="Run from a local script" align="right" width="20%" height="auto"/>
 </a>
 
-## Try it
-
 You should "kick the tires" and get a feel for what parts of this project
 you'd like to pull into your own projects and builds.
 You run across lots of projects:

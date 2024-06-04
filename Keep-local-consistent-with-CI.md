@@ -3,8 +3,6 @@ title="On Pipelines">
 <img src="./img/pipeline.png" alt="Pipeline consistent from development to production" align="right" width="30%" height="auto"/>
 </a>
 
-## Keep local consistent with CI
-
 What is "local CI"?
 That sounds like a contradition.
 Tooling helps you reproduce locally the same build that CI uses, so that you
@@ -27,7 +25,7 @@ development process before commits are shared.
 >
 > These counter directions together increase quality, and decrease surprises.
 
-### Setup local CI
+## Setup local CI
 
 Reflecting the principle that local builds should be like CI builds, some
 tools that greatly help:
@@ -79,7 +77,7 @@ $ earthly ls
 +build-with-maven
 ```
 
-#### Gradle
+### Gradle
 
 It is helpful that your `batect.yml` calls Gradle with the `--no-daemon` flag:
 
@@ -89,7 +87,7 @@ It is helpful that your `batect.yml` calls Gradle with the `--no-daemon` flag:
   daemons: This indicates a _bug_, and "stop" is a workaround.
   See [a suggestion of a better approach](https://github.com/batect/batect/issues/680#issuecomment-719821099)
 
-#### Earthly
+### Earthly
 
 Earthly has its own caching strategies that apply to your build (such as
 Gradle or Maven dependency downloads) based around Docker layers. See

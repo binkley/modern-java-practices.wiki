@@ -1,11 +1,9 @@
-## Performance problems
-
 <a href="https://xkcd.com/303/" title="Compiling">
 <img src="./img/compiling.png" alt="Compiling" align="right" width="20%"
 height="auto"/>
 </a>
 
-### Why is my local build slow?
+## Why is my local build slow?
 
 Both Gradle and Maven have tools to track performance time of steps in your
 build:
@@ -26,7 +24,7 @@ build:
 > For Gradle reports, you are prompted for a valid email address to receive
 > the report link from a hosted site.
 
-### My local build is still too slow
+## My local build is still too slow
 
 Congratulations! 🎉<br>
 You care, and you notice what is happening to you and your team.

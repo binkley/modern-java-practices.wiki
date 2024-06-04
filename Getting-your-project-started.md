@@ -1,5 +1,3 @@
-## Getting your project started
-
 To get a project off to a good start, consider these items. Even for existing
 projects, you should address these as you go along or while refurbishing an
 existing project:
@@ -46,7 +44,7 @@ existing project:
     * The team should agree on a common code style, _eg_, SUN, Google, _et al_
     * See [[Choose your code style]]
 
-### Tips
+## Tips
 
 * Consider using client-side Git hooks for `pre-push` to run a full, clean,
   local build. This helps ensure "oopsies" from going to CI where they impact

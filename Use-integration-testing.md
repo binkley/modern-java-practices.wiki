@@ -1,5 +1,3 @@
-## Use integration testing
-
 Here the project says "integration testing". Your team may call it by another
 name. This means bringing up your application, possibly with
 [fakes, stubs, mocks, spies, dummies, or doubles](http://xunitpatterns.com/Mocks,%20Fakes,%20Stubs%20and%20Dummies.html)
@@ -42,7 +40,7 @@ reflecting the split in philosophy between Gradle and Maven for integration
 tests.
 Clearly in a production project, you would have only one of these.
 
-### Tips
+## Tips
 
 * For Maven projects, Apache maintains Failsafe and Surefire plugins as a pair,
   and share the same version numbers.

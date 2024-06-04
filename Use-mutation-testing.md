@@ -1,5 +1,3 @@
-## Use mutation testing
-
 Unit testing is great for testing your production code. But have you thought
 about testing your unit tests? What that means is, how are you sure your tests
 really check what you meant them to? Fortunately, there is an automated way to
@@ -33,7 +31,7 @@ failed mutation coverage), open:
 
 This project provides the PIT report as part of Maven's project report.
 
-### Tips
+## Tips
 
 * Without further configuration, PITest defaults to mutating classes using
   your _project group_ as the package base. Example: Set the _project group_

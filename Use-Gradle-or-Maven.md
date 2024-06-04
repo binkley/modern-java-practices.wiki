@@ -4,8 +4,6 @@
 <a href="https://gradle.org/" title="Gradle">
 <img src="./img/gradle.png" alt="Gradle" align="right" width="15%" height="auto"/></a>
 
-## Use Gradle or Maven
-
 The choice between Gradle and Maven depends on your team, your broader
 ecosystem, and your project needs. In summary:
 
@@ -69,7 +67,7 @@ well such as [build
 caching](https://docs.gradle.com/enterprise/maven-build-cache/) and
 [build scans](Maintain-your-build#keep-your-build-fast).
 
-### Cleaning up
+## Cleaning up
 
 Once you pick between Gradle or Maven, it is a good time to clean up.
 If you have cloned the project, some renames/deletions to consider:
@@ -86,7 +84,7 @@ If you have cloned the project, some renames/deletions to consider:
 
 You are ready to make great software.
 
-### Smart configuration
+## Smart configuration
 
 Both Gradle and Maven support a tiered approach to project configuration:
 
@@ -116,7 +114,7 @@ In the examples Gradle and Maven check for settings in this order:
 3. Default to `null` or empty string which the build plugins for Gradle and
    Maven take to mean "no key provided".
 
-#### Gradle
+### Gradle
 
 ```groovy
 apiKey = findProperty("owasp.nvdApiKey") ?: System.getenv("OWASP_NVD_API_KEY")
@@ -127,7 +125,7 @@ calls for achieving your prefered ordering of values and overrides (for
 example, `providers.environmentVariable("OWASP_NVD_API_KEY")` compiled, but
 did not behave as I hoped even though it is documented in the Gradle guide).
 
-#### Maven
+### Maven
 
 ```xml
 <owasp.nvdApiKey>${env.OWASP_NVD_API_KEY}</owasp.nvdApiKey>
@@ -138,9 +136,9 @@ did not behave as I hoped even though it is documented in the Gradle guide).
 This was easy and worked out of the box: the declarative syntax for Maven
 shines in this example.
 
-### Keeping Gradle or Maven up to date
+## Keeping Gradle or Maven up to date
 
-#### Gradle
+### Gradle
 
 To update Gradle:
 
@@ -150,7 +148,7 @@ $ ./gradlew wrapper  # Update scripts and supporting files
 $ ./gradlew wrapper  # Confirm, and download files if needed
 ```
 
-#### Maven
+### Maven
 
 To update Maven:
 
@@ -164,7 +162,7 @@ Note that Maven wrapper is developing, and will be bundled with an upcoming
 Maven release.
 For now it is a separate plugin in your `pom.xml`.
 
-### Tips
+## Tips
 
 * Take advantage of your shell's tab completion:
   - [Gradle completion](https://github.com/gradle/gradle-completion)

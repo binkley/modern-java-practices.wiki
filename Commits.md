@@ -1,5 +1,3 @@
-## Commits
-
 Have you looked at a PR on a project that long, complex, and touched many
 files?
 I'm not a fan of reviewing these, and I suspect you aren't either.
@@ -20,7 +18,7 @@ For projects I'm on, I want commits like this:
      </a>
 - Be able to easily check the build pipeline for _every_ commit
 
-### Tips
+## Tips
 
 * For command-line commits, out-of-the-box `vim` does very well when opened
   with a simple `git commit`.

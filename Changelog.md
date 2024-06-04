@@ -1,5 +1,3 @@
-## Recent significant changes
-
 > [!IMPORTANT]
 > I'm summarizing changes but without links to commits, and that does not help
 > the reader.

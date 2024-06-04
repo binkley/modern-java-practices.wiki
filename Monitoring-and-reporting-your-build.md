@@ -1,5 +1,3 @@
-## Monitoring and reporting your build
-
 There are several senses of "how to track" your build:
 - (monitoring) I want to see build results locally.<br>
   Your local command line or IDE does that now, but maybe you focus elsewhere
@@ -27,7 +25,7 @@ status_ of Gradle or Maven.
 > what non-0 codes should indicate.
 > This is akin to the [xkcd _Traffic Lights_ joke](https://xkcd.com/1116/).
 
-### Monitoring
+## Monitoring
 
 A useful feature of modern CI systems is **chatops**, that is, interacting
 with remote systems over online chat.
@@ -53,7 +51,7 @@ You should explore your options based on combination of _source forge_
 (GitHub, GitLab, ADO, etc), and your chat client.
 This project uses GitHub+Slack among the contributors.
 
-### Reporting
+## Reporting
 
 Both Gradle and Maven plugins produce reports in multiple formats for you to
 peruse and reuse, however they do not notify you on your desktop or mobile
@@ -75,7 +73,7 @@ $ find ./target -name \*.html  # Maven
 Exact reporting formats and file extensions in your search depend on how you
 configured your build.
 
-#### Logging
+### Logging
 
 There are two kinds of logging from the build:
 1. Output you want to see
@@ -91,9 +89,9 @@ success and not the details; and even for a green build, if you are working on
 tuning build performance, you may want to see everything.
 How is are build scripts to know what you want to see?
 
-#### Common report formats
+### Common report formats
 
-##### SARIF
+#### SARIF
 
 You may want to save build reports for sharing with other projects or teams,
 or for aggregated reporting, for example to share with a security team at your
@@ -115,7 +113,7 @@ Current tooling that support SARIF report format includes:
 When looking for SARIF files in your build directory, typical file names are
 `*.sarif`.
 
-###### SARIF Examples
+##### SARIF Examples
 
 Here are sample files from Gradle:
 - [Checkstyle main](etc/sarif-gradle-checkstyle-main.json)
@@ -141,12 +139,12 @@ There are many sources for reading more, some are:
   security_](https://blog.convisoappsec.com/en/what-is-sarif-and-how-it-could-revolutionize-software-security/)
 - [_How to Get Nice Error Reports Using SARIF in GitHub_](https://dzone.com/articles/how-to-get-nice-error-reports-using-sarif-in-githu)
 
-### Gradle
+## Gradle
 
 Canonically all reports appear somewhere underneath `$PROJECT_ROOT/build`
 unless you have configured them for elsewhere.
 
-### Maven
+## Maven
 
 Canonically all reports appear somewhere underneath `$PROJECT_ROOT/target`
 unless you have configured them for elsewhere.

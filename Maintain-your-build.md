@@ -1,7 +1,5 @@
 <img src="./img/maintain-build.jpg" alt="Maintain build" align="right" width="20%" height="auto"/>
 
-## Maintain your build
-
 Treat your build as you would your codebase: Maintain it, refactor as needed,
 run [performance checks](Performance-problems), _et al_.
 
@@ -13,7 +11,7 @@ This means you take advantage of tools that:
 * Give you data relevant to each step
 * Automate most busy work, and only want attention when needed
 
-### Know what your build does
+## Know what your build does
 
 What does your build do exactly, and in what order? You can ask Gradle or Maven
 to find out:
@@ -26,7 +24,7 @@ to find out:
 
 Each of these have many options and features, and are worth exploring.
 
-### Keep your build clean
+## Keep your build clean
 
 Let tools tell you when you have dodgy dependencies, or an inconsistent setup.
 For example, leverage `jdeps` which
@@ -36,19 +34,19 @@ does not include _your_ JDK version (an example of this may be is JUnit), or if
 your code depends on _internal_ (non-public) classes of the JDK
 (important especially when using the JDK module system).
 
-#### Gradle
+### Gradle
 
 The [Kordamp plugin](https://github.com/kordamp/jdeps-gradle-plugin) used for
 Gradle does not fail the build when jdeps errors, and only generates a report
 text file. See
 [this issue](https://github.com/kordamp/jdeps-gradle-plugin/issues/16).
 
-#### Maven
+### Maven
 
 Try Maven with `dependency:tree -Dverbose`.
 This will show conflicting versions of dependencies.
 
-### Keep local builds quiet
+## Keep local builds quiet
 
 It is frustrating for local devs when something horrible happened during the
 build (say a production with "ERROR" output during a test), but:
@@ -62,7 +60,7 @@ example](https://docs.oracle.com/en/java/javase/21/docs/api/java.logging/java/ut
 and keeps the build quiet in
 [`config/logging.properties`](https://github.com/binkley/modern-java-practices/blob/master/config/logging.properties).
 
-### Keep CI builds noisy
+## Keep CI builds noisy
 
 In CI, this is different, and there you want as much output as possible to
 diagnose the unexpected.
@@ -70,7 +68,7 @@ diagnose the unexpected.
 <!-- TODO: This section is under construction.
 Looking for input on quiet local builds and noisy CI builds. -->
 
-### Keep your build current
+## Keep your build current
 
 An important part of _build hygiene_ is keeping your build system, plugins, and
 dependencies up to date. This might be simply to address bug fixes
@@ -80,7 +78,7 @@ problems&mdash;, and 3<sup>rd</sup>-parties may have addressed them. Leverage
 the power of [_Linus' Law_](https://en.wikipedia.org/wiki/Linus%27s_law) ("given
 enough eyeballs, all bugs are shallow").
 
-### Keep plugins and dependencies up-to-date
+## Keep plugins and dependencies up-to-date
 
 * [Gradle](https://github.com/ben-manes/gradle-versions-plugin) &mdash;
   Benjamin Manes is kind enough in his plugin project to list alternatives.
@@ -117,7 +115,7 @@ and you should do the same.
 
 Since your `pom.xml` is in Git, `versions:update-properties` is _safe_ as you
 can always revert changes, but some folks want to look before doing.
-### Automated dependency upgrade PRs
+## Automated dependency upgrade PRs
 
 *NB* &mdash;
 [Dependabot](https://github.blog/2020-06-01-keep-all-your-packages-up-to-date-with-dependabot/)
@@ -129,7 +127,7 @@ for an example using a daily schedule.
 
 A similar choice is [Renovate](https://github.com/renovatebot/renovate).
 
-#### More on Gradle version numbers
+### More on Gradle version numbers
 
 Your simplest approach to Gradle is to keep everything in `build.gradle`. Even
 this unfortunately still requires a `settings.gradle` to define a project
@@ -166,7 +164,7 @@ build.gradle:    testImplementation "org.junit.jupiter:junit-jupiter:$junitVersi
 build.gradle:    testImplementation "org.junit.jupiter:junit-jupiter-params:$junitVersion"
 ```
 
-#### Note on `toolVersion` property
+### Note on `toolVersion` property
 
 If you use the `toolVersion` property for a plugin to update the called tool
 separately from the plugin itself, _this is a convention_, not something the
@@ -185,7 +183,7 @@ Two options:
 
 **NB** &mdash; Maven handles this differently, and does not have this concern.
 
-### Keep your build fast
+## Keep your build fast
 
 A fast local build is one of the best things you can do for your team. There are
 variants of profiling your build for Gradle and Maven:
@@ -200,7 +198,7 @@ See [an example build scan](https://scans.gradle.com/s/fik7c7bq25l3w) from May
 **NB** &mdash; [Build Scan](https://scans.gradle.com/#maven) supports Maven as
 well when using the paid enterprise version.
 
-### Keep your developers fast
+## Keep your developers fast
 
 Some shortcuts to speed up the red-green-refactor cycle:
 
@@ -209,7 +207,7 @@ Some shortcuts to speed up the red-green-refactor cycle:
     jacocoTestCoverageVerification`
   - Maven &mdash; `./mvnw clean test jacoco:report jacoco:check`.
 
-### Tips
+## Tips
 
 * Gradle and Maven provide _default versions_ of bundled plugins. In both built
   tools, the version update plugins need you to be _explicit_ in stating

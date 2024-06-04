@@ -1,7 +1,5 @@
 <img src="./img/coffee-grinder.png" alt="Coffee grinder" align="right" width="20%" height="auto"/>
 
-## Generate code
-
 When sensible, prefer to generate rather than write code. Here's why:
 
 * [Intelligent laziness is a virtue](http://threevirtues.com/).
@@ -23,7 +21,7 @@ built-in language features in other languages such as Kotlin or Scala (_eg_,
 [properties](https://kotlinlang.org/docs/reference/properties.html)
 or [data classes](https://kotlinlang.org/docs/reference/data-classes.html)).
 
-### Lombok
+## Lombok
 
 [Lombok](https://projectlombok.org/) is by far the most popular tool in Java for
 code generation.
@@ -44,7 +42,7 @@ For example, to generate code as an annotation processor, it in places relies on
 internal JDK APIs, though the situation has improved as the JDK exposes those
 APIs in portable ways.
 
-#### Leverage Lombok to tweak code coverage
+### Leverage Lombok to tweak code coverage
 
 Be sparing in disabling code coverage!
 JaCoCo knows about Lombok's
@@ -63,7 +61,7 @@ The solutions in the project are a "workaround" assuming Java 21.
 This is a two-edged sword: as the JVM improves access controls, you may find,
 especially dependencies, that there are times you want deep reflection.
 
-#### Lombok configuration
+### Lombok configuration
 
 [Configure Lombok](https://projectlombok.org/features/configuration) in
 [`src/lombok.config`](./src/lombok.config) rather than the project root or a

@@ -3,8 +3,6 @@ title="Why Agile Software Development Techniques Work: Improved Feedback">
 <img src="./img/bug-costs.jpg" alt="Length of Feedback Cycle" align="right" width="20%" height="auto"/>
 </a>
 
-## Setup your CI
-
 Your CI is your "source of truth" for successful builds. Your goal:
 _Everyone trusts a "green" CI build is solid_.
 
@@ -17,7 +15,7 @@ as "actions" for GitHub), but you may prefer other options such as Jenkins,
 [and
 similiar](https://www.browserstack.com/guide/best-jenkins-alternatives-for-developer-teams).
 
-### Configuring build in CI
+## Configuring build in CI
 
 When using GitHub, a simple starting point is
 [`ci-earthly-gradle.yml`](https://github.com/binkley/modern-java-practices/blob/master/.github/workflows/ci-earthly-gradle.yml)
@@ -42,7 +40,7 @@ For GitHub, note the limitations of
 [_Download from Github Package Registry without
 authentication_.](https://github.community/t/download-from-github-package-registry-without-authentication/14407)
 
-### Working with your source forge
+## Working with your source forge
 
 Several source forges provides different tooling for remote work without
 leaving the command line.
@@ -53,7 +51,7 @@ Some examples:
 - GitHub &mdash; [`gh`](https://cli.github.com/)
 - GitLab &mdash; [`glab`](https://gitlab.com/gitlab-org/cli)
 
-### Save your CI artifacts
+## Save your CI artifacts
 
 It is helpful to preserve your build artifacts from CI, for example, to 
 download built jars from different CI runs for comparing their behavior 
@@ -71,7 +69,7 @@ An example is
 [downloading the Maven-built jar](https://nightly.link/binkley/modern-java-practices/workflows/ci-maven/master/jars.zip)
 from this project.
 
-### Tips
+## Tips
 
 * Ignore edits to `README.md` and similar files in our code repository.
   This is a simple edit to your CI workflow file:

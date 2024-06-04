@@ -2,8 +2,6 @@
 <img src="./img/adoptium.png" alt="Adoptium" align="right" width="20%" height="auto"/>
 </a>
 
-## The JDK
-
 For any Modern Java/JVM project, the first decision is _which version of Java
 (the JDK)_ to use? Some guidelines:
 
@@ -42,7 +40,7 @@ person using binary installers. Popular choices include:
 > keep your project up to date, and pickup key improvements and security
 > fixes.
 
-### Managing your Java environment
+## Managing your Java environment
 
 Tools come to mind to manage your JDK environment in projects:
 
@@ -57,7 +55,7 @@ use these.
 (Reminder: in general, when setting up your project environment, prefer the 
 latest LTS version of Java, which is 21.)
 
-#### Jenv
+### Jenv
 
 [jEnv](https://www.jenv.be/) supports both "global" (meaning you, the user)
 and "project" choices of JDK (particular to a directory and its children) in
@@ -72,7 +70,7 @@ Try out `jenv doctor` to validate your setup and environment.
 
 You may also find the `gradle` and `maven` plugins for jEnv useful.
 
-#### Direnv
+### Direnv
 
 [direnv](https://direnv.net/) is more general. Rather than specifying a Java
 version, you edit a `.envrc` file and add JDK-specific environment settings
@@ -81,7 +79,7 @@ Typically set are `PATH` to find `java` and `javac` programs, and sometimes
 `JAVA_HOME` to find the JDK libraries (though modern `java` and `javac`
 programs typically work this out for themselves).
 
-### Tips
+## Tips
 
 * In Maven, use a property to _fix_ the version of Java in place. But note
   naming for that property: `java.version` is defined by the JVM, and Maven

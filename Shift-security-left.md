@@ -1,5 +1,3 @@
-## Shift security left
-
 _Special thanks to Dan Wallach for ideas and review of this chapter._
 
 * [Find known bad code patterns](https://find-sec-bugs.github.io/) &mdash; a
@@ -10,7 +8,7 @@ _Special thanks to Dan Wallach for ideas and review of this chapter._
 See also [_Common report
 formats_](Reporting-your-build#common-report-formats), especially SARIF.
 
-### Use secrets wisely
+## Use secrets wisely
 
 There are many examples of builds needing secrets such as cloud credentials,
 passwords, sensitive user information, etc.
@@ -37,7 +35,7 @@ The end result is that `OWASP_NVD_API_KEY` is handled as a secret when:
 - Building in CI directly in Gradle or Maven
 - Building in CI with a containerized build
 
-### Checking dependencies
+## Checking dependencies
 
 **This is CRITICAL if you have any direct, indirect, or through-plugin
 dependencies on Log4j. Beyond your project, you may be impacted by services you
@@ -111,7 +109,7 @@ export OWASP_NVD_API_KEY=<the key you got from NVD>
 > - For personal projects, it is OK to use a single key for yourself across
 >   your personal projects.
 
-#### Gradle
+### Gradle
 
 Read more at [_Verifying
 dependencies_](https://docs.gradle.org/current/userguide/dependency_verification.html).
@@ -124,7 +122,7 @@ dependencies_](https://docs.gradle.org/current/userguide/dependency_verification
 > (Contrast with the equivalent Maven plugin which does notify you of
 > progress.)
 
-#### Maven
+### Maven
 
 _Always_ run with the `--strict-checksums` (or `-C`) flag. See
 [_Maven Artifact Checksums -
@@ -140,7 +138,7 @@ An alternative is to declare _each_ repository in your user `settings.xml` and
 ([Earthly](#keep-local-consistent-with-ci)
 and [GitHub Actions](#setup-your-ci) are discussed both above.)
 
-### Automate scanning for secrets
+## Automate scanning for secrets
 
 One key to shifting security left is avoiding secrets (passwords, private
 identifiers, etc.) in your source code, commit history, and so on.
@@ -149,7 +147,7 @@ GitHub and other repository services offer secrets scanning out of the box:
 [Secret scanning alerts are now available (and free) for all public
 repositories](https://github.blog/2023-02-28-secret-scanning-alerts-are-now-available-and-free-for-all-public-repositories/).
 
-#### Notes
+### Notes
 
 DependencyCheck may be your slowest quality check in local builds (competing
 with mutation testing for that ignominious title).
@@ -180,13 +178,13 @@ cache schema of CVEs.
 DependencyCheck moved to schema v2 in 7.x.x from v1 in 6.x.x and earlier, 
 and the 7.0.0 Gradle plugin fails with the older schema version.
 
-### Verifying your project to others
+## Verifying your project to others
 
 Use checksums and signatures: verify what your build and project downloads!
 When publishing for consumption by others, provide MD5 (checksum) files in your
 upload: be a good netizen, and help others trust code downloaded from you.
 
-### Dependabot
+## Dependabot
 
 GitHub provides
 [Dependabot](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/keeping-your-dependencies-updated-automatically)
@@ -197,7 +195,7 @@ discovered. This project uses Dependabot for Gradle and Maven.
 *NB* &mdash; Dependabot is more reliable than either the Gradle or Maven plugins
 for dependencies.
 
-### Tips
+## Tips
 
 It is tempting to hard-code the API key into your Gradle or Maven build
 scripts: **avoid this**; better is to put it into your CI environment
@@ -240,7 +238,7 @@ key out of my git history.)
   In this project, BCEL is used by SpotBugs: you **should update** to recent
   versions of SpotBugs that resolve the dependency on BCEL.
 
-### Going further
+## Going further
 
 OK, you have built software that you trust.
 How do you share that trust with others so they also trust your software?
@@ -248,7 +246,7 @@ How do you share that trust with others so they also trust your software?
 A good overview comes from GitHub: [_Where does your software (really) come
 from?_](https://github.blog/2024-04-30-where-does-your-software-really-come-from/).
 
-### TODO
+## TODO
 
 * How to automate the `-C` (checksum) flag in Maven? See
   [_Maven Artifact Checksums -

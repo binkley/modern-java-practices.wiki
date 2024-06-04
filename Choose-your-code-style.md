@@ -1,5 +1,3 @@
-## Choose your code style
-
 Style is an often overlooked but very critical attribute of writing.
 The style of writing directly impacts the readability and understandability of
 the end product.
@@ -16,7 +14,7 @@ To maintain the same standard `config/ide/eclipse-java-google-style.xml`
 or `intellij-java-google-style.xml` should be imported to your IDE.
 Checkstyle should be configured based on the chosen standard.
 
-### Checkstyle
+## Checkstyle
 
 With Java, one needs to rely on external tooling for linting. The most popular
 choice is:

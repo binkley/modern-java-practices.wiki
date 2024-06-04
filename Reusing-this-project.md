@@ -2,8 +2,6 @@
 <img src="./img/reuse.png" alt="Reuse" align="right" width="20%" height="auto"/>
 </a>
 
-## Reusing this project
-
 Don't forget to [_fork
 me_](https://github.com/binkley/modern-java-practices/fork) or _clone_ me! This
 is [**Public Domain**](http://unlicense.org/) software: it is meant to be
@@ -34,7 +32,7 @@ Once you are happy with your project, you should think about removing the
 upstream remote, and reviewing changes in this repository by hand.
 Your decision might depend on what merge conflicts you encounter.
 
-### Irrelevant files
+## Irrelevant files
 
 This project includes files which are helpful for maintaining itself, but may 
 be irrelevant to you. Some, however, may prove helpful in specific contexts as 
@@ -54,7 +52,7 @@ noted:
   &mdash; If you are a Maven project, you will likely rename this to just
   `run` or similar.
 
-### Tips
+## Tips
 
 * Before pulling from _upstream_ do [**clean
   up**](Use-gradle-or-maven#cleaning-up) your local build to avoid mixed

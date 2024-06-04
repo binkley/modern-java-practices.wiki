@@ -1,12 +1,10 @@
-## Going further
-
 Can you do more to improve your build, and shift problems left (before they hit
 CI or production)?
 Of course!
 Below are some topics to discuss with your team about making them part of the
 local build.
 
-### The Test Pyramid
+## The Test Pyramid
 
 <a href="https://martinfowler.com/bliki/TestPyramid.html"
 title="TestPyramid">
@@ -36,7 +34,7 @@ The build techniques still apply.
 your team.
 You may have "system tests" for example.
 
-### Use automated live testing when appropriate
+## Use automated live testing when appropriate
 
 "Live testing" here means spinning up a database or other remote service for
 local tests, and not
@@ -56,7 +54,7 @@ potentially useful resources to pull into your build:
 * [TestContainers](https://www.testcontainers.org/) &mdash; Local Docker for
   real database instances, or any Docker-provided service
 
-### Use contract testing when appropriate
+## Use contract testing when appropriate
 
 Depending on your program, you may want additional testing specific to
 circumstances. For example, with REST services and Spring Cloud, consider:
@@ -66,7 +64,7 @@ circumstances. For example, with REST services and Spring Cloud, consider:
 There are many options in this area. Find the choices which work best for you
 and your project.
 
-### Provide User Journey tests when applicable
+## Provide User Journey tests when applicable
 
 Another dimension to consider for local testing: _User Journey_ tests.
 

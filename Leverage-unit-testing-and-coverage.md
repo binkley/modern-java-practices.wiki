@@ -1,5 +1,3 @@
-## Leverage unit testing and coverage
-
 * [JaCoCo](https://www.jacoco.org/jacoco/)
 * Use the "ratchet" pattern to fail the build when coverage drops.
   Robert Greiner talks more on this in [_Continuous Code Improvement Using 
@@ -45,7 +43,7 @@ Current limitations:
 - Maven builds only
 - Single module builds only
 
-### Local tweaks to coverage
+## Local tweaks to coverage
 
 It is common to be working on new code, or refactoring existing code, and see
 coverage drop **temporarily**.
@@ -73,7 +71,7 @@ An example with Maven:
 $ ./mvnw clean verify -Dcoverage.branches=0 -Dcoverage.instructions=0 -Dcoverage.lines=0
 ```
 
-### Showing coverage in a badge
+## Showing coverage in a badge
 
 One nice feature of systems like GitHub or GitLab is showing _project badges_
 in the `README.md`, ie, the front page when users look at a project.
@@ -82,7 +80,7 @@ options.
 The example for this project is from Vincent A. Cicirello:
 [jacoco-badge-generator](https://github.com/cicirello/jacoco-badge-generator).
 
-### Tips
+## Tips
 
 * With Maven, _do use_ the available BOM (bill of materials) for JUnit.
   An example `pom.xml` block is:

@@ -1,4 +1,3 @@
-## Debugging
 <img src="./img/debugging.png" alt="Debugging" align="right" width="20%" height="auto"/>
 
 > [!NOTE]
@@ -12,9 +11,9 @@ There are two targets for debugging:
 Wait, what?
 What does it mean to "debug" your build?
 
-### Debugging your code
+## Debugging your code
 
-### Debugging your build
+## Debugging your build
 
 It is unusually challenging to debug your build in the same way as your code.
 How do you "step through" your build in a debugger or IDE?
@@ -33,7 +32,7 @@ build tools.
 This avoids the problem of "my build works, but CI fails" (modulo environment
 issues such as database connectivity).
 
-#### Capturing build output
+### Capturing build output
 
 Typically this comes down to two main approaches:
 - Build on the command line and capture output, for example:
@@ -45,7 +44,7 @@ Typically this comes down to two main approaches:
 - Build in an IDE or a command line lacking the `tee` program.
    Then you copy/paste the output to a file.
 
-#### Comparing build outputs between changes
+### Comparing build outputs between changes
 
 A frequent source of _false positive_ changes is measuring time, typically
 either build run times (duration times; "Time elapsed" in Maven, for example),

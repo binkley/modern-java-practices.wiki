@@ -1,10 +1,8 @@
-## Other problems
-
-### Why is my build slow?
+## Why is my build slow?
 
 See [[Performance problems]].
 
-### It fails in CI, but passes locally
+## It fails in CI, but passes locally
 
 As much as you would like local builds to be identical to CI, this can still
 happen for reasons of environment. Examples can include:
