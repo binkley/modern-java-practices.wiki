@@ -35,4 +35,4 @@ Detailed information on changes made to this project can be found in the [CHANGE
 Would you like to contribute to this project? See the [CONTRIBUTING](CONTRIBUTING.md) page for details.
 
 ### License
-Modern Java practices is [licensed](LICENSE.md) under [Unilicense](https://unlicense.org/).
+_Modern Java practices is [licensed](LICENSE.md) under [Public Domain](https://unlicense.org/)._
