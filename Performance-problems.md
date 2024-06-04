@@ -22,7 +22,7 @@ build:
   * [JSON example](etc/Example-mvn-profile-json)
   * [Console example](etc/Example-mvn-profile-console)
 
-> [!NOTE]
+> [!IMPORTANT]
 > For Gradle reports, you are prompted for a valid email address to receive
 > the report link from a hosted site.
 
