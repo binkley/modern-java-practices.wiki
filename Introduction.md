@@ -13,7 +13,7 @@ This article assumes you are using Gradle or Maven for your build locally, and
 in CI.
 Some of you are using other build systems native to your source language.
 Please follow along!
-
+---
 ### What is the goal of this article?
 I want to highlight modern practices in
 building Java/JVM projects with Gradle or Maven, and provide guidance, or at
@@ -23,8 +23,8 @@ builds for _any_ JVM language.
 I'll never be as clever or as talented as [_why the lucky
 stiff_](http://poignant.guide/book/), but I hope writing this makes you,
 developers, and others happy.
-
-See the wheel to the right?
+---
+### See the wheel to the right?
 _No, you do not need to be agile!_
 (But I encourage you to explore the benefits of Agile.)
 This article is for you regardless of how your team approaches software.
@@ -32,7 +32,6 @@ The point is to _"make people awesome"_ for any project, possibly the most key
 value of the Agile approach to software.
 ---
 ### There are simple ways to make your project great. Some goals to strive for:
-
 * Visitors and new developers get off to a quick start, and can understand what
   the build does (if they are interested)
 * Users of your project trust it&mdash;the build does what it says on the
