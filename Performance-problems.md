@@ -24,7 +24,6 @@ build:
   * [JSON example](Example-mvn-profile-json)
   * [Console example](Example-mvn-profile-console)
 
-<br/>
 ### My local build is still too slow
 
 Congratulations! 🎉<br>
