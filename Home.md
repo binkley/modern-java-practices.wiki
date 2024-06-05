@@ -26,7 +26,7 @@ For more depth consider:
   project.
 
 > [!NOTE]
-> This project's wiki is the size of a small book or pamphlet, all written in
+> This project's wiki is the size of a small book written in
 > [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
 > including
 > [diagrams](https://github.blog/2022-02-14-include-diagrams-markdown-files-mermaid/)
