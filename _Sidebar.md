@@ -15,7 +15,6 @@ Here is the reading order:
 ### [[Use Gradle or Maven]]
 ### [[The JDK]]
 ## The pipeline
-### [[Cycle time]]
 ### [[Setup your CI]]
 ### [[Keep local consistent with CI]]
 ### [[Maintain your build]]
