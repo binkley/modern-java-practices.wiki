@@ -30,9 +30,12 @@ go from here:
 > you can apply all formatting rules for wikis to your "front door" for your
 > projects.
 
-### Changelog
+### Change log
 
-Detailed information on changes made to this project can be found in the [CHANGELOG](https://github.com/binkley/modern-java-practices#recent-significant-changes).
+To view recent siginificant changes, look at the example code project
+[`README.md`](https://github.com/binkley/modern-java-practices#recent-significant-changes).
+For detailed changes in the example code, browse the [commit
+log](https://github.com/binkley/modern-java-practices/commits/master/).
 
 ### Contributing
 
