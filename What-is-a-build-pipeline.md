@@ -92,8 +92,6 @@ Now let me draw a second diagram that drills down on the "work" part:
 ```mermaid
 flowchart TB
 
-write("Write some code")
-
 red("Work on programming")
 green("Local tests pass (unit, et al)")
 refactor("Clean up code before sharing")
@@ -107,14 +105,7 @@ ci("Run full build")
 ci_checks("Same checks as local + CI-specific checks")
 ready("Result ready to deploy")
 
-  subgraph dev_steps [Developer]
-    write
-  end
-
-  dev_steps-->work_steps
-
-
-  subgraph work_steps [Red-green-refactor]
+subgraph work_steps [Write some code]
   refactor-->red
   green-->refactor
   red-->green
@@ -400,8 +391,6 @@ And here is a more focused picture:
 ```mermaid
 flowchart TB
 
-write("Write some code")
-
 red("RED:<br>Work on programming")
 green("GREEN:<br>Local tests pass (unit, et al)")
 refactor("REFACTOR:<br>Improve and clean up code")
@@ -415,13 +404,7 @@ ci("Run full build")
 ci_checks("Same checks as local + CI-specific checks")
 ready("Result ready to deploy")
 
-subgraph dev_steps [Developer]
-  write
-end
-
-dev_steps-->work_steps
-
-subgraph work_steps [Red-green-refactor]
+subgraph work_steps [Write some code]
   refactor-->red
   green-->refactor
   red-->green
