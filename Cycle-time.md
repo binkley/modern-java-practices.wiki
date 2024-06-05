@@ -31,7 +31,7 @@ You should have _awesome_ build pipelines that make you happy!
 The above "not" list is important, and worth your effort, but not what I'm
 writing about.
 
-# In pictures
+## In pictures
 
 Here might be a picture of Cycle Time end-to-end (these are **duplicated** in
 [[What is a build pipeline]]):
@@ -118,13 +118,13 @@ subgraph ci_steps [CI]
 end
 ```
 
-# But what should I do?
+## But what should I do?
 
 The key tools for improving cycle time are _measure_ and _decide_.
 Yes, that is all!
 With such generic advice, maybe examples would help.
 
-## Example 1 &mdash; nothing to decide
+### Example 1 &mdash; nothing to decide
 
 Everything works as expected:
 
