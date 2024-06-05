@@ -23,7 +23,7 @@ For more depth consider:
   to the example project.
 - See the [build
   status](https://github.com/binkley/modern-java-practices/actions) for the
-  project.
+  example code project.
 
 > [!NOTE]
 > This project's wiki is the size of a small book written in
