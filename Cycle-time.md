@@ -140,7 +140,7 @@ minimal effort so worth it to stay on top of things.
 
 ## Tips
 
-Let says you are most interested locally in the red-green-refactor cycle as
+Let's say you are most interested locally in the red-green-refactor cycle as
 you write unit tests and passing code, and want to wait until time to push for
 a full local build with style checks and static analysis.
 You can do this!
