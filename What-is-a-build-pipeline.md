@@ -352,12 +352,12 @@ card("Turn idea into potential work")
 analysis("Flesh out work needed")
 process("Discussion and moving work to &quot;ready&quot;")
 dev("Programmers pick up ready work")
-progress("Programmers turn work into reality")
-push("Work goes to the CI pipeline")
+progress("Programmers turn work into feature")
+push("Feature goes to the CI pipeline")
 ci("CI pipeline builds work")
-ready("Work ready to deploy")
-deploy("Work goes into production")
-users("Users benefit from work")
+ready("Feature ready to deploy")
+deploy("Feature goes into production")
+users("Use software")
 
 subgraph idea_steps [Idea]
   idea-->card
@@ -371,6 +371,7 @@ subgraph work_steps [Work]
   progress-->push
   push-->ci
   ci-->ready
+  ready-->deploy
 end
 
 style work_steps stroke:black,stroke-width:4px
@@ -378,8 +379,7 @@ style work_steps stroke:black,stroke-width:4px
 work_steps-->|New ideas|idea_steps
 
 subgraph deploy_steps [Users]
-  ready-->deploy
-  deploy-->users
+  deploy-->|Feature|users
   users-->|Start again|idea
 end
 
