@@ -9,22 +9,30 @@ align="right" width="20%" height="auto"/>
 ## Welcome to the modern-java-practices wiki!
 
 Modern-java-practices is a hybrid wiki/working codebase to help you understand
-design and build your pipeline.  There are several directions you may wish to
-go from here:
+design and build your pipeline.
+There are several directions you may wish to go from here:
+- Start with the [[Introduction]] in the wiki.
+- Jump right in and [try out example builds for Gradle or
+  Maven](https://github.com/binkley/modern-java-practices#try-it).
 
-- _Familiarize yourself by [reading the wiki](Introduction.md)_
-- _Jump right in and [try out the example
-  code](https://github.com/binkley/modern-java-practices#try-it)_
-- _Browse the [project card wall](https://github.com/users/binkley/projects/1)
-  to see upcoming changes_
+For more depth consider:
+- Browse [progress on writing](https://github.com/users/binkley/projects/1) to
+  see upcoming changes.
+- Look at [recent significant
+  changes](https://github.com/binkley/modern-java-practices?tab=readme-ov-file#recent-significant-changes)
+  to the example project.
+- See the [build
+  status](https://github.com/binkley/modern-java-practices/actions) for the
+  project.
 
 > [!NOTE]
 > This project's wiki is the size of a small book or pamphlet, all written in
 > [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
-> including any
-> [diagrams](https://github.blog/2022-02-14-include-diagrams-markdown-files-mermaid/).
+> including
+> [diagrams](https://github.blog/2022-02-14-include-diagrams-markdown-files-mermaid/)
+> and the occassional screenshot.
 >
-> If you'd like to see other ways to leverage your project wiki:
+> If you'd like to see other ways to leverage your project wiki in GitHub:
 > https://github.com/binkley/wiki-docs.
 > This applies not just to _wiki pages_ but also to your `README.md`:
 > you can apply all formatting rules for wikis to your "front door" for your
