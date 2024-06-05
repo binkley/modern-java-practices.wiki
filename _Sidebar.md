@@ -28,9 +28,9 @@ Here is the reading order:
 ### [[Use mutation testing]]
 ### [[Use integration testing]]
 ## Other topics
+### [[Commits]]
 ### [[Monitoring and reporting your build]]
 ### [[Debugging]]
-### [[Commits]]
 ### [[Performance problems]]
 ### [[Other problems]]
 ### [[Example projects]]
