@@ -43,6 +43,7 @@ For more depth consider:
 > This applies not just to _wiki pages_ but also to your `README.md`:
 > you can apply all formatting rules for wikis to your "front door" for your
 > projects.
+> Another option is [GitHub Pages](https://pages.github.com/).
 
 ### Change log
 
