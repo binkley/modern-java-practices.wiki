@@ -1,4 +1,4 @@
-## The 10k-foot view
+## The ten thousand ft view
 
 (_Jump to the [ground view](#ground-view)._)
 
@@ -7,11 +7,10 @@ pipeline_, specifically [your _cycle time_](#cycle-time).
 But what is a build pipeline?
 Essentially it is:
 
-> The software steps that take you from an idea to something relilable and
+> The software steps that take you from an idea to something reliable and
 > useful for your users.
 
-But that definition begs further questions:
-
+To further break this down:
 * What is a "user"?
 * What are "steps"?
 * What is "reliable"?
@@ -64,9 +63,9 @@ end
 deploy_steps-->|New ideas|idea_steps
 ```
 
-OK, this is complicated, but where do I fit in, and how do I improve this
-process?
-How do me and my fellows be happy about the work that we do?
+OK, this is complicated, but where do I fit in, and how can I improve this
+process? How can we develop a process that will allow us to be productive and
+and satisfied about the work that we do?
 
 > [!NOTE]
 > The above diagram shows the ["value stream
@@ -127,9 +126,6 @@ subgraph ci_steps [CI]
   ci_checks-->ready
 end
 ```
-
-Now there is too much detail!
-
 So in this project I want to walk you through your "build pipeline", and break
 down the parts.
 The goal is to make your project _awesome_ for yourself, for other developers,
@@ -152,10 +148,8 @@ question gets more open-ended:
   your system and compare to other systems.</dd>
 
   <dt>What are "steps"?</dt>
-  <dd>This is a tough question.
-  "Steps" are anything in your process that can be discusssed and evaluated
-  separately from other steps.
-  Yep, this is vague.
+  <dd>This is a tough question.  "Steps" are anything in your process that can
+  be discussed and evaluated separately from other steps.
 
   At an immediate level, you may consider compiling your code as a separate
   step from automated code quality checks even though you have compiler
