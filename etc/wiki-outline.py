@@ -1,20 +1,6 @@
 #!/usr/bin/env python3
 
-def printpageoutline(pagename):
-    wikipage = open(pagename, 'r')
-    for line in wikipage.readlines():
-        if line.startswith("#"):
-            if line.startswith("## "):
-                print("    - {}".format(line.replace("##", "").strip()))
-            elif line.startswith("### "):
-                print("      - {}".format(line.replace("###", "").strip()))
-            elif line.startswith("#### "):
-                print("        - {}".format(line.replace("####", "").strip()))
-            elif line.startswith("##### "):
-                print("          - {}".format(line.replace("#####", "").strip()))
-    wikipage.close()
-
-def printwikioutline():
+def printoutline():
     sidebar = open("./_Sidebar.md", 'r')
     for line in sidebar.readlines():
         if line.startswith("#"):
@@ -34,4 +20,18 @@ def printwikioutline():
                     print("  - {}".format(line))
     sidebar.close()
 
-printwikioutline()
+def printpageoutline(pagename):
+    wikipage = open(pagename, 'r')
+    for line in wikipage.readlines():
+        if line.startswith("#"):
+            if line.startswith("## "):
+                print("    - {}".format(line.replace("##", "").strip()))
+            elif line.startswith("### "):
+                print("      - {}".format(line.replace("###", "").strip()))
+            elif line.startswith("#### "):
+                print("        - {}".format(line.replace("####", "").strip()))
+            elif line.startswith("##### "):
+                print("          - {}".format(line.replace("#####", "").strip()))
+    wikipage.close()
+
+printoutline()
