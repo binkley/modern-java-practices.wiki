@@ -14,7 +14,7 @@ def printoutline():
                     print("  - {}".format(pagename))
                     printpageoutline("./{}.md".format(pagename.replace(" ", "-")))
                 elif line.startswith("[What is a build pipeline?]"):
-                    print("  - {}".format(pagename))
+                    print("  - What is a build pipeline?")
                     printpageoutline("./What-is-a-build-pipeline.md")
                 else:
                     print("  - {}".format(line))
