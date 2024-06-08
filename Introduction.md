@@ -78,8 +78,9 @@ what the answers to them might be when designing your pipeline:
     - Do I have metrics on the build I can use to drive improvement?
 3. _Make it fast_
     - Can I run the local build as frequently as I like, and be productive?
-    - Can I have [a fast cycle of code &amp; test](Cycle-time)? What about
-      red-green-refactor?
+    - Can I have
+      [a fast cycle of code and test](What-is-a-build-pipeline#cycle-time)?
+    - Can I see CI finish fast, and get quick feedback?
     - Can I update my dependencies and plugins quickly and easily?
 
 ## Using this on your build
