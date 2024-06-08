@@ -83,7 +83,8 @@ what the answers to them might be when designing your pipeline:
     - Can I update my dependencies and plugins quickly and easily?
 
 ## Using this on your build
-you should be able to:
+
+Using the practices and example from this project:
 
 * Have a **containerize build**[^3] that I can run on my laptop and in CI so I
   have confidence in the results, and can deploy to production for real users of
@@ -102,9 +103,11 @@ you should be able to:
 _[^3]: This is the most technical goal, and discussed throughout.
 Think "Docker" for my build._
 
-## This project
-is here to help you to have something you can be proud of and confident in
-when you build and deploy.  It is based on the experiences of many, and
-experiments with Modern Java/JVM builds, and shares lessons learned with you.
-Our hope is that it will help you to build software with confidence and inspire
-    others to do the same.
+## End goal
+
+These practices help you have something you make your self and others awesome.
+The project is based on the experiences from many others and many projects,
+and experiments with Modern Java/JVM builds, and shares lessons learned with
+you.
+We hope this project helps you build software with confidence, and your work
+inspires others.
