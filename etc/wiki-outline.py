@@ -37,4 +37,3 @@ def print_page_outline(page_name):
 
 
 print_outline()
-
