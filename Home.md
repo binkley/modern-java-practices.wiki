@@ -13,11 +13,6 @@ understand, design, and build your pipeline from local work through CI.
 The practices as show are for Java on the JVM, however the advice for a modern
 build and CI pipeline are not specific.
 
-> [!NOTE]
-> The writing and code are in the _Public Domain_ with principal authors of:
-> - [Brian Oxley](https://github.com/binkley)
-> - [John Libby](https://github.com/jwlibby)
-
 There are several directions you may wish to go from here:
 - Start with the [[Introduction]] in the wiki.
 - Jump right in and [try out example builds for Gradle or

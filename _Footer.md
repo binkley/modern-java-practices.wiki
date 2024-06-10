@@ -3,4 +3,8 @@ align="right" width="5%" height="auto"/> </a>
 
 See [the code repo](/binkley/modern-java-practices) for working examples.
 
-This work is in the Public Domain.
+This work is dedicated to the [_Public
+Domain_](https://en.wikipedia.org/wiki/Public_domain_in_the_United_States).
+The principal authors are:
+- [Brian Oxley](https://github.com/binkley)
+- [John Libby](https://github.com/jwlibby)
