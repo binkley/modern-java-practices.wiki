@@ -1,39 +1,40 @@
 #!/usr/bin/env python3
 
 def print_outline():
-    sidebar = open("./_Sidebar.md", 'r')
-    for line in sidebar.readlines():
-        if line.startswith("#"):
-            if line.startswith("## "):
-                header = line.replace("##", "")
-                print("- {}".format(header.strip()))
-            else:
-                line = (line.replace("###", "").strip())
-                if line.startswith("[["):
-                    page_name = line.replace("[[", "").replace("]]", "")
-                    print("  - {}".format(page_name))
-                    print_page_outline("./{}.md".format(page_name.replace(" ", "-")))
-                elif line.startswith("[What is a build pipeline?]"):
-                    print("  - What is a build pipeline?")
-                    print_page_outline("./What-is-a-build-pipeline.md")
+    root_path = "https://github.com/binkley/modern-java-practices/wiki"
+    with open("./_Sidebar.md", 'r') as sidebar:
+        for line in sidebar.readlines():
+            if line.startswith("#"):
+                if line.startswith("## "):
+                    header = line.replace("##", "")
+                    print("- {}".format(header.strip()))
                 else:
-                    print("  - {}".format(line))
-    sidebar.close()
+                    line = (line.replace("###", "").strip())
+                    if line.startswith("[["):
+                        page_name = line.replace("[[", "").replace("]]", "")
+                        file_name = "{}.md".format(page_name.replace(" ", "-"))
+                    elif line.startswith("[What is a build pipeline?]"):
+                        page_name = "What is a build pipeline?"
+                        file_name = "What-is-a-build-pipeline.md"
+                    else:
+                        page_name, file_name = "", ""
+                    if page_name != "":
+                        print("  - [{}]({}/{})".format(page_name, root_path, file_name))
+                        print_page_outline(file_name)
 
 
 def print_page_outline(page_name):
-    wiki_page = open(page_name, 'r')
-    for line in wiki_page.readlines():
-        if line.startswith("#"):
-            if line.startswith("## "):
-                print("    - {}".format(line.replace("##", "").strip()))
-            elif line.startswith("### "):
-                print("      - {}".format(line.replace("###", "").strip()))
-            elif line.startswith("#### "):
-                print("        - {}".format(line.replace("####", "").strip()))
-            elif line.startswith("##### "):
-                print("          - {}".format(line.replace("#####", "").strip()))
-    wiki_page.close()
+    with open(page_name, 'r') as wiki_page:
+        for line in wiki_page.readlines():
+            if line.startswith("#"):
+                if line.startswith("## "):
+                    print("    - {}".format(line.replace("##", "").strip()))
+                elif line.startswith("### "):
+                    print("      - {}".format(line.replace("###", "").strip()))
+                elif line.startswith("#### "):
+                    print("        - {}".format(line.replace("####", "").strip()))
+                elif line.startswith("##### "):
+                    print("          - {}".format(line.replace("#####", "").strip()))
 
 
 print_outline()
