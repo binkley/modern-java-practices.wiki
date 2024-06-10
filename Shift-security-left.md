@@ -1,12 +1,32 @@
 _Special thanks to Dan Wallach for ideas and review of this chapter._
 
+* [DependencyCheck](https://owasp.org/www-project-dependency-check/) &mdash;
+  verify your project dependencies against known security issues
 * [Find known bad code patterns](https://find-sec-bugs.github.io/) &mdash; a
   plugin for SpotBugs
-* [DependencyCheck](https://owasp.org/www-project-dependency-check/) &mdash;
-  verify your project dependencies against know security issues
 
 See also [_Common report
-formats_](Reporting-your-build#common-report-formats), especially SARIF.
+formats_](Reporting-your-build#common-report-formats) for collating concerns.
+
+## Highlight security
+
+If you look at the _badges_ for the project code, you may note that "Snyk
+security" comes immediately after build status.
+This is intentional.
+It is easy to say "my project is internal; it doesn't need strict security
+checks".
+Do consider that:
+- Users may share web page links internally that could include hashcodes and
+  passwords
+- Security bugs in library dependencies often include functional bugs as well
+- Corner cases for functional code often include security angles as well
+- You never want to be on the project made the news as a security concern
+
+So best you:
+1. Ensure your project tackles security and restricted information as a
+   first-class concern.
+2. Radiate to stakeholders the status of security in your work (for
+   open source projects, this means the public).
 
 ## Use secrets wisely
 
