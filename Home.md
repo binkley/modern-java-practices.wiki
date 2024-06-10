@@ -47,8 +47,8 @@ For more depth consider:
 
 ### Change log
 
-To view recent siginificant changes, look at the example code project
-[`README.md`](https://github.com/binkley/modern-java-practices#recent-significant-changes).
+To view recent siginificant changes for this project, see [recent significant
+changes](https://github.com/binkley/modern-java-practices#recent-significant-changes).
 For detailed changes in the example code, browse the [commit
 log](https://github.com/binkley/modern-java-practices/commits/master/).
 
