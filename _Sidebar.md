@@ -17,6 +17,7 @@ Here is the reading order:
 ## The pipeline
 ### [[Setup your CI]]
 ### [[Keep local consistent with CI]]
+### [[Dependency management]]
 ### [[Maintain your build]]
 ### [[Choose your code style]]
 ### [[Generate code]]
