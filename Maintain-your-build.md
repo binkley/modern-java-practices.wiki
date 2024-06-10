@@ -80,6 +80,8 @@ enough eyeballs, all bugs are shallow").
 
 ## Keep plugins and dependencies up-to-date
 
+**TODO: Move discussion to the "Dependency management" page.**
+
 * [Gradle](https://github.com/ben-manes/gradle-versions-plugin) &mdash;
   Benjamin Manes is kind enough in his plugin project to list alternatives.
   If you are moving towards [Gradle version
@@ -106,15 +108,33 @@ $ ./mvnw versions:display-property-updates  # Just lists proposed updates
 # output ommitted
 ```
 
-This project keeps Gradle version numbers in
-[`gradle.properties`](https://github.com/binkley/modern-java-practices/blob/master/gradle.properties),
-and for Maven in
-[the
-POM](https://github.com/binkley/modern-java-practices/blob/master/pom.xml),
-and you should do the same.
+### Gradle
+
+This project keeps version numbers for dependencies in
+[`gradle/libs.versions.toml`](https://github.com/binkley/modern-java-practices/blob/master/gradle/libs.versions.toml`)
+following [Gradle
+recommendations](https://docs.gradle.org/current/userguide/platforms.html).
+
+Since Gradle build files (including `gradle/libs.versions.toml`) should be in
+Git, `versionCatalogApplyUpdates` is _safe_ as you
+can always revert changes, but do consider looking before committing, and
+always run a "clean build" before commit.
+
+**TODO: Remove this after completing transistion to Gradle version catalog.**
+While the project transistions to the version catalog, some versions are
+tracked in
+[`gradle.properties`](https://github.com/binkley/modern-java-practices/blob/master/gradle.properties).
+
+### Maven
+
+[The
+POM](https://github.com/binkley/modern-java-practices/blob/master/pom.xml)
+tracks dependency and plugin versions.
 
 Since your `pom.xml` is in Git, `versions:update-properties` is _safe_ as you
-can always revert changes, but some folks want to look before doing.
+can always revert changes, but do consider looking before committing, and
+always run a "clean verify" before commit.
+
 ## Automated dependency upgrade PRs
 
 *NB* &mdash;
