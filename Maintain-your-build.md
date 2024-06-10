@@ -80,21 +80,23 @@ enough eyeballs, all bugs are shallow").
 
 ## Keep plugins and dependencies up-to-date
 
-**TODO: Move discussion to the "Dependency management" page.**
+**TODO: Move discussion to the "Dependency management" page.**<br>
+**TODO: Reorganize so the Gradle and Maven material separates more.**
 
 * [Gradle](https://github.com/ben-manes/gradle-versions-plugin) &mdash;
   Benjamin Manes is kind enough in his plugin project to list alternatives.
   If you are moving towards [Gradle version
-  catalogs](https://docs.gradle.org/current/userguide/platforms.html), you might
-  consider
-  [refreshVersions](https://jmfayard.github.io/refreshVersions/).
+  catalogs](https://docs.gradle.org/current/userguide/platforms.html), you
+  should consider the [Version catalog update
+  plugin](https://github.com/littlerobots/version-catalog-update-plugin) used
+  in this project.
 * [Maven](https://www.mojohaus.org/versions-maven-plugin/)
 * Team agreement on release updates only, or if non-release plugins and
   dependencies make sense for your situation.
 * Each of these plugins for Gradle or Maven have their quirks.  **Do not treat
   them as sources of truth but as recommendations**. _Use your judgment_. In
   parallel, take advantage of CI tooling such as
-  [Dependabot (Github)](https://github.com/dependabot) or
+  [Dependabot (GitHub)](https://github.com/dependabot) or
   [Dependabot (GitLab)](https://gitlab.com/dependabot-gitlab/dependabot).
 
 An example use which shows most outdated plugins and dependencies (note that one
@@ -135,17 +137,18 @@ Since your `pom.xml` is in Git, `versions:update-properties` is _safe_ as you
 can always revert changes, but do consider looking before committing, and
 always run a "clean verify" before commit.
 
-## Automated dependency upgrade PRs
+## Automated PRs for dependency updates
 
-*NB* &mdash;
 [Dependabot](https://github.blog/2020-06-01-keep-all-your-packages-up-to-date-with-dependabot/)
 may prove speedier for you than updating dependency versions locally, and runs
-in CI (GitHub) on a schedule you pick. It submits PRs to your repository when it
-finds out of date dependencies. See
+in CI (GitHub) on a schedule you pick.
+The bot submits PRs to your repository when it finds out of date dependencies,
+and is smart about new git pushes and rebases.
+See
 [`dependabot.yml`](https://github.com/binkley/modern-java-practices/blob/master/.github/dependabot.yml)
-for an example using a daily schedule.
+for an example using a daily schedule for Gradle and Maven.
 
-A similar choice is [Renovate](https://github.com/renovatebot/renovate).
+Another choice may be [Renovate](https://github.com/renovatebot/renovate).
 
 ### More on Gradle version numbers
 
