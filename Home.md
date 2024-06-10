@@ -41,7 +41,7 @@ For more depth consider:
 > If you'd like to see other ways to leverage your project wiki in GitHub:
 > https://github.com/binkley/wiki-docs.
 > This applies not just to _wiki pages_ but also to your `README.md`:
-> you can apply all formatting rules for wikis to your "front door" for your
+> you can apply all formatting rules for wikis to the "front door" of your
 > projects.
 > Another option is [GitHub Pages](https://pages.github.com/).
 
