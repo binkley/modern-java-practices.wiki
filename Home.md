@@ -10,8 +10,8 @@ align="right" width="20%" height="auto"/>
 
 **Modern Java practices** is a hybrid wiki/working codebase to help you
 understand, design, and build your pipeline from local work through CI.
-The practices are not specific to Java or JVM languages, but the examples and
-tips are.
+The practices as show are for Java on the JVM, however the advice for a modern
+build and CI pipeline are not specific.
 
 There are several directions you may wish to go from here:
 - Start with the [[Introduction]] in the wiki.
