@@ -57,4 +57,6 @@ log](https://github.com/binkley/modern-java-practices/commits/master/).
 Would you like to contribute to this project? See the [CONTRIBUTING](CONTRIBUTING.md) page for details.
 
 ### License
-_Modern Java practices is [licensed](LICENSE.md) under [Public Domain](https://unlicense.org/)._
+
+_Modern Java practices is [licensed](LICENSE.md) under the [Public
+Domain](https://unlicense.org/)._
