@@ -274,7 +274,7 @@ For instance, the more steps you run locally, the faster you get feedback.
 On the other hand, the more time you spend gathering feedback, the less time
 you spend coding.
 
-
+## What's next?
 In the pages to follow, we will explore these tradeoffs (as well as others)
 and present some guidelines on best practices and strategies.
 Their applicability will vary based on your software, dependencies and other
