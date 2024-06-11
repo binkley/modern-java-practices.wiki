@@ -16,10 +16,9 @@ To further break this down:
 * What is "reliable"?
 * What is an "idea"?
 
-**TODO: Dup images; see Cycle Time section below**
 
-Rather than overload you with a bunch of text, let me show you some diagrams
-to explain the questions (imagine you and I are together at a whiteboard):
+Lets look at some diagrams to explore these questions (imagine you and I are
+together at a whiteboard):
 
 ```mermaid
 flowchart TB
@@ -63,31 +62,25 @@ end
 deploy_steps-->|New ideas|idea_steps
 ```
 
-OK, this is complicated, but where do I fit in, and how can I improve this
-process? How can we develop a process that will allow us to be productive and
-and satisfied about the work that we do?
+The above diagram shows the ["value stream
+map"](https://en.wikipedia.org/wiki/Value-stream_mapping) at a high-level
+for your work, from having a new idea (inception) through to its deployment to
+production.
 
-> [!NOTE]
-> The above diagram shows the ["value stream
-> map"](https://en.wikipedia.org/wiki/Value-stream_mapping) at a high-level
-> for your work.
-> More detailed analysis breaks down these into individual areas; this page is
-> interested in the work for developers.
->
-> _Your_ ideas are a key part of this!
-> They can be anything.
-> Some examples but **not limited to**:
-> - UI changes
-> - API changes
-> - Deployment changes
-> - Monitoring &amp; alerting changes
-> - Workflow process changes ("ways of working")
-> - Business process changes
-> - [Tech debt](https://en.wikipedia.org/wiki/Technical_debt)
+Your **ideas**, which start this process, are a key part of this!
+They can be anything.
+Some examples but **not limited to**:
+- UI changes
+- API changes
+- Deployment changes
+- Monitoring &amp; alerting changes
+- Workflow process changes ("ways of working")
+- Business process changes
+- [Technical debt](https://en.wikipedia.org/wiki/Technical_debt)
 
-Now let me draw a second diagram that drills down on the "work" part:
-
-**TODO: Dup images; see Cycle Time section below**
+They could come from the **user** or others.  The **steps** would be represented by each
+rectangle in the diagram. And **reliability** will hopefully be realized through
+the processed outlined being predictable and repeatable. Now lets drill down a little further:
 
 ```mermaid
 flowchart TB
@@ -126,15 +119,14 @@ subgraph ci_steps [CI]
   ci_checks-->ready
 end
 ```
+
+### Defining terms
 So in this project I want to walk you through your "build pipeline", and break
-down the parts.
-The goal is to make your project _awesome_ for yourself, for other developers,
-and for your users.
+down the parts.  This exercise will help you to define terms mentioned earlier,
+such as "steps" or "reliability" according to your own needs, which can then
+inform what a build pipeline looks like to you.
 
-### Really answer the questions
-
-Enough teasing, let's answer the questions. Notice that each answer to a
-question gets more open-ended:
+Here are some guidelines of what these terms may mean to you and your team:
 
 <dl>
   <dt>What is a "user"?<dt>
@@ -205,7 +197,7 @@ question gets more open-ended:
 
 ## The ground view
 
-A pipeline for local developers through CI ready to deploy looks like:
+From a developer's perspective working locally:
 
 ```mermaid
 flowchart LR
@@ -300,177 +292,3 @@ each layer._
 _For the build pyramid, the shape represents the **frequency** with which the
 steps are run for each layer._
 _More on this later._
-
-## Cycle time
-
-**TODO: Raw copied from the "cycle time" page. Needs editing to fit into this
-page**
-
-An important concept for writing programs is _cycle time_.
-This is how long it takes from having an idea until users see benefits.
-There are other definitions that break up this general concept into specific
-portions of development.
-
-Each project should develop their own notion of cycle time(s)!
-This is a great discussion with others on "ways of working":
-
-- What do we measure during development?
-- Who is interested in improving these measurements?
-- Who benefits from going faster?
-- Do benefits depend on particular kinds of work? (documentation, deployments,
-  new features, managing projects, etc)
-- Are folks on project _happy_?
-  Do they like the pace of improving the project?
-  (No one finds slow work fun.
-  I wanted to say "slow work is unfun", but maybe it should be _anti-fun_, the
-  enemy of enjoying your work.)
-
-For this project, I'm focused on:
-_How long from when programmers start work until it is ready to deploy from
-CI._
-So discussion is **not** about:
-
-- Time from forming a new idea until turning it into work you can start
-- Time from a deployable CI build until when users see your changes
-- Time for management to track different kinds of work
-
-This is my focus because I am focused on your build pipeline.
-You should have _awesome_ build pipelines that make you happy!
-The above "not" list is important, and worth your effort, but not what I'm
-writing about.
-
-### In pictures
-
-Here might be a picture of Cycle Time end-to-end (these are **duplicated** in
-[[What is a build pipeline]]):
-
-```mermaid
-flowchart TB
-
-idea("Idea for improvement")
-card("Turn idea into potential work")
-analysis("Flesh out work needed")
-process("Discussion and moving work to &quot;ready&quot;")
-dev("Programmers pick up ready work")
-progress("Programmers turn work into feature")
-push("Feature goes to the CI pipeline")
-ci("CI pipeline builds work")
-ready("Feature ready to deploy")
-deploy("Feature goes into production")
-users("Use software")
-
-subgraph idea_steps [Idea]
-  idea-->card
-  card-->analysis
-  analysis-->process
-end
-
-subgraph work_steps [Work]
-  process-->dev
-  dev-->progress
-  progress-->push
-  push-->ci
-  ci-->ready
-  ready-->deploy
-end
-
-style work_steps stroke:black,stroke-width:4px
-
-work_steps-->|New ideas|idea_steps
-
-subgraph deploy_steps [Users]
-  deploy-->|Feature|users
-  users-->|Start again|idea
-end
-
-deploy_steps-->|New ideas|idea_steps
-```
-
-And here is a more focused picture:
-
-```mermaid
-flowchart TB
-
-red("RED:<br>Work on programming")
-green("GREEN:<br>Local tests pass (unit, et al)")
-refactor("REFACTOR:<br>Improve and clean up code")
-
-coverage("Local coverage passes")
-local_checks("Local checks pass")
-push("Push to shared CI")
-
-pushed("New changes in CI")
-ci("Run full build")
-ci_checks("Same checks as local + CI-specific checks")
-ready("Result ready to deploy")
-
-subgraph work_steps [Write some code]
-  refactor-->red
-  green-->refactor
-  red-->green
-end
-
-work_steps-->push_steps
-
-subgraph push_steps [Prepare Git push]
-  coverage-->local_checks
-  local_checks-->push
-end
-
-push_steps-->ci_steps
-
-subgraph ci_steps [CI]
-  pushed-->ci
-  ci-->ci_checks
-  ci_checks-->ready
-end
-```
-
-### But what should I do?
-
-The key tools for improving cycle time are _measure_ and _decide_.
-Yes, that is all!
-With such generic advice, maybe examples would help.
-
-#### Example 1 &mdash; nothing to decide
-
-Everything works as expected:
-
-* Developers are happy with local build times.
-* CI completes quick enough to meet everyone's expectations.
-* Project quality and security are solid.
-
-This really is the _happy path_, and what you strive for.
-And ... _there is nothing to change_.
-Your project is in a sweet spot, so be happy.
-However, **keep measuring**: you want to stay in this place, and tracking is
-minimal effort so worth it to stay on top of things.
-
-### Tips
-
-**TODO: This has too much command line stuff for an early chapter. Where
-should it go?**
-
-Let's say you are most interested locally in the red-green-refactor cycle as
-you write unit tests and passing code, and want to wait until time to push for
-a full local build with style checks and static analysis.
-You can do this!
-
-```bash
-# Run only tests, no other tools to check your code.
-# Wait until "push" time for a full build including all checks
-$ ./gradlew test 
-# OR
-$ ./mvnw test
-```
-
-Then after you are happy with the tests and code, you can look for other
-concerns before sharing work with others:
-
-```bash
-$ ./gradlew clean build
-# OR
-$ ./mvnw clean verify
-# THEN if all is green
-$ git push  # Your commits
-```

@@ -30,6 +30,7 @@ Here is the reading order:
 ## Other topics
 ### [[Commits]]
 ### [[Monitoring and reporting your build]]
+### [[Cycle time]]
 ### [[Debugging]]
 ### [[Performance problems]]
 ### [[Other problems]]
