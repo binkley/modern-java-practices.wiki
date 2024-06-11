@@ -268,6 +268,7 @@ new job, one of the first questions might be: when should these steps happen?
 Should my IDE do some of the steps automatically?  Do I want them to happen
 before I make a local commit, before I push to a server somewhere or even
 later?
+
 There are many tradeoffs to consider with regards to this question.
 For instance, the more steps you run locally, the faster you get feedback.
 On the other hand, the more time you spend gathering feedback, the less time
@@ -281,6 +282,7 @@ technical artifacts as well as social forces such as team composition,
 organizational culture and even geographical distribution.
 So start thinking about what it is that your needs are, as that will inform
 the decisions you make.
+
 As you read through this guide, we will present to you insights and strategies
 that will help your build process to align with those needs, which in turn
 will allow you to focus on your primary goal of writing good software.
