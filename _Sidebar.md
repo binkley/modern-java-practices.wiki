@@ -4,7 +4,6 @@ of contents for a page, or for a search box on page title.
 
 Here is the reading order:
 
-## Introduction
 ### [[Acknowledgements]]
 ### [[Introduction]]
 ### [What is a build pipeline?](What-is-a-build-pipeline)
