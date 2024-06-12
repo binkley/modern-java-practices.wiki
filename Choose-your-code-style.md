@@ -26,14 +26,14 @@ choice is:
 However, Checkstyle will not auto-format code for you. For auto-formatting,
 consider, depending on your team preferences, any of these build plugins:
 
-* [Spotless](https://github.com/diffplug/spotless) &mdash; Focus on Google style
-  guides for Java. For Gradle, use the `spotlessApply` task to reformat; for
-  Maven use the `spotless:apply` goal to reformat. It supports _many_
-  source languages, not just Java
-* [Rewrite](https://github.com/openrewrite/rewrite) &mdash; General framework
+* [Spotless](https://github.com/diffplug/spotless) &mdash; For Gradle, use the
+  `spotlessApply` task to reformat; for Maven use the `spotless:apply` goal.
+  The tool behind the plugin supports _many_ source languages, not just Java.
+* [Rewrite](https://github.com/openrewrite/rewrite) &mdash; General framework.
   for transforming source code with many extensions and plugins for different
-  languages and frameworks. For Gradle, see
-  [Rewrite for Gradle](https://github.com/openrewrite/rewrite-gradle-plugin)
+  languages and frameworks.
+  For Gradle, see [Rewrite for
+  Gradle](https://github.com/openrewrite/rewrite-gradle-plugin)
   with a focus on SUN style guides for Java; for Maven, see
   [Rewrite for Maven](https://docs.openrewrite.org/java/checkstyle) with a focus
   on SUN style guides for Java
