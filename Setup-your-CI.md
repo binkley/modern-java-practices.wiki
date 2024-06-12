@@ -6,16 +6,17 @@ title="Why Agile Software Development Techniques Work: Improved Feedback">
 Your CI is your "source of truth" for successful builds. Your goal:
 _Everyone trusts a "green" CI build is solid_.
 
-Typically your CI runs in a [_source
-forge_](https://en.wikipedia.org/wiki/SourceForge) such as
-[GitHub](https://github.com/about/), [GitLab](https://about.gitlab.com/) or
-[ADO](https://azure.microsoft.com/en-us/products/devops/).
-Your CI build pipeline most commonly uses features of the source forge (such
-as "actions" for GitHub), but you may prefer other options such as Jenkins,
+Typically your CI runs on a [_devops
+platform_](https://en.wikipedia.org/wiki/DevOps) such as
+[ADO](https://azure.microsoft.com/en-us/products/devops/),
+[GitHub](https://github.com/about/), [GitLab](https://about.gitlab.com/), or
+similar offerings.
+Your CI build pipeline most commonly uses features of the platform (such as
+"actions" for GitHub), but you may prefer other options such as Jenkins,
 [and
 similiar](https://www.browserstack.com/guide/best-jenkins-alternatives-for-developer-teams).
 
-## Configuring build in CI
+## Configuring your build in CI
 
 When using GitHub, a simple starting point is
 [`ci-earthly-gradle.yml`](https://github.com/binkley/modern-java-practices/blob/master/.github/workflows/ci-earthly-gradle.yml)
@@ -40,15 +41,22 @@ For GitHub, note the limitations of
 [_Download from Github Package Registry without
 authentication_.](https://github.community/t/download-from-github-package-registry-without-authentication/14407)
 
-## Working with your source forge
+## Working with your devops platform
 
-Several source forges provides tooling for remote work without leaving the
+Several devops platforms provides tooling for remote work without leaving the
 command line, or helpful in scripts such as GitHub's "Pages" feature (which
 uses the `gh` tool in your CI pipeline):
 
 Some examples:
+- ADO &mdash; [`az`](https://learn.microsoft.com/en-us/azure/devops/cli/)
 - GitHub &mdash; [`gh`](https://cli.github.com/)
 - GitLab &mdash; [`glab`](https://gitlab.com/gitlab-org/cli)
+
+What does a [devops platform](https://en.wikipedia.org/wiki/DevOps) do when
+you push code changes?
+It varies depending on platform features and your project configuration.
+A good example is [this discussion from
+GitHub](https://github.blog/2024-06-11-how-we-improved-push-processing-on-github/).
 
 ## Save your CI artifacts
 

@@ -40,16 +40,16 @@ There are too many features and combinations of systems to mention them all
 You should research what add-ons or plugins are available for your chat
 system.
 
-An obvious one to try is integration with your source forge (GitHub, GitLab,
-etc) or CI system (Jenkins, etc.).
+An obvious one to try is integration with your devops platform (ADO, GitHub,
+GitLab, etc) or CI system (Jenkins, etc.).
 GitHub itself provides chatops features in PRs and Issues, for example, asking
 Dependabot to rescan your dependencies.
 
 One example is [GitHub+Slack
 integration](https://github.com/integrations/slack#readme).
-You should explore your options based on combination of _source forge_
-(GitHub, GitLab, ADO, etc), and your chat client.
-This project uses GitHub+Slack among the contributors.
+You should explore your options based on combination of _devops platform_
+(ADO, GitHub, GitLab, _et al_), and your chat client.
+This project uses GitHub+Slack to communicate among authors.
 
 ## Reporting
 
