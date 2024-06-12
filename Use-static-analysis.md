@@ -151,7 +151,7 @@ for [SpotBugs](https://spotbugs.github.io/).
   The path shown in a Docker build is relative to the interior of the container
 * If you use Google Java coding conventions, consider
   [Spotless](https://github.com/diffplug/spotless) which can autoformat your
-  code
+  code.
 * Consider use of [EditorConfig](https://editorconfig.org/) for teams when
   editor choice is up to each developer.
   EditorConfig is a cross-IDE standard means of specifying code formatting
