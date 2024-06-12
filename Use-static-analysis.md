@@ -160,3 +160,11 @@ for [SpotBugs](https://spotbugs.github.io/).
 * To open the report for Checkstyle, build locally and use the
   `<project root>/build/reports/checkstyle/` path.
   The path shown in a Docker build is relative to the interior of the container
+
+## Going further
+
+Depending on your choices, you may be interested in other code quality plugins
+such as:
+
+* [Qulice](https://github.com/yegor256/qulice) &mdash; This is _very strict_
+  and updates settings for other plugins such as PMD.
