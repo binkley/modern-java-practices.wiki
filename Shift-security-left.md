@@ -55,6 +55,21 @@ The end result is that `OWASP_NVD_API_KEY` is handled as a secret when:
 - Building in CI directly in Gradle or Maven
 - Building in CI with a containerized build
 
+### Private information
+
+You may find that you have images in your code repository that provide
+unwanted information about individuals.
+An example is GPS coordiates for a photo.
+The [example code repo](https://github.com/binkley/modern-java-practices)
+scanned the code in all previous commits, and the wiki pages, for
+["PII"](https://www.dol.gov/general/ppii) (personal identifiable information).
+Screenshots from a phone or personal devices are especially prone to leaking
+details on individuals.
+
+There are tools for checking images in a code repository for PII.
+This project uses [ExifTool](https://www.exiftool.org/) to check for image
+tags that may say more than we intend.
+
 ## Checking dependencies
 
 **This is CRITICAL if you have any direct, indirect, or through-plugin
