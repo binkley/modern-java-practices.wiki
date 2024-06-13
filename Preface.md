@@ -37,12 +37,15 @@ deploy.
   such as devops platforms like ADO, GitHub, GitLabs, etc.
   You can safely move work to production.
 - Work is _automated_ so you do not repeat yourself or frequently reedit.
+  The build does a lot of work for you.
 - You consider work to be _reliable_: avoid problems of "it works on my
   machine".
-- Your local code is nice and sensible, and you are proud to share with
-  your team or others following mutual agreements.
-- The "developer experience" is good for you and teammates: builds are quick,
+  When you push to CI or deploy, you do not expect surprises.
+- The _developer experience_ is good for you and teammates: builds are quick,
   and give you helpful information.
+  Your local code is nice and sensible following mutual agreements (when not
+  solo).
+  You are proud to share work.
 
 Summarizing practice techiques supporting these:
 
