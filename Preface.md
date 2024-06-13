@@ -20,9 +20,10 @@ might use in your build for Java or Kotlin or Scala or related.
 However, the principles are _independent_ of the code base: all code solutions
 are interested in concerns such as security or quality.
 
-What this book does not focus on are specific code solutions: we are here to
-help you with your local and CI build, something that matters to you and your
-stakeholders, and helps you deploy solutions.
+What this book does not focus on are specific code solutions: we help you with
+your local and CI build.
+This helps you build your solution with _confidence_, and share that
+confidence with others.
 
 ## What is this book about?
 
