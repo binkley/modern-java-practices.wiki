@@ -31,11 +31,11 @@ Essentially we as authors want to _make you awesome_.
 For software developers that means you have _condidence_ in solutions you
 deploy.
 
-So this project suggests **Principles**:
+### Principles
 
 - _Confidence_ that what you build locally will be the same in shared builds
   such as devops platforms like ADO, GitHub, GitLabs, etc.
-- You can safely move work to production.
+  You can safely move work to production.
 - Work is _automated_ so you do not repeat yourself or frequently reedit.
 - You consider work to be _reliable_: avoid problems of "it works on my
   machine".
@@ -44,7 +44,8 @@ So this project suggests **Principles**:
 - The "developer experience" is good for you and teammates: builds are quick,
   and give you helpful information.
 
-To summarize practice techiques:
+Summarizing practice techiques supporting these:
+
 - The _pipeline_ is your whole build from local development to remote devops
   systems, that is, _CI_ (ADO, GitHub, GitLab, etc).
 - Good builds should be identical between local builds and CI to give you
