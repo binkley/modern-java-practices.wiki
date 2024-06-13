@@ -10,9 +10,9 @@ with many companies from startups to huge industry leaders.
 We want to share our experience with you.
 
 A common theme with projects is getting a solid local build running, getting
-that solidness into shared tooling, showing the results to executives so
-they have confidence in our work, and tackling how to implement "best
-practices" that varies from each project.
+that solidness into shared tooling, showing the results to others so they have
+confidence in your work, and tackling how to implement "best practices" that
+varies from each project.
 Everyones needs for "best practices" means often bespoke means.
 
 This book and its writing and example code focuses on JVM projects: what you
