@@ -28,7 +28,7 @@ confidence with others.
 ## What is this book about?
 
 Essentially we as authors want to _make you awesome_.
-For software developers that means you have _condidence_ in solutions you
+For software developers that means you have _confidence_ in solutions you
 deploy.
 
 ### Principles
@@ -36,7 +36,7 @@ deploy.
 - _Confidence_ that what you build locally will be the same in shared builds
   such as devops platforms like ADO, GitHub, GitLabs, etc.
   You can safely move work to production.
-- Work is _automated_ so you do not repeat yourself or frequently reedit.
+- Work is _automated_ so you do not repeat yourself or frequently edit.
   The build does a lot of work for you.
 - You consider work to be _reliable_: avoid problems of "it works on my
   machine".
@@ -47,7 +47,7 @@ deploy.
   solo).
   You are proud to share work.
 
-Summarizing practice techiques supporting these:
+Summarizing practice techniques supporting these:
 
 - The _pipeline_ is your whole build from local development to remote devops
   systems, that is, _CI_ (ADO, GitHub, GitLab, etc).
