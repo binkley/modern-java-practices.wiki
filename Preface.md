@@ -3,7 +3,28 @@
 align="right" width="20%" height="auto"/>
 </a>
 
-What is this book about?
+## Why we wrote this book
+
+The authors have long experience in the software industry, and have worked
+with many companies from startups to huge industry leaders.
+We want to share our experience with you.
+
+A common theme with projects is getting a solid local build running, getting
+that solidness into shared tooling, showing the results to executives so
+they have confidence in our work, and tackling how to implement "best
+practices" that varies from each project.
+Everyones needs for "best practices" means often bespoke means.
+
+This book and its writing and example code focuses on JVM projects: what you
+might use in your build for Java or Kotlin or Scala or related.
+However, the principles are _independent_ of the code base: all code solutions
+are interested in concerns such as security or quality.
+
+What this book does not focus on are specific code solutions: we are here to
+help you with your local and CI build, something that matters to you and your
+stakeholders, and helps you deploy solutions.
+
+## What is this book about?
 
 Essentially we as authors want to _make you awesome_.
 For software developers that means you have _condidence_ in solutions you
