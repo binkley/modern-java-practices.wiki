@@ -139,12 +139,27 @@ There are many sources for reading more, some are:
   security_](https://blog.convisoappsec.com/en/what-is-sarif-and-how-it-could-revolutionize-software-security/)
 - [_How to Get Nice Error Reports Using SARIF in GitHub_](https://dzone.com/articles/how-to-get-nice-error-reports-using-sarif-in-githu)
 
-## Gradle
+##### Gradle
 
 Canonically all reports appear somewhere underneath `$PROJECT_ROOT/build`
 unless you have configured them for elsewhere.
 
-## Maven
+##### Maven
 
 Canonically all reports appear somewhere underneath `$PROJECT_ROOT/target`
 unless you have configured them for elsewhere.
+
+## Going further
+
+There are lots of interesting things you can do with a build monitor, and
+integrating with monitoring for deployed system.
+There are many examples: this is a popular area for projects and startups, and
+from big-name cloud vendors.
+
+Two quick examples are:
+- [Apache Skywalking](https://skywalking.apache.org/)
+- [Grafana](https://grafana.com/)
+
+All modern options (not just the above two) support common log and metrics
+aggregation formats and platforms.
+Your build is just one kind of metric.
