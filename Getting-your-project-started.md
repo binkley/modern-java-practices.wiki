@@ -55,3 +55,6 @@ existing project:
   This article presently has no specific recommendations on choices of plugin or
   approach for Git hooks.
 
+## Going further
+
+**TODO: Placeholder section**

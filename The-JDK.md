@@ -96,3 +96,7 @@ programs typically work this out for themselves).
   use
   [the `matrix` feature](https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs).
   See [the example GitHub actions](./.github/workflows/ci-earthly-maven.yml).
+
+## Going further
+
+**TODO: Placeholder section**

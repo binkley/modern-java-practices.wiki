@@ -24,3 +24,7 @@ For projects I'm on, I want commits like this:
   with a simple `git commit`.
   When in "visual" (full terminal) mode, `vim` colorizes for you when you
   break recommendations on formatting for a commit message.
+
+## Going further
+
+**TODO: Placeholder section**

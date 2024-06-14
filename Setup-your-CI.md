@@ -105,3 +105,7 @@ from this project.
   for details
 * With Maven, use the `--no-transfer-progress` flag for CI: this avoids spamming
   CI logs with download progress messages
+
+## Going further
+
+**TODO: Placeholder section**

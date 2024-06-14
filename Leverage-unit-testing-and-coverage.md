@@ -143,3 +143,7 @@ The example for this project is from Vincent A. Cicirello:
 * To open the report for JaCoCo, build locally and use the
   `<project root>/build/reports/jacoco/test/html/` path (pick `index.html` or
   `index.htm` depending on your platform and preference).
+
+## Going further
+
+**TODO: Placeholder section**

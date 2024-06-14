@@ -211,3 +211,7 @@ For now it is a separate plugin in your `pom.xml`.
   **reproducible builds**. See also the
   [Maven Enforcer Plugin](https://maven.apache.org/enforcer/maven-enforcer-plugin/)
   to exactly specify the version of Maven for your build.
+
+## Going further
+
+**TODO: Placeholder section**

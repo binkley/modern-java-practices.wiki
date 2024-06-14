@@ -65,3 +65,6 @@ The Checkstyle configuration used is stock
 aggressive_ for Javadocs, and needs tweaking for most projects. See comments
 in `build.gradle` about SUN _vs_ Google styles for Java.
 
+## Going further
+
+**TODO: Placeholder section**

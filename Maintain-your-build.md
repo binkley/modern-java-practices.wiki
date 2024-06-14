@@ -262,3 +262,7 @@ Some shortcuts to speed up the red-green-refactor cycle:
   [_Configuration option to fail build if stuff is out of
   date_](https://github.com/ben-manes/gradle-versions-plugin/issues/431#issuecomment-703286879)
   for details.
+
+## Going further
+
+**TODO: Placeholder section**

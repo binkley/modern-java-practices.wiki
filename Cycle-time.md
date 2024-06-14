@@ -1,6 +1,5 @@
 ## Cycle time
 
-
 An important concept for writing programs is _cycle time_.
 This is how long it takes from having an idea until users see benefits.
 There are other definitions that break up this general concept into specific
@@ -143,7 +142,6 @@ minimal effort so worth it to stay on top of things.
 
 ### Tips
 
-
 Let's say you are most interested locally in the red-green-refactor cycle as
 you write unit tests and passing code, and want to wait until time to push for
 a full local build with style checks and static analysis.
@@ -167,3 +165,7 @@ $ ./mvnw clean verify
 # THEN if all is green
 $ git push  # Your commits
 ```
+
+## Going further
+
+**TODO: Placeholder section**

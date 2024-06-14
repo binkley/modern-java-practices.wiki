@@ -166,5 +166,7 @@ for [SpotBugs](https://spotbugs.github.io/).
 Depending on your choices, you may be interested in other code quality plugins
 such as:
 
+**TODO: Update with more options for plugins**
+
 * [Qulice](https://github.com/yegor256/qulice) &mdash; This is _very strict_
   and updates settings for other plugins such as PMD.

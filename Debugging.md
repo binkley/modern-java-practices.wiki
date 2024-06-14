@@ -56,3 +56,7 @@ And your tests should not print timestamps unless you are specifically testing
 logging or similar features.
 Otherwise, you will need to filter your build outputs when comparing old/new
 builds across changes.
+
+## Going further
+
+**TODO: Placeholder section**
