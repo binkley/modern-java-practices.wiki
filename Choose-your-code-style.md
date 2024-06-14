@@ -2,13 +2,19 @@ Style is an often overlooked but very critical attribute of writing.
 The style of writing directly impacts the readability and understandability of
 the end product.
 
-There are 2 main java code styles
+There are 2 main java code styles, and many variants.
+Typically the discussion on style is 4-space or 2-space indentation (and
+sometimes `<TAB>`):
 
 - [Sun code style](https://www.oracle.com/technetwork/java/codeconventions-150003.pdf)
 - [Google code style](https://google.github.io/styleguide/javaguide.html)
 
-It is up to you which one you should choose. But the style should be chosen and
-the style should be the same for everyone.
+An example of a variant style is
+[Palantir](https://github.com/palantir/palantir-java-format) based on Google
+code style.
+
+It is up to you which one you should choose.
+But the style should be chosen and the style should be the same for everyone.
 
 To maintain the same standard `config/ide/eclipse-java-google-style.xml`
 or `intellij-java-google-style.xml` should be imported to your IDE.
@@ -23,12 +29,10 @@ choice is:
     * [Gradle plugin](https://docs.gradle.org/current/userguide/checkstyle_plugin.html)
     * [Maven plugin](https://maven.apache.org/plugins/maven-checkstyle-plugin/index.html)
 
-However, Checkstyle will not auto-format code for you. For auto-formatting,
-consider, depending on your team preferences, any of these build plugins:
+However, Checkstyle will not auto-format code for you.
+For auto-formatting, consider, depending on your team preferences, any of
+these build plugins:
 
-* [Spotless](https://github.com/diffplug/spotless) &mdash; For Gradle, use the
-  `spotlessApply` task to reformat; for Maven use the `spotless:apply` goal.
-  The tool behind the plugin supports _many_ source languages, not just Java.
 * [Rewrite](https://github.com/openrewrite/rewrite) &mdash; General framework.
   for transforming source code with many extensions and plugins for different
   languages and frameworks.
@@ -37,6 +41,9 @@ consider, depending on your team preferences, any of these build plugins:
   with a focus on SUN style guides for Java; for Maven, see
   [Rewrite for Maven](https://docs.openrewrite.org/java/checkstyle) with a focus
   on SUN style guides for Java
+* [Spotless](https://github.com/diffplug/spotless) &mdash; For Gradle, use the
+  `spotlessApply` task to reformat; for Maven use the `spotless:apply` goal.
+  The tool behind the plugin supports _many_ source languages, not just Java.
 
 For your editor, consider the sample
 [.editorconfig](https://github.com/binkley/modern-java-practices/blob/master/.editorconfig)
