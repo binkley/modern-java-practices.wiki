@@ -4,7 +4,7 @@ analysis (bugs, code style, etc).
 
 | Analysis subject | Analysis type | Example |
 |-------|-------|---------|
-| Source | Build tool version | Maven enforcer |
+| Source | Build tool version | Enforcer |
 | Source | Security (dependencies) | DependencyCheck |
 | Source | Bugs | PMD |
 | Source | Style | Checkstyle |
@@ -40,7 +40,9 @@ However, humans reading code are not as well-equipped.
 **Pick a team style, stick to it, and _enforce_ it with tooling.**
 See [[Choose your code style]] for more in depth.
 
-See the section [_Checkstyle_](#checkstyle) for more details on enforcement.
+See the section [_Checkstyle_](#checkstyle) for more details on enforcement
+and [[Choose your code style]] for alternatives to Checkstyle.
+There is a lot of overlap bewteen "code style" and "static analysis".
 
 ## Enforcing versions
 
@@ -50,7 +52,7 @@ This means keeping versions the same not just for dependencies but for the
 _tools themselves_.
 
 From this need comes the "enforcer" plugins which let you require specific
-versions of Gradle or Maven.
+versions of Gradle or Maven and of the JVM.
 
 ### Gradle
 
