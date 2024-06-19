@@ -16,7 +16,6 @@ To further break this down:
 * What is "reliable"?
 * What is an "idea"?
 
-
 Lets look at some diagrams to explore these questions (imagine you and I are
 together at a whiteboard):
 
@@ -120,7 +119,8 @@ subgraph ci_steps [CI]
 end
 ```
 
-### Defining terms
+### Who is a "user" and all that
+
 So in this project I want to walk you through your "build pipeline", and break
 down the parts.  This exercise will help you to define terms mentioned earlier,
 such as "steps" or "reliability" according to your own needs, which can then

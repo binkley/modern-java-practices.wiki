@@ -136,7 +136,7 @@ did not behave as I hoped even though it is documented in the Gradle guide).
 This was easy and worked out of the box: the declarative syntax for Maven
 shines in this example.
 
-## Keeping Gradle or Maven up to date
+## Keeping up to date
 
 ### Gradle
 

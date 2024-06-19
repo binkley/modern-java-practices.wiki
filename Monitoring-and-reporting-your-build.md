@@ -149,6 +149,10 @@ unless you have configured them for elsewhere.
 Canonically all reports appear somewhere underneath `$PROJECT_ROOT/target`
 unless you have configured them for elsewhere.
 
+## Tips
+
+**TODO: Placeholder section**
+
 ## Going further
 
 There are lots of interesting things you can do with a build monitor, and

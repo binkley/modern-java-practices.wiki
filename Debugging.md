@@ -57,6 +57,10 @@ logging or similar features.
 Otherwise, you will need to filter your build outputs when comparing old/new
 builds across changes.
 
+## Tips
+
+**TODO: Placeholder section**
+
 ## Going further
 
 **TODO: Placeholder section**

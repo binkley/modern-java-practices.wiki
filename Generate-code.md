@@ -95,6 +95,10 @@ Lines:
   plugin: just [treat the plugin as a "regular"
   one](https://docs.spring.io/spring-boot/docs/2.4.1/maven-plugin/reference/htmlsingle/#build-image))
 
+## Tips
+
+**TODO: Placeholder section**
+
 ## Going further
 
 **TODO: Placeholder section**
