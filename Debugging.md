@@ -11,8 +11,6 @@ There are two targets for debugging:
 Wait, what?
 What does it mean to "debug" your build?
 
-## Debugging your code
-
 ## Debugging your build
 
 It is unusually challenging to debug your build in the same way as your code.

@@ -1,3 +1,5 @@
+Questions anticipated, but we want to hear more questions from you!
+
 ## Why is my build slow?
 
 See [[Performance problems]].

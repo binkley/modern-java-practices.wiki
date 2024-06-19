@@ -1,5 +1,7 @@
 ## TODO
 
+**TODO** Incorporate these TODOs into the body of the page.
+
 * How to automate the `-C` (checksum) flag in Maven? See
   [_Maven Artifact Checksums -
   What?_](https://dev.to/khmarbaise/maven-artifact-checksums---what-396j)
