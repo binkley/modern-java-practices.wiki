@@ -1,5 +1,11 @@
-_Special thanks to Dan Wallach for ideas and review of this chapter._
+## TODO
 
+* How to automate the `-C` (checksum) flag in Maven? See
+  [_Maven Artifact Checksums -
+  What?_](https://dev.to/khmarbaise/maven-artifact-checksums---what-396j)
+
+This content needs to be incorporated better in the exaplanation and
+motivation start of the page:
 * [DependencyCheck](https://owasp.org/www-project-dependency-check/) &mdash;
   verify your project dependencies against known security issues
 * [Find known bad code patterns](https://find-sec-bugs.github.io/) &mdash; a
@@ -7,6 +13,10 @@ _Special thanks to Dan Wallach for ideas and review of this chapter._
 
 See also [_Common report
 formats_](Reporting-your-build#common-report-formats) for collating concerns.
+
+---
+
+_Special thanks to Dan Wallach for ideas and review of this chapter._
 
 ## Highlight security
 
@@ -280,9 +290,3 @@ How do you share that trust with others so they also trust your software?
 
 A good overview comes from GitHub: [_Where does your software (really) come
 from?_](https://github.blog/2024-04-30-where-does-your-software-really-come-from/).
-
-## TODO
-
-* How to automate the `-C` (checksum) flag in Maven? See
-  [_Maven Artifact Checksums -
-  What?_](https://dev.to/khmarbaise/maven-artifact-checksums---what-396j)
