@@ -29,22 +29,6 @@ choice is:
     * [Gradle plugin](https://docs.gradle.org/current/userguide/checkstyle_plugin.html)
     * [Maven plugin](https://maven.apache.org/plugins/maven-checkstyle-plugin/index.html)
 
-However, Checkstyle will not auto-format code for you.
-For auto-formatting, consider, depending on your team preferences, any of
-these build plugins:
-
-* [Rewrite](https://github.com/openrewrite/rewrite) &mdash; General framework.
-  for transforming source code with many extensions and plugins for different
-  languages and frameworks.
-  For Gradle, see [Rewrite for
-  Gradle](https://github.com/openrewrite/rewrite-gradle-plugin)
-  with a focus on SUN style guides for Java; for Maven, see
-  [Rewrite for Maven](https://docs.openrewrite.org/java/checkstyle) with a focus
-  on SUN style guides for Java
-* [Spotless](https://github.com/diffplug/spotless) &mdash; For Gradle, use the
-  `spotlessApply` task to reformat; for Maven use the `spotless:apply` goal.
-  The tool behind the plugin supports _many_ source languages, not just Java.
-
 For your editor, consider the sample
 [.editorconfig](https://github.com/binkley/modern-java-practices/blob/master/.editorconfig)
 file in this project.
@@ -65,6 +49,42 @@ The Checkstyle configuration used is stock
 aggressive_ for Javadocs, and needs tweaking for most projects. See comments
 in `build.gradle` about SUN _vs_ Google styles for Java.
 
-## Going further
+## Spotless
+[Spotless](https://github.com/diffplug/spotless) &mdash; For Gradle, use the
+  `spotlessApply` task to reformat; for Maven use the `spotless:apply` goal.
+  There is also support for sbt if you are working with a scala project.
 
-**TODO: Placeholder section**
+In addition, Spotless has a configuration option called ratcheting.  This allows
+  you to be able to configure the plugin to only check or apply style formatting
+  based on changes to files since a specified branch or commit (this can be both remote
+  or local).
+
+For instance if you configure this option with `ratchetFrom 'origin/main'`
+  then the plugin will look for any changes to files on commits ahead of origin/main.
+  This option could be very powerful for allowing you to incrementally apply
+  style changes to an existing codebase rather than affecting the entire codebase
+  in one commit.  For more details, you can read [here](https://github.com/diffplug/spotless/tree/main/plugin-gradle#ratchet)
+  for gradle or [here](https://github.com/diffplug/spotless/tree/main/plugin-maven#ratchet) for maven.
+
+The tool behind the plugin supports _many_ other languages, however if you use a
+build tool other than maven, gradle or sbt you will have to write your own custom
+builder plugin.
+
+## Other options
+
+* [Rewrite](https://github.com/openrewrite/rewrite) &mdash; General framework.
+  for transforming source code with many extensions and plugins for different
+  languages and frameworks.
+  For Gradle, see [Rewrite for
+  Gradle](https://github.com/openrewrite/rewrite-gradle-plugin)
+  with a focus on SUN style guides for Java; for Maven, see
+  [Rewrite for Maven](https://docs.openrewrite.org/java/checkstyle) with a focus
+  on SUN style guides for Java
+
+TODO add notes for these options
+* Qulice
+* CleanThat
+* error_prone
+* Qodana
+
+
