@@ -87,10 +87,17 @@ It is helpful that your `batect.yml` calls Gradle with the `--no-daemon` flag:
   daemons: This indicates a _bug_, and "stop" is a workaround.
   See [a suggestion of a better approach](https://github.com/batect/batect/issues/680#issuecomment-719821099)
 
-### Earthly
+## Tips
 
-Earthly has its own caching strategies that apply to your build (such as
-Gradle or Maven dependency downloads) based around Docker layers. See
-[_Advanced local
-caching_](https://docs.earthly.dev/docs/guides/advanced-local-caching) for more information.
-
+* Earthly has its own caching strategies that apply to your build (such as
+  Gradle or Maven dependency downloads) based around Docker layers.
+  See [_Advanced local
+  caching_](https://docs.earthly.dev/docs/guides/advanced-local-caching) for
+  more information.
+* When moving to Earthly 0.8 or more recent, you'll want to add a line to the
+  top of your `Earthly` file in project root to hint at your project
+  identifier (this helps Earthly give better messages, and integrate with
+  other tools).
+* You may need to add a [`PROJECT`
+  line](https://docs.earthly.dev/docs/earthfile#project) to the top of your
+  `Earthly` file; this helps messages and integrations identify your project.
