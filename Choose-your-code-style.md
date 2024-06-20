@@ -64,10 +64,10 @@ For instance if you configure this option with `ratchetFrom 'origin/main'`
   This option could be very powerful for allowing you to incrementally apply
   style changes to an existing codebase rather than affecting the entire codebase
   in one commit.  For more details, you can read [here](https://github.com/diffplug/spotless/tree/main/plugin-gradle#ratchet)
-  for gradle or [here](https://github.com/diffplug/spotless/tree/main/plugin-maven#ratchet) for maven.
+  for Gradle or [here](https://github.com/diffplug/spotless/tree/main/plugin-maven#ratchet) for Maven.
 
 The tool behind the plugin supports _many_ other languages, however if you use a
-build tool other than maven, gradle or sbt you will have to write your own custom
+build tool other than Gradle, Maven, or SBT you will have to write your own custom
 builder plugin.
 
 ## Other options
