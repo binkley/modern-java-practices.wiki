@@ -54,12 +54,21 @@ For Earthly and GitHub, some helpful documentation:
 - https://docs.github.com/en/actions/security-guides/using-secrets-in-github-actions
 
 The sample build scripts for Gradle and Maven assume an `OWASP_NVD_API_KEY`
-environment variable &mdash; but still work without one, just more slowly when
+environment variable &mdash; but work without one, just more slowly when
 updating CVEs for dependency checking.
-And the sample Earthly configuration and sample command-line scripts show how
+
+The sample `Earthfile` configuration and sample command-line scripts show how
 to pass secrets from an environment variable into your containerized build.
 And the sample GitHub workflow files for CI bring the secret from your GitHub
 project configuration into the build pipeline.
+
+> [!TIP]
+> Make sure you are passing the DependencyCheck key through from the shell
+> environment to your build scripts, including passing through the
+> containerized build.
+> And update your `build.gradle` (`build.gradle.kts`) or `pom.xml`.
+> You will need to update your CI configuration with this key to get the same
+> results as local devs who have a shell `export` for the key.
 
 The end result is that `OWASP_NVD_API_KEY` is handled as a secret when:
 - Building locally directly (calling `./gradlew` or `./mvnw`)
