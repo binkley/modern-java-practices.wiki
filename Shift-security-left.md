@@ -6,7 +6,7 @@
   [_Maven Artifact Checksums -
   What?_](https://dev.to/khmarbaise/maven-artifact-checksums---what-396j)
 
-This content needs to be incorporated better in the exaplanation and
+This content needs to be incorporated better in the explanation and
 motivation start of the page:
 * [DependencyCheck](https://owasp.org/www-project-dependency-check/) &mdash;
   verify your project dependencies against known security issues
