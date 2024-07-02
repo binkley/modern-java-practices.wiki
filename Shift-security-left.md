@@ -294,6 +294,25 @@ key out of my git history.)
   In this project, BCEL is used by SpotBugs: you **should update** to recent
   versions of SpotBugs that resolve the dependency on BCEL.
 
+## Tips
+
+### When Dependabot fails in a PR
+
+Dependabot for GitHub and others may fail when running builds on PRs offered.
+If the problem is not on the suggested branch dependency change, you can fix
+the issue in your `main`/`master` branch, and then go to the PR and ask CI
+Dependabot to pull and retry.
+You do this with a comment in the PR:
+
+```
+@dependabot rebase
+```
+
+Note that this asks Depedabot to:
+1. Update the PR branch with changes from the main branch.
+2. Apply the PR changes against the updated main branch.
+3. Rerun checks to show if the PR is easily merged.
+
 ## Going further
 
 OK, you have built software that you trust.
