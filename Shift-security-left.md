@@ -5,6 +5,7 @@ motivation start of the page:
   verify your project dependencies against known security issues
 * [Find known bad code patterns](https://find-sec-bugs.github.io/) &mdash; a
   plugin for SpotBugs
+* [Configuring a pipeline to use secrets (for instance using with github actions)](https://docs.github.com/en/actions/security-guides/using-secrets-in-github-actions)
 
 See also [_Common report
 formats_](Reporting-your-build#common-report-formats) for collating concerns.
@@ -70,11 +71,11 @@ The end result is that `OWASP_NVD_API_KEY` is handled as a secret when:
 - Building in CI directly in Gradle or Maven
 - Building in CI with a containerized build
 
-### Private information
+## Private information
 
-You may find that you have images in your code repository that provide
-unwanted information about individuals.
-An example is GPS coordiates for a photo.
+You may find that you have images in your code repository that provides
+revealing information about the individuals that created them.
+An example is GPS coordinates for a photo.
 The [example code repo](https://github.com/binkley/modern-java-practices)
 scanned the code in all previous commits, and the wiki pages, for
 ["PII"](https://www.dol.gov/general/ppii) (personal identifiable information).
@@ -127,7 +128,7 @@ plugin](https://owasp.org/www-project-dependency-check/).
 
 DependencyCheck works out of the box.
 However, for faster build times (especially when local), consider using an
-_API key_ for faster pulls of NVD data (CVE security issues).
+_API key_ for pulls of NVD data (CVE security issues).
 
 [Requesting a key](https://nvd.nist.gov/developers/request-an-api-key) is
 simple:
