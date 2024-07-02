@@ -1,11 +1,4 @@
 ## TODO
-
-**TODO** Incorporate these TODOs into the body of the page.
-
-* How to automate the `-C` (checksum) flag in Maven? See
-  [_Maven Artifact Checksums -
-  What?_](https://dev.to/khmarbaise/maven-artifact-checksums---what-396j)
-
 This content needs to be incorporated better in the explanation and
 motivation start of the page:
 * [DependencyCheck](https://owasp.org/www-project-dependency-check/) &mdash;
@@ -20,26 +13,27 @@ formats_](Reporting-your-build#common-report-formats) for collating concerns.
 
 _Special thanks to Dan Wallach for ideas and review of this chapter._
 
-## Highlight security
+## Security as a first class concern
 
 If you look at the _badges_ for the project code, you may note that "Snyk
 security" comes immediately after build status.
-This is intentional.
-It is easy to say "my project is internal; it doesn't need strict security
-checks".
-Do consider that:
+This is intentional.  After the CI build successfully passing, there is probably
+no other check more important in terms of reliability than the security measures
+being implemented.  These checks ensure that no unexpected or malicious processes are affecting
+your build. There are many ways that problems can arise and vulnerabilities can surface (these
+are just a few):
 - Users may share web page links internally that could include hashcodes and
   passwords
 - Security bugs in library dependencies often include functional bugs as well
 - Corner cases for functional code often include security angles as well
-- You never want to be on the project made the news as a security concern
 
-So best you:
-1. Ensure your project tackles security and restricted information as a
-   first-class concern.
-2. Radiate to stakeholders the status of security in your work (for
-   open source projects, this means the public).
-
+It is our recommendation that you should always ensure that your project addresses
+security and restricted information as a first-class concern. In addition, the importance
+and status of security in your work should be communicated to stakeholders (for open source
+projects, this means the public) so that they can have confidence that your software is
+reliable as well.  Following is our list of some of the more important considerations that
+we recommend you adopt, but by no means an exhaustive list.
+  
 ## Use secrets wisely
 
 There are many examples of builds needing secrets such as cloud credentials,
