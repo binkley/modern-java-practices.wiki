@@ -53,4 +53,16 @@ So in these pages, we'll try to stick with consistent language:
     This project uses GitHub for examples, however advice on principles for
     your build applies to any devops platform while features and details vary.
   </dd>
+
+  <dt>Shift security left</dt>
+  <dd>
+    The concept of moving security to a <em>first-class concern</em>, and
+    exposing security issues as early as sensible during development, and with
+    as much automation as feasible.
+    "Left" here means towards local development (if you picture your build as
+    a pipeline moving from left to right).
+    This project relies on <em>static analysis</em> and <em>dependency
+    checking</em> to spot potential vulnerabilies locally, and again in CI, so
+    that developers can address these before sharing work with users.
+  </dd>
 </dl>
