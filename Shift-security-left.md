@@ -121,6 +121,8 @@ for examples of handling these.
 The best current tooling with Gradle or Maven uses the [DependencyCheck
 plugin](https://owasp.org/www-project-dependency-check/).
 
+### NVD API key
+
 > [!NOTE]
 > As per the [Attribution request from
 > NVD](https://nvd.nist.gov/developers/request-an-api-key):

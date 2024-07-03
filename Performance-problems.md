@@ -3,6 +3,16 @@
 height="auto"/>
 </a>
 
+## Why is my build stuck?
+
+Is it stuck with DependencyCheck?
+
+- Make sure you are using 10.0.0 or newer of the Gradle or Maven plugin.
+- Are you using an [NVD API key](Shift-security-left#nvd-api-key) to access
+  the CVE data?
+- Is the NVD REST API timing out?
+  Sometimes the site gets overloaded.
+
 ## Why is my local build slow?
 
 Both Gradle and Maven have tools to track performance time of steps in your
