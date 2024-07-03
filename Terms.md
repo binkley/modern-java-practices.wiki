@@ -24,6 +24,27 @@ So in these pages, we'll try to stick with consistent language:
     work.
   </dd>
 
+  <dt>Continuous improvement</dt>
+  <dd>
+    Your goal is to support as many improvements (small or large) as often as
+    possible in your projects, and leave things better than you found them.
+    Not to be confused with "CI" (see above).
+    This writing is about options for you to continually improve your build
+    process and developer experience so that you can deploy awesome solutions
+    to your users with confidence.
+  </dd>
+
+  <dt>Cycle time</dt>
+  <dd>
+    A key metric for you to evaluate your build checking how quickly local
+    work flows through to deployed systems.
+    Your build is often a bottleneck to quick releases, balancing quality
+    against speed.
+    This is closely related to the <a
+    href="https://www.atlassian.com/devops/frameworks/devops-metrics">4 key
+    metrics</a> from DevOps practices.
+  </dd>
+
   <dt>DevOps platform</dt>
   <dd>
     These are typically commercial remote providers for a CI system for your
