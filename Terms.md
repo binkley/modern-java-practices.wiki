@@ -65,4 +65,17 @@ So in these pages, we'll try to stick with consistent language:
     checking</em> to spot potential vulnerabilies locally, and again in CI, so
     that developers can address these before sharing work with users.
   </dd>
+
+  <dt>Static analysis</dt>
+  <dd>
+    These are automation tools&mdash;part of your build process&mdash;that
+    automatically check for quality and security concerns without manual
+    effort.
+    Automation is key here.
+    The tools may run directly against project configuration, against source
+    code, during compilation, or in steps after compilation.
+    Examples include: code style, design constraints, known dependency
+    vulnerabilities, suspect logic or missing corner case handling, use of
+    outdated APIs etc.
+  </dd>
 </dl>
