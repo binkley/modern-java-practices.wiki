@@ -4,6 +4,7 @@ of contents for a page, or for a search box on page title.
 
 Here is the reading order:
 
+### [[Frontispiece]]
 ### [[Preface]]
 ### [[Acknowledgements]]
 ### [[Introduction]]
