@@ -61,6 +61,8 @@ So in these pages, we'll try to stick with consistent language:
     as much automation as feasible.
     "Left" here means towards local development (if you picture your build as
     a pipeline moving from left to right).
+    Examples include: checking project dependencies for known vulnerabilities,
+    and calling out suspect code patterns or API usage.
     This project relies on <em>static analysis</em> and <em>dependency
     checking</em> to spot potential vulnerabilies locally, and again in CI, so
     that developers can address these before sharing work with users.
