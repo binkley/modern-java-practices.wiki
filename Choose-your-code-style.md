@@ -1,3 +1,12 @@
+## TODO
+
+Add notes for:
+* Qulice
+* error_prone
+* Qodana
+
+---
+
 Style is an often overlooked but very critical attribute of writing.
 The style of writing directly impacts the readability and understandability of
 the end product.
@@ -72,6 +81,8 @@ builder plugin.
 
 ## Other options
 
+* [CleanThat](https://github.com/solven-eu/cleanthat) is built into the
+  [Spotless plugin](https://github.com/diffplug/spotless).
 * [Rewrite](https://github.com/openrewrite/rewrite) &mdash; General framework.
   for transforming source code with many extensions and plugins for different
   languages and frameworks.
@@ -80,11 +91,3 @@ builder plugin.
   with a focus on SUN style guides for Java; for Maven, see
   [Rewrite for Maven](https://docs.openrewrite.org/java/checkstyle) with a focus
   on SUN style guides for Java
-
-TODO add notes for these options
-* Qulice
-* CleanThat
-* error_prone
-* Qodana
-
-
