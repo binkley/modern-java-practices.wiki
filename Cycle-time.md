@@ -164,6 +164,43 @@ $ ./mvnw clean verify
 $ git push  # Your commits
 ```
 
+### Specific to this example project
+
+You can take advantage of the the "ignores" feature in your CI configuration.
+This project has both Gradle and Maven builds, and we don't want to, for
+example, run the Gradle build when only Maven-specific files change, and vice
+versa.
+
+Our code in GitHub for the [Gradle build
+script](https://github.com/binkley/modern-java-practices/blob/master/.github/workflows/ci-earthly-gradle.yml) look like:
+```yaml
+on:
+  push:
+    paths-ignore:
+      - '*.md'
+      - 'images/**'
+      # These ignores are specific to a cross-build against Maven
+      - 'pom.xml'
+      - 'mvnw*'
+      - '.mvn'
+      # These ignores are specific to this project
+      - 'run-with-maven.sh'
+      - '.github/workflows/*maven*'
+  pull_request:
+    paths-ignore:
+      - '*.md'
+      - 'images/**'
+      # These ignores are specific to a cross-build against Maven
+      - 'pom.xml'
+      - 'mvnw*'
+      - '.mvn'
+      # These ignores are specific to this project
+      - 'run-with-maven.sh'
+      - '.github/workflows/*maven*'
+```
+And the [Maven build
+script](https://github.com/binkley/modern-java-practices/blob/master/.github/workflows/ci-earthly-maven.yml) looks similar.
+
 ## Going further
 
 **TODO: Placeholder section**
