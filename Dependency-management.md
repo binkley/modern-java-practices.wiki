@@ -1,5 +1,9 @@
-**TODO This is a place-holder page as we migrate discussion for dependency
+## TODO page needs content
+
+This is a place-holder page as we migrate discussion for dependency
 management concerns here.**
+
+---
 
 ## Tips
 

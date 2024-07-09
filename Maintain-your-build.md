@@ -1,5 +1,13 @@
 <img src="./img/maintain-build.jpg" alt="Maintain build" align="right" width="20%" height="auto"/>
 
+## TODO page needs content
+
+- Writing on quiet builds
+- Structure between this page and dependency management
+- Clean up after card #533 completes
+
+---
+
 Treat your build as you would your codebase: Maintain it, refactor as needed,
 run [performance checks](Performance-problems), _et al_.
 

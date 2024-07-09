@@ -1,12 +1,12 @@
 <img src="./sample.svg" alt="Sample" align="right" width="20%" height="auto"/>
 
-**TODO**
+## TODO book structure
+
 Redo this page illustating projects with:
 - Use of common frameworks
 - Deployments
 - Non-Java languages
 
-**TODO**
 Consider breaking this out to separate additional chapters or appendices.
 
 ---

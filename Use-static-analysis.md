@@ -1,3 +1,7 @@
+## TODO page needs writing
+
+---
+
 There are different stages or phases to static code analysis depending on (1)
 what is analyzed (source, compiled code, etc), and (2) the purpose of the
 analysis (bugs, code style, etc).
@@ -168,7 +172,12 @@ for [SpotBugs](https://spotbugs.github.io/).
 Depending on your choices, you may be interested in other code quality plugins
 such as:
 
-**TODO: Update with more options for plugins**
+**TODO**: Update with more options for plugins. See epic #462.
 
+* CodeQL
+* Qodana
+* Security plugins
+* Spotless
 * [Qulice](https://github.com/yegor256/qulice) &mdash; This is _very strict_
   and updates settings for other plugins such as PMD.
+* error_prone
