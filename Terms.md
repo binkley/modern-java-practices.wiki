@@ -9,6 +9,16 @@ community.
 So in these pages, we'll try to stick with consistent language:
 
 <dl>
+  <dt>Build pipeline</dt>
+  <dd>
+    This is the configuration and the build scripts used locally and in CI to
+    construct and check your software, and build confidence to deploy to
+    production.
+    Since this process is linear (possibly with some parallel steps), it is
+    pictured as a pipeline with code and artifacts flowing through steps and
+    stages, and amenable to workflow diagrams.
+  </dd>
+
   <dt>CI</dt>
   <dd>
     Always referring to <em>Continuous Integration</em>.
