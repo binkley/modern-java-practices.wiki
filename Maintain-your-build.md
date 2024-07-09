@@ -23,17 +23,54 @@ This means you take advantage of tools that:
 
 ## Know what your build does
 
-What does your build do exactly, and in what order? You can ask Gradle or Maven
-to find out:
+What does your build do exactly, and in what sequence or order?
+To find out you can ask the Gradle or Maven tools, sometimes with plugins.
+
+### Gradle
 
 * Gradle dry run has the `--dry-run` (or `-m`) flag for a high-level view
 * [Gradle Task Tree plugin](https://github.com/dorongold/gradle-task-tree)
   with `./gradlew some...tasks taskTree`
+
+These are high-level, and it is hard for you to change task sequences through
+configuration.
+You may need to fork plugins to alter how they work in your build.
+However, most times the build order defaults are good enough, and until you
+have specific build needs, default orderings are satisfactory.
+
+### Maven
+
 * [Maven Buildplan plugin](https://buildplan.jcgay.fr/)
   with `./mvnw buildplan:list` (see plugin documentation for other goals and
   output format)
 
-Each of these have many options and features, and are worth exploring.
+This is not builtin to your build tool: Maven does not have a "dry run" flag.
+However in most cases Maven provides more information and flexibility.
+With all build plugins you can alter when a tool runs in the build by giving a
+"phase" to your declaration.
+
+An example from
+[`pom.xml`](https://github.com/binkley/modern-java-practices/blob/master/pom.xml)
+that sets when to run code style checks in the build:
+
+```xml
+<plugin>
+    <!-- Ignoring details and configuration for the plugin -->
+    <artifactId>maven-checkstyle-plugin</artifactId>
+    <executions>
+        <execution>
+            <id>checkstyle-validate</id> <!-- arbirary: helpful in logging -->
+             <!-- We want to pin checkstyle:validate to Maven validate phase -->
+            <phase>validate</phase>
+            <goals>
+                <goal>check</goal>
+            </goals>
+        </execution>
+    </executions>
+</plugin>
+```
+
+This is more verbose than Gradle, but also more obvious.
 
 ## Keep your build clean
 
