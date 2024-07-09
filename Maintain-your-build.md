@@ -26,6 +26,7 @@ This means you take advantage of tools that:
 What does your build do exactly, and in what order? You can ask Gradle or Maven
 to find out:
 
+* Gradle dry run has the `--dry-run` (or `-m`) flag for a high-level view
 * [Gradle Task Tree plugin](https://github.com/dorongold/gradle-task-tree)
   with `./gradlew some...tasks taskTree`
 * [Maven Buildplan plugin](https://buildplan.jcgay.fr/)
