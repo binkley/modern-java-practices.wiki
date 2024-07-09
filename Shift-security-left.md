@@ -71,7 +71,7 @@ The end result is that `OWASP_NVD_API_KEY` is handled as a secret when:
 - Building in CI directly in Gradle or Maven
 - Building in CI with a containerized build
 
-## Private information
+## Private information in images
 
 You may find that you have images in your code repository that provides
 revealing information about the individuals that created them.
@@ -248,8 +248,6 @@ discovered. This project uses Dependabot for Gradle and Maven.
 *NB* &mdash; Dependabot is more reliable than either the Gradle or Maven plugins
 for dependencies.
 
-## Tips
-
 It is tempting to hard-code the API key into your Gradle or Maven build
 scripts: **avoid this**; better is to put it into your CI environment
 configuration, and help local developers in their setups.
@@ -291,7 +289,6 @@ key out of my git history.)
   In this project, BCEL is used by SpotBugs: you **should update** to recent
   versions of SpotBugs that resolve the dependency on BCEL.
 
-## Tips
 
 ### When Dependabot fails in a PR
 
@@ -305,7 +302,7 @@ You do this with a comment in the PR:
 @dependabot rebase
 ```
 
-Note that this asks Depedabot to:
+Note that this asks Dependabot to:
 1. Update the PR branch with changes from the main branch.
 2. Apply the PR changes against the updated main branch.
 3. Rerun checks to show if the PR is easily merged.
@@ -313,7 +310,7 @@ Note that this asks Depedabot to:
 ## Going further
 
 OK, you have built software that you trust.
-How do you share that trust with others so they also trust your software?
+How do you share that trust with others, so that they also trust your software?
 
 A good overview comes from GitHub: [_Where does your software (really) come
 from?_](https://github.blog/2024-04-30-where-does-your-software-really-come-from/).
