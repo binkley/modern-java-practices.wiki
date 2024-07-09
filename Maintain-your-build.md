@@ -4,7 +4,9 @@
 
 - Writing on quiet builds
 - Structure between this page and dependency management
-- Clean up after card #533 completes
+- Clean up after card
+  [#533](https://github.com/binkley/modern-java-practices/issues/533)
+  completes
 
 ---
 
@@ -55,6 +57,9 @@ Try Maven with `dependency:tree -Dverbose`.
 This will show conflicting versions of dependencies.
 
 ## Keep local builds quiet
+
+**TODO** See [[Monitoring and reporting your build]]
+Should this be consolidated, or simply repeated for helpfulness?
 
 It is frustrating for local devs when something horrible happened during the
 build (say a production with "ERROR" output during a test), but:

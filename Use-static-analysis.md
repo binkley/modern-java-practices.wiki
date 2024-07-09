@@ -172,7 +172,8 @@ for [SpotBugs](https://spotbugs.github.io/).
 Depending on your choices, you may be interested in other code quality plugins
 such as:
 
-**TODO**: Update with more options for plugins. See epic #462.
+**TODO**: Update with more options for plugins. See epic
+[#462](https://github.com/binkley/modern-java-practices/issues/462).
 
 * CodeQL
 * Qodana

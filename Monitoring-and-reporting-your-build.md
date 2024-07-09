@@ -82,7 +82,7 @@ There are two kinds of logging from the build:
 That sounds easy, right?
 Of course not.
 
-Output #1 is the tricky one.
+The first ouput is the tricky one.
 When a build is RED, you may want as much output as possible, but only for
 output around failures; when a build is GREEN, you may only want to see the
 success and not the details; and even for a green build, if you are working on
