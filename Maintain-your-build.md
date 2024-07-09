@@ -71,6 +71,17 @@ that sets when to run code style checks in the build:
 ```
 
 This is more verbose than Gradle, but also more obvious.
+With the above configuration, you would see in the build output (modulo
+your project, and your checkstyle plugin version):
+
+```
+[INFO] --- checkstyle:3.4.0:check (validate-checkstyle) @ modern-java-practices
+```
+
+> [!NOTE]
+> You have a lot of control over logging from Maven when building.
+> Above you can see that `<id>SOME NAME</id>` appears in the logging which is
+> easily searchable locally or in remote logging systems.
 
 ## Keep your build clean
 
