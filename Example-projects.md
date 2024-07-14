@@ -6,6 +6,8 @@ Redo this page illustating projects with:
 - Use of common frameworks
 - Deployments
 - Non-Java languages
+- Replace the HATEOAS project with something simple for a Spring Boot
+  application
 
 Consider breaking this out to separate additional chapters or appendices.
 
