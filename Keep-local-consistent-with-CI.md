@@ -77,6 +77,11 @@ $ earthly ls
 +build-with-maven
 ```
 
+> [!TIP]
+> You should specifiy a _major/minor_ version of Earthly in the first line of
+> your `Earthfile` such as `VERSION 0.8`.
+> You cannot specify a _patch_ level this way such as 0.8.10.
+
 ### Gradle
 
 It is helpful that your `batect.yml` calls Gradle with the `--no-daemon` flag:
