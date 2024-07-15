@@ -6,6 +6,7 @@ Here is the reading order:
 
 ### [[Title page]]
 ### [[Frontispiece]]
+### [[About the authors]]
 ### [[Preface]]
 ### [[Acknowledgements]]
 ### [[Introduction]]
