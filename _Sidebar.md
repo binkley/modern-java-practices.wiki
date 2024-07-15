@@ -8,7 +8,7 @@ Here is the reading order:
 ### [[Preface]]
 ### [[Acknowledgements]]
 ### [[Introduction]]
-### [What is a build pipeline?](What-is-a-build-pipeline)
+### [What is the Software Supply Chain?](What-is-the-software-supply-chain)
 ### [[Terms]]
 ## Getting started
 ### [Try it](https://github.com/binkley/modern-java-practices#try-it)

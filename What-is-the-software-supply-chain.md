@@ -1,3 +1,6 @@
+**TODO**: Recast as discussion of Software Supply chain, and the build
+pipeline is a significant portion of success.
+
 ## The ten thousand ft view
 
 (_Jump to the [ground view](#ground-view)._)
