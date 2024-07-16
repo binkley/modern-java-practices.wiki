@@ -1,5 +1,9 @@
-**TODO**: Recast as discussion of Software Supply chain, and the build
-pipeline is a significant portion of success.
+## TODO page changes
+
+- Recast as discussion of Software Supply chain, and the build pipeline is a
+  significant portion of success.
+
+---
 
 ## The ten thousand ft view
 
