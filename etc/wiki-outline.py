@@ -13,9 +13,6 @@ def print_outline():
                     if line.startswith("[["):
                         page_name = line.replace("[[", "").replace("]]", "")
                         file_name = "{}.md".format(page_name.replace(" ", "-"))
-                    elif line.startswith("[What is the Software Supply Chain?]"):
-                        page_name = "What is the Software Supply Chain?"
-                        file_name = "What-is-the-software-supply-chain.md"
                     else:
                         page_name, file_name = "", ""
                     if page_name != "":

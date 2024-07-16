@@ -1,5 +1,3 @@
-## Frontispiece
-
 ![Joseph Moxon _Practical Perspective_ (1670)](img/joseph-moxon-practical-perspective.png)
 
 ```
