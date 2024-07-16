@@ -141,7 +141,7 @@ esac
 
 function filter_out_uninteresting_files() {
     $verbose && echo "$0: Exclude images and irrelevant files" >&2
-    egrep -v '(/\.git/|\.jpg|\.png|\.svg|\.jar|MavenWrapper|gradlew|mvnw|google|sun_check|LICENSE\.md|_Sidebar.md|_Footer.md)' || true
+    egrep -v '(/\.git/|\.pdf|\.jpg|\.png|\.svg|\.jar|MavenWrapper|gradlew|mvnw|google|sun_check|LICENSE\.md|_Sidebar.md|_Footer.md)' || true
 }
 
 function sort_by_file_edit_date() {
