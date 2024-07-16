@@ -68,19 +68,28 @@ Local CI-like tooling is part of the theme of _shifting left_ for problems.
 > Reproducibility, oh my!
 
 Configure your local CI in [`Earthfile`](./Earthfile) with suitable tasks.
-For this project, there are example tasks/targets:
+For this project, there are example commands:
 
 ```shell
 $ earthly ls
 +base
++build
 +build-with-gradle
 +build-with-maven
++run
++run-with-gradle
++run-with-maven
 ```
 
 > [!TIP]
 > You should specifiy a _major/minor_ version of Earthly in the first line of
 > your `Earthfile` such as `VERSION 0.8`.
 > You cannot specify a _patch_ level this way such as 0.8.10.
+
+> [!TIP]
+> You can follow log build output online with a bespoke link for each build:
+> <img src="./img/earthly-log-link.png" alt="Screenshot of Earthly log link"/>
+> (but see https://github.com/earthly/earthly/issues/4065.)
 
 ### Gradle
 
