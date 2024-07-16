@@ -1,12 +1,8 @@
 Every group of people working in similar areas develop their own distinct
 terms or words or phrases.
 Software folks are no different.
-So what is "clear language" for those in the industry, but carry connotations
-and expectations, might not make immediate sense to those new or from
-different backgrounds; and specific language varies even within the software
-community.
 
-So in these pages, we'll try to stick with consistent language:
+Here is a list of terms commonly used in these pages:
 
 <dl>
   <dt>Build pipeline</dt>
