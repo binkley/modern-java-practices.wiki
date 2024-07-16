@@ -87,8 +87,11 @@ $ earthly ls
 > You cannot specify a _patch_ level this way such as 0.8.10.
 
 > [!TIP]
-> You can follow log build output online with a bespoke link for each build:
+> You can follow log build output online with a bespoke link for each
+> build:
+> <br/>
 > <img src="./img/earthly-log-link.png" alt="Screenshot of Earthly log link"/>
+> <br/>
 > (but see https://github.com/earthly/earthly/issues/4065.)
 
 ### Gradle
