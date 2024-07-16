@@ -1,5 +1,10 @@
 ## TODO page changes
 
+- Update with more options for plugins. See epic
+  [#462](https://github.com/binkley/modern-java-practices/issues/462).
+- Edit "Going further" list at bottom, and decide what should be discussed in
+  this page, and what should be links for folks to follow.
+
 ---
 
 There are different stages or phases to static code analysis depending on (1)
@@ -172,13 +177,8 @@ for [SpotBugs](https://spotbugs.github.io/).
 Depending on your choices, you may be interested in other code quality plugins
 such as:
 
-**TODO**: Update with more options for plugins. See epic
-[#462](https://github.com/binkley/modern-java-practices/issues/462).
-
-* CodeQL
-* Qodana
+* [CodeQL](https://github.com/binkley/modern-java-practices/issues/564)
+* [Qodana](https://github.com/binkley/modern-java-practices/issues/527)
 * Security plugins
-* Spotless
-* [Qulice](https://github.com/yegor256/qulice) &mdash; This is _very strict_
-  and updates settings for other plugins such as PMD.
-* error_prone
+* [error_prone](https://github.com/binkley/modern-java-practices/issues/492)
+* SonarQube
