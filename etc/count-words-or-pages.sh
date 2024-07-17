@@ -63,7 +63,7 @@ for repo_dir in "$book_repo_dir" "$code_repo_dir"; do
     # Track errors while checking all repos
     let errors=0 || true
 
-    if ! is_git_repo; then
+    if ! is_git_repo "$repo_dir"; then
         let ++errors
         echo "$0: Missing local repo clone: $repo_dir"
         continue
@@ -116,8 +116,8 @@ if $update; then
 fi
 
 if $summary; then
-    let book_word_count=$("$0" book)
-    let code_word_count=$("$0" code)
+    let book_word_count="$("$0" book)"
+    let code_word_count="$("$0" code)"
 
     # Default to comma for thousands separator.
     # The "printf" command respects language settings in the environment.
