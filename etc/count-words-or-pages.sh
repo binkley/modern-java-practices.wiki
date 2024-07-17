@@ -117,7 +117,7 @@ if $pdf_page_count; then
     for p in *.md ; do
         pdf_file="${p%.md}.pdf"
         $verbose && echo "Converting $p to $pdf_file:"
-        pandoc "$p" -o "$pdf_file" --pdf-engine-opt=-interaction=nonstopmode --pdf-engine=xelatex || {
+        pandoc "$p" -o "$pdf_file" --from=gfm --pdf-engine-opt=-interaction=nonstopmode --pdf-engine=xelatex || {
             let ++errors
             continue
         }
