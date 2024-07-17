@@ -8,7 +8,8 @@ set -e
 set -u
 set -o pipefail
 
-repo_dirs=( modern-java-practices modern-java-practices.wiki )
+book_repo_dir=modern-java-practices.wiki
+code_repo_dir=modern-java-practices
 
 # TODO: To be really over the top, provide long-arg variants for the flags
 function print_usage() {
@@ -23,6 +24,11 @@ $( print_usage )
 Try '$0 -h' for help.
 EOM
     exit 2
+}
+
+function is_git_repo() {
+    local repo_dir="${1-.}"
+    [[ -d "$repo_dir/.git" ]]
 }
 
 function print_help() {
@@ -46,24 +52,23 @@ The '-P', '-S', and '-u' flags are standalone.
 Other flags (or no flags) requires either the 'book' or 'code' argument.
 
 Assumptions: the GitHub repo directories are local to your current directory.
-* book -- git@github.com:binkley/modern-java-practices.wiki.git
-          is cloned to modern-java-practices.wiki
-* code -- git@github.com:binkley/modern-java-practices.git
-          is cloned to modern-java-practices
+* book -- git@github.com:binkley/$book_repo_dir.git
+          ./$book_repo_dir ($( is_git_repo "$book_repo_dir" && echo 'local' || echo 'missing' ))
+* code -- git@github.com:binkley/$code_repo_dir.git
+          ./$book_repo_dir ($( is_git_repo "$code_repo_dir" && echo 'local' || echo 'missing' ))
 EOH
 }
 
-for repo_dir in "${repo_dirs[@]}"; do
+for repo_dir in "$book_repo_dir" "$code_repo_dir"; do
+    # Track errors while checking all repos
     let errors=0 || true
 
-    if [[ ! -d "$repo_dir/.git" ]]; then
+    if ! is_git_repo; then
         let ++errors
         echo "$0: Missing local repo clone: $repo_dir"
         continue
     fi
 
-    # Wait to exit on error until checking all repos so that the exit code
-    # tells you how many repos are missing, and you see each one.
     if (( errors > 0 )); then
         cat <<EOM >&2
 Are you in the right directory (the parent of the repo clones)?
@@ -102,7 +107,7 @@ if $update; then
     flags='-q'
     $verbose && flags=''
 
-    for repo_dir in "${repo_dirs[@]}"; do
+    for repo_dir in "$book_repo_dir" "$code_repo_dir"; do
         $verbose && echo "$0: Pulling remote changes: $repo_dir" >&2
         (cd "$repo_dir"; git pull $flags) >&2
     done
@@ -127,7 +132,9 @@ fi
 
 if $pdf_page_count; then
     let errors=0 || true
-    cd modern-java-practices.wiki
+
+    cd "$book_repo_dir"
+
     for p in *.md ; do
         pdf_file="${p%.md}.pdf"
         $verbose && echo "Converting $p to $pdf_file:"
@@ -138,6 +145,7 @@ if $pdf_page_count; then
         echo -n "$p: "
         pdfinfo "$pdf_file" | sed -n 's/^Pages: *//p'
     done
+
     exit $errors
 fi
 
@@ -148,8 +156,8 @@ case $# in
 esac
 
 case $1 in
-book ) repo_dirs=( modern-java-practices.wiki ) ;;
-code ) repo_dirs=( modern-java-practices ) ;;
+book ) repo_dir=$book_repo_dir ;;
+code ) repo_dir=$code_repo_dir ;;
 * ) exit_error_bad_usage "Provide either 'book' or 'code'" ;;
 esac
 
@@ -158,7 +166,7 @@ function find_interesting_files_in() {
     $verbose && echo "$0: $repo_dir: Exclude ignored files and images" >&2
 
     # Move to repo directory so git commands work
-    pushd "$repo_dir" >/dev/null
+    cd "$repo_dir" >/dev/null
 
     # Let Git do most of the work -- ignore files that git ignores
     git ls-files | while read f; do
@@ -174,9 +182,6 @@ function find_interesting_files_in() {
         * ) echo "$repo_dir/$f" ;;
         esac
     done
-
-    # Restore working directory
-    popd >/dev/null
 }
 
 function sort_by_file_edit_date() {
@@ -208,10 +213,8 @@ function maybe_only_show_total() {
     fi
 }
 
-for repo_dir in "${repo_dirs[@]}"; do
-    find_interesting_files_in "$repo_dir" \
-        | sort_by_file_edit_date \
-        | count_words \
-        | maybe_sort_by_increasing_count \
-        | maybe_only_show_total
-done
+find_interesting_files_in "$repo_dir" \
+    | sort_by_file_edit_date \
+    | count_words \
+    | maybe_sort_by_increasing_count \
+    | maybe_only_show_total
