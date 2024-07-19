@@ -15,4 +15,7 @@ Outside the tech world, he writes classical music and plays D&amp;D.
 
 ## John Libby
 
-John Libby is awesome.
+John started writing software in the early eighties on a Commodore VIC-20 and
+started professionally as an intern during college.  In his free time, he enjoys
+traveling, cooking (often getting ideas from his travels) and programming and
+tinkering with analog synthesizers.
