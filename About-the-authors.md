@@ -16,6 +16,6 @@ Outside the tech world, he writes classical music and plays D&amp;D.
 ## John Libby
 
 John started writing software in the early eighties on a Commodore VIC-20 and
-started professionally as an intern during college.  In his free time, he enjoys
-traveling, cooking (often getting ideas from his travels) and programming and
-tinkering with analog synthesizers.
+has been coding ever since.  Professionally he has worked in the IT industry
+for almost 30 years.  In his free time, he enjoys traveling, cooking (often
+getting ideas from his travels) and making music with analog synthesizers.
