@@ -11,7 +11,8 @@ His first programming books on the recommendation of friends were
 [SICP](https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs),
 and the [Dragon
 book](https://en.wikipedia.org/wiki/Principles_of_Compiler_Design).
-Outside the tech world, he writes classical music and plays D&amp;D. 
+Outside the tech world, he plays bridge, writes classical music, and plays
+D&amp;D. 
 
 ## John Libby
 
