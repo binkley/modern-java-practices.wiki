@@ -5,12 +5,23 @@ management concerns here.**
 
 ---
 
+Dependencies, and transitive dependencies (when you depend on X, and X depends
+on Y), are a key concern in software.
+Your build should help you manage these, and when your are explicit, let you
+know if dependencies are outdated.
+
 ## Avoid dependencies that rely on plugins
 
 An example is the dependency on `spotbugs-annotations`.
 This is a dependency you may pull in to support suppressing warnings with
-`@SuppressWarnings`.
-However, this provides a transitive dependency to `javax.annotations`, and
+`@SuppressFBWarnings`.
+Tackling SpotBugs warnings are important to security and quality, and there
+are situations where you want to suppress a specific warning but generally
+should be avoided.
+Note that in this example `@java.lang.SuppressWarnings` is natively supported
+by the JDK with drawback.
+
+However, pulling in the dependency for  provides a transitive dependency to `javax.annotations`, and
 that in turn provides annotations such as `@javax.annotation.Nonnull`.
 Best is to eschew transitive dependencies required for compilation, and have
 them separately in your Gradle and Maven builds, and be explicit.
