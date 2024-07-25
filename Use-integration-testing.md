@@ -20,12 +20,13 @@ An example is testing `STDOUT` and `STDERR` for a command-line application.
 (If you are in Spring Framework/Boot-land, use controller tests for your REST
 services.)
 
-Unlike `src/main/java` and `src/test/java`, there is no generally agreed
-convention for where to put integration tests.
-This project keeps integration tests in `src/integrationTest/java`
-for simplicity of presentation, and they are named "\*IT.java".
+Unlike `src/main` and `src/test`, there is no generally agreed convention for
+where to put integration tests.
+This project keeps integration tests in `src/integrationTest` for simplicity
+of presentation, and they are named "\*IT.java".
+(The choice of test file name is dependent on project.)
 This pattern is represented in `build.gradle` and `pom.xml`.
-A more sophisticated approach may make sense for your project.
+Maven projects may prefer `src/it`.
 
 If you'd like to keep your integration tests in a separate source root from unit
 tests, consider these plugins:
