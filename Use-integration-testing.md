@@ -1,11 +1,20 @@
-Here the project says "integration testing". Your team may call it by another
-name. This means bringing up your application, possibly with
-[fakes, stubs, mocks, spies, dummies, or doubles](http://xunitpatterns.com/Mocks,%20Fakes,%20Stubs%20and%20Dummies.html)
-for external dependencies (databases, other services, _etc_), and running tests
-against high-level functionality, but _not_ starting up external dependencies
-themselves (_ie_, Docker, or manual command-line steps). Think of CI: what are
-called here "integration tests" are those which do
-_not_ need your CI to provide other services.
+When we discuss "integration testing", we mean something beyond unit testing.
+Your team may call it by another name.
+
+In general this means running your application&mdash;possibly with [fakes,
+stubs, mocks, spies, dummies, or
+doubles](http://xunitpatterns.com/Mocks,%20Fakes,%20Stubs%20and%20Dummies.html)&mdash;for
+external dependencies (databases, remote REST calls, other services, the
+file system, _etc_), and running tests against **higher-level functionality**
+in your program (think "frontdoor" calls into your code) but _not_ starting up
+external dependencies themselves, or calling to existing running services.
+
+Think of **CI**: "integration tests" are those which do _not_ need your CI to
+provide other services.
+Contrast this with _System Testing_ which involves live tests against external
+systems.
+Both are valuable: but your development goes faster when local testing can
+rely on substitions ("mocks") for remote resources.
 
 An example is testing `STDOUT` and `STDERR` for a command-line application.
 (If you are in Spring Framework/Boot-land, use controller tests for your REST
@@ -13,8 +22,9 @@ services.)
 
 Unlike `src/main/java` and `src/test/java`, there is no generally agreed
 convention for where to put integration tests.
-This project keeps all tests regardless of type in `src/test/java` for
-simplicity of presentation, naming integration tests with "\*IT.java".
+This project keeps integration tests in `src/integrationTest/java`
+for simplicity of presentation, and they are named "\*IT.java".
+This pattern is represented in `build.gradle` and `pom.xml`.
 A more sophisticated approach may make sense for your project.
 
 If you'd like to keep your integration tests in a separate source root from unit
