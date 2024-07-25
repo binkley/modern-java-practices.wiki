@@ -72,15 +72,24 @@ You may also find the `gradle` and `maven` plugins for jEnv useful.
 
 ### Direnv
 
-[direnv](https://direnv.net/) is more general. Rather than specifying a Java
-version, you edit a `.envrc` file and add JDK-specific environment settings
-(and another other environment settings) just as you would on the command-line.
-Typically set are `PATH` to find `java` and `javac` programs, and sometimes
-`JAVA_HOME` to find the JDK libraries (though modern `java` and `javac`
-programs typically work this out for themselves).
+[direnv](https://direnv.net/) is a general way to configure your environment.
+Rather than specifying a Java version, you edit a `.envrc` file and add
+JDK-specific environment settings (and another other environment settings)
+just as you would on the command-line.
+Typically in `.envrc` might be setup for your locally-installed JDK.
+
+Another key example is setting `OWASP_NVD_API_KEY` and other secrets, _et al_,
+so that secrets are local to you, and not part of files you commit to the
+repository.
 
 ## Tips
 
+* When using `jenv` you may find some tools insist on a `JAVA_HOME`
+  environment variable (even when `java` or `javac` are plainly in `PATH`).
+  For these tools, you can use a `.envrc` file for `direnv` that includes:
+  ```shell
+  export JAVA_HOME="$(jenv javahome)"
+  ```
 * In Maven, use a property to _fix_ the version of Java in place. But note
   naming for that property: `java.version` is defined by the JVM, and Maven
   creates a matching property. Recommended is to define your Java version with
