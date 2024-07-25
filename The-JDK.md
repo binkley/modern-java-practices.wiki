@@ -82,6 +82,10 @@ Another key example is setting `OWASP_NVD_API_KEY` and other secrets, _et al_,
 so that secrets are local to you, and not part of files you commit to the
 repository.
 
+> [!IMPORTANT]
+> For this reason, you should add `.envrc` and similar files to `.gitignore`,
+> and ensure they are not committed to the code repository.
+
 ## Tips
 
 * When using `jenv` you may find some tools insist on a `JAVA_HOME`
