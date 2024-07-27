@@ -171,6 +171,11 @@ for [SpotBugs](https://spotbugs.github.io/).
 * To open the report for Checkstyle, build locally and use the
   `<project root>/build/reports/checkstyle/` path.
   The path shown in a Docker build is relative to the interior of the container
+* If you use CodeQL, you can add a badge to your project `README.md` like this
+  project does.
+  You can navigate to `actions/workflows/github-code-scanning/codeql` for your
+  project, and use the top-right "Show workflow options" dot-dot-dot for a
+  drop list that includes "Create status badge".
 
 ## Going further
 
