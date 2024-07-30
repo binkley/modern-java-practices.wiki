@@ -86,6 +86,13 @@ $ earthly ls
 > your `Earthfile` such as `VERSION 0.8`.
 > You cannot specify a _patch_ level this way such as 0.8.10.
 
+> [!IMPORTANT]
+> You may encounter an issue with running Earthly where it "hangs" (pauses for
+> 30 seconds) trying to reach a MacOS-only local service.
+> The workaround is to export `EARTHLY_DISABLE_REMOTE_REGISTRY_PROXY=true`
+> before running Earthly.
+> See https://github.com/earthly/earthly/issues/4220 for more details.
+
 > [!TIP]
 > You can follow log build output online with a bespoke link for each
 > build:
