@@ -107,9 +107,6 @@ This will show conflicting versions of dependencies.
 
 ## Keep local builds quiet
 
-**TODO** See [[Monitoring and reporting your build]]
-Should this be consolidated, or simply repeated for helpfulness?
-
 It is frustrating for local devs when something horrible happened during the
 build (say a production with "ERROR" output during a test), but:
 
