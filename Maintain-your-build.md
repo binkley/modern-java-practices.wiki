@@ -2,11 +2,12 @@
 
 ## TODO page needs content
 
-- Writing on quiet builds
-- Structure between this page and dependency management
+- After talking about the local/CI split on logging, move details to the
+  monitoring page.
+- Structure between this page and dependency management.
 - Clean up after card
   [#533](https://github.com/binkley/modern-java-practices/issues/533)
-  completes
+  completes.
 
 ---
 
@@ -25,6 +26,20 @@ This means you take advantage of tools that:
 
 What does your build do exactly, and in what sequence or order?
 To find out you can ask the Gradle or Maven tools, sometimes with plugins.
+
+### Quiet local builds, noisly CI builds
+
+You want to know what your build is actually doing.
+When you are a local developer, you usually do not want much output beyond
+progress, and any errors/warnings that pop up.
+But when looking at CI logs (a remote build), you'd like to see a lot of
+detail: you do not scan CI build logs often unless a problem crops up, and
+every log line helps, but noisy "download progress" messages are still in the
+way of your goal.
+
+From this we conclude:
+- For local builds: Keep build output to a minimum.
+- For CI builds: Show as much as sensible.
 
 ### Gradle
 

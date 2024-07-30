@@ -1,7 +1,6 @@
 ## TODO page needs content
 
-**This is a place-holder page as we migrate discussion for dependency
-management concerns here.**
+- Migrate discussions on dependency management to here.
 
 ---
 
