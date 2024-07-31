@@ -126,6 +126,15 @@ if $update; then
     exit
 fi
 
+function pages_at_300_words_per() {
+    local words="$1"
+    local pages=$(( words / 300 )) # Rounding drops the last page
+    if (( words > pages * 300 )); then
+        let ++pages # Extra page for words from an incomplete page
+    fi
+    echo $pages
+}
+
 if $summary; then
     let book_count="$("$0" book)"
     let code_count="$("$0" code)"
@@ -133,8 +142,8 @@ if $summary; then
     # TODO: Move calcs up to a higher function?
     if $threehundred_words_per_page; then
         measure=pages
-        let book_count=$(( book_count / 300 ))  # Rounding issues
-        let code_count=$(( code_count / 300 ))  # Rounding issues
+        let book_count=$(pages_at_300_words_per $book_count)
+        let code_count=$(pages_at_300_words_per $code_count)
     else
         measure=words
     fi
