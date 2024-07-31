@@ -51,6 +51,30 @@ You should explore your options based on combination of _devops platform_
 (ADO, GitHub, GitLab, _et al_), and your chat client.
 This project uses GitHub+Slack to communicate among authors.
 
+### Earthly monitoring
+
+Earthly provides good resources for monitoring your build.
+In addition to expected writing to STDOUT/STDERR of the build for local and
+CI, it saves build outputs to the cloud.
+An example from the output of `earthly +build-with-maven` is (the link shown
+is an example, and not valid):
+
+```
+========================== 🌍 Earthly Build  ✅ SUCCESS ==========================
+
+View logs at https://cloud.earthly.dev/builds/171f1e57-d5a6-4653-8942-f705e1287373
+```
+
+> [!NOTE]
+> The example is not quite what you'd run for `earthly` but was simplified.
+> You would provide `--secret OWASP_NVD_API_KEY` to speed up OWASP checks for
+> dependency vulnerabilities (CVEs).
+
+#### Tips
+
+See https://github.com/earthly/earthly/issues/4065 for a discussion on
+disabling default Earthly monitoring to the cloud.
+
 ## Reporting
 
 Both Gradle and Maven plugins produce reports in multiple formats for you to
