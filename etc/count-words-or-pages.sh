@@ -13,7 +13,7 @@ code_repo_dir=modern-java-practices
 
 # TODO: To be really over the top, provide long-arg variants for the flags
 function print_usage() {
-    echo "Usage: $0 [-Schluv] [book|code]"
+    echo "Usage: $0 [-3Schluv] [book|code]"
 }
 
 function exit_error_bad_usage() {
@@ -38,7 +38,12 @@ Show word counts for the build pipeline book and sample code.
 A "word count" means non-whitespace sequences. See wc(1).
 
 Options:
-  -P   Show page counts from default PDF (only applies to the book repo)
+  -3   Show word counts as 300 words/page rounded down.
+       This changes file and summary counts into page counts.
+       This is distinct from PDF page counts
+  -P   Show page counts from default PDF.
+       Uses default PDF conversion, and leaves PDF files behind to explore.
+       Only applies to the book repo, and ignores the 3 option
   -S   Show totals for book and code in human format
   -c   Sort files by increasing word count (default: order by most recent)
        The -l flag is implied, and either 'book' or 'code' are required.
@@ -84,10 +89,12 @@ only_total=true
 pdf_page_count=false
 sort_by_count=false
 summary=false
+threehundred_words_per_page=false
 update=false
 verbose=false
-while getopts :PSchluv opt ; do
+while getopts :3PSchluv opt ; do
     case $opt in
+    3 ) threehundred_words_per_page=true ;;
     P ) pdf_page_count=true ;;
     S ) summary=true ;;
     c )
@@ -103,6 +110,10 @@ while getopts :PSchluv opt ; do
 done
 shift $(( OPTIND - 1 ))
 
+if $pdf_page_count && $threehundred_words_per_page; then
+    exit_error_bad_usage "-3 and -P make no sense together"
+fi
+
 if $update; then
     flags='-q'
     $verbose && flags=''
@@ -116,16 +127,25 @@ if $update; then
 fi
 
 if $summary; then
-    let book_word_count="$("$0" book)"
-    let code_word_count="$("$0" code)"
+    let book_count="$("$0" book)"
+    let code_count="$("$0" code)"
+
+    # TODO: Move calcs up to a higher function?
+    if $threehundred_words_per_page; then
+        measure=pages
+        let book_count=$(( book_count / 300 ))  # Rounding issues
+        let code_count=$(( code_count / 300 ))  # Rounding issues
+    else
+        measure=words
+    fi
 
     # Default to comma for thousands separator.
     # The "printf" command respects language settings in the environment.
     # Sure, you could try Czech or India number formatting :)
     : ${LC_NUMERIC:=en_US.UTF-8}
-    printf "all: %'.0f\n" $(( book_word_count + code_word_count ))
-    printf "book: %'.0f\n" $book_word_count
-    printf "code: %'.0f\n" $code_word_count
+    printf "all: %'.0f $measure\n" $(( book_count + code_count ))
+    printf "book: %'.0f $measure\n" $book_count
+    printf "code: %'.0f $measure\n" $code_count
 
     exit
 fi
@@ -150,6 +170,7 @@ if $pdf_page_count; then
 fi
 
 # Special case flags were handled above, check for required "book|code"
+# TODO: Not all corner cases are covered. Caveat emptor
 case $# in
 1 ) ;;
 * ) exit_error_bad_usage "Provide one of -P, -S, -u, or 'book' or 'code'" ;;
@@ -194,6 +215,10 @@ function count_words() {
     xargs wc -w
 }
 
+function maybe_threehundred_words_per_page() {
+    cat
+}
+
 function maybe_sort_by_increasing_count() {
     if $sort_by_count; then
         $verbose && echo "$0: Move larger word counts to bottom" >&2
@@ -216,5 +241,6 @@ function maybe_only_show_total() {
 find_interesting_files_in "$repo_dir" \
     | sort_by_file_edit_date \
     | count_words \
+    | maybe_threehundred_words_per_page \
     | maybe_sort_by_increasing_count \
     | maybe_only_show_total
