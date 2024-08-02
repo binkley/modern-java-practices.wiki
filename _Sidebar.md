@@ -25,6 +25,7 @@ Here is the reading order:
 ### [[Choose your code style]]
 ### [[Shift security left]]
 ### [[Generate code]]
+### [[Document your code]]
 ### [[Leverage the compiler]]
 ### [[Use static analysis]]
 ### [[Leverage unit testing and coverage]]
