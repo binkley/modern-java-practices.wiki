@@ -27,9 +27,9 @@ This project is JVM-based, so the tool of choice is
 [Javadoc](https://www.oracle.com/technical-resources/articles/java/javadoc-tool.html).
 
 > [!NOTE]
-> Java 23+ is looking to bring [Markdown](https://openjdk.org/jeps/467) as an
-> alternative to Javadoc format.
-> Other JVM languages provide this at present such as
+> Java 23+ [may offer Markdown](https://openjdk.org/jeps/467) as an
+> alternative for current Javadoc format.
+> Some other JVM languages provide this at present such as
 > [Kotlin](https://kotlinlang.org/docs/kotlin-doc.html).
 
 ## Gradle
