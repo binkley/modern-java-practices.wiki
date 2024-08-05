@@ -3,7 +3,6 @@
 ## TODO
 * Work is in progress for Gradle and Maven.
    See https://github.com/binkley/modern-java-practices/issues/604.
-* Discuss when documentation makes sense and when it does _not_
 * Discuss documenting unit or integration tests.
 * Discuss saving generated CI docs in the build run artifacts.
 
@@ -26,8 +25,115 @@ However, shared (public) entries to a project should be well-documented:
 saying too much in these kind of docs is better than saying too little, and
 lessens under-informed conversations.
 
-What this exmample project provides:
-- Javadoc generation from your production and test code
+### When should you document code?
+
+(And when should you _not_ document code?)
+
+This is a great question for your team and your environment!
+At extremes are two philosophies:
+<dl>
+  <dt>Document everything always</dt>
+  <dd>This comes from times when code was mostly read offline, good tools were
+  scarce, specifications were cruc$ial, and every code change needed written
+  detail to help the next person.
+  We don't live on those times, but it still appears to lesser extents in
+  certain situations such as teaching programming and government
+  contracts.
+  You may still encounter this in legacy code and standards.</dd>
+
+  <dt>Document nothing ever</dt>
+  <dd>This comes from more recent practices such as "self-explanatory" method
+  names and variables, constant refactoring for comprehension and readability,
+  assuming shared culture for handoffs among code creators and maintainers,
+  and modern tools that lift restrictions on lengths for naming things.
+</dl>
+
+These approaches are, well, _extremes_.
+There is _nothing wrong_ with either approach!
+Both have circumstances where they shine, and circumstances where they are
+more, well, unshiny.
+In most circumstances, how do you pick among these?
+Your best approach to code documentation is "sailing
+[between Scylla and
+Charbydis](https://en.wikipedia.org/wiki/Between_Scylla_and_Charybdis)",
+meaning, it is not a OR question: it is an AND question.
+You want to _document when it makes sense_ and to _not document when it makes
+sense_.
+
+Here are some questions to think about on when to write or not write
+documentation:
+1. What is the agreement among those writing code?<br>
+   **This is the top question.**<br>
+   If those writing code do not agree amongst themselves on when to document
+   or not, then the code base becomes a hodgepodge with well-understood areas,
+   and "[here be dragons](https://en.wikipedia.org/wiki/Here_be_dragons)"
+   areas.
+   This is similar to agreement on common code style, yet more important (see
+   next question).
+   A key demographic to consider: Future code maintainers (including your
+   future self who forgot about details from 6 months ago).
+2. What is the agreement between those writing, and those reading or using
+   code?<br>
+   If the users of your code do not understand it, or their seemingly random
+   questions are unanswered, they will abandon for other code.
+   When you think about source documentation, this question is best
+   illustrated by:
+   - Onboarding new developers
+   - Users wanting to understand features and limitations at the code level
+3. What about external consumers of your code? A typical example is REST APIs
+   on the web.<br>
+   Essentially no undocumented API is every adopted except under exceptional
+   circumstances.
+
+Some guidelines:
+1. Avoid boilerplate.<br>
+   If your tooling auto-generates documentation, let it!
+   (An example of providing auto-generated javadoc is Lombok.)
+   It will be boring, and not that informative, but is a start.
+   You then review the documentation, and hand-edit key parts with useful
+   information, or when far enough along with documentation, disable the
+   auto-generation (so that undocumented code sticks out, and promises the
+   reader no surprises).
+
+   An example in Java are "getters/setters".
+   These never need documentation unless they have further side effects, or do
+   something surprising.
+   An example of both side effect and surprising is in the JDK docs for
+   [`System.setOut`](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/System.html#setOut(java.io.PrintStream))
+   (and yet this documentation does not mention thread-safety for a mutable
+   global static field!).
+2. Generally do not document internal code unless meaningful.<br>
+   When code is `private` or "default" scope, that means it is for use only by
+   yourself, especially so for low-level code.
+   If you have a special algorithm for sorting a list following an unusual
+   order, can you capture that in the method's name?
+   (But see next guideline.)
+3. In internal projects, most of your code is not documented _per se_: strive
+   to have self-explanatory method and field names.
+   However, this is also an opportunity to document whatever business rules,
+   references to internal documentation, corner cases, good contacts, etc.
+   are needed to maintain the code.
+4. For any `public` surface in shared code such as dependencies published
+   internally or&mdash;expecially&mdash;publically (nearly all open-source
+   projects fall in this category), **always** provide documentation.
+   And that documentation is best _both_ as javadoc jars to be downloaded, and
+   as a web site to read (moreso on public projects than internal).
+   Javadoc jars let the users' IDE provide immediate popup documentation on
+   calls to your code.
+
+> **Aside**
+> Documenting even hidden internal code can have later benefits when you call
+> out concerns (and not write boilerplate).
+> This can be motivation for future developers to improve and clean up
+> otherwise messy or questionable code.
+> We have encountered this as we work on projects, and is an opportunity to
+> follow the "[Boy Scout
+> rule](https://dzone.com/articles/the-boy-scout-software-development-principle)"
+> to leave code better than you found it.
+> The previous authors' documentation and comments make this much easier for
+> you.
+
+## Example code
 
 This project is JVM-based, so the tool of choice is
 [Javadoc](https://www.oracle.com/technical-resources/articles/java/javadoc-tool.html).
@@ -38,7 +144,7 @@ This project is JVM-based, so the tool of choice is
 > Some other JVM languages provide this at present such as
 > [Kotlin](https://kotlinlang.org/docs/kotlin-doc.html).
 
-## Gradle
+### Gradle
 
 The simplest approach with Gradle is to use the
 [`withJavadocJar()`](https://docs.gradle.org/current/dsl/org.gradle.api.plugins.JavaPluginExtension.html#org.gradle.api.plugins.JavaPluginExtension:withJavadocJar())
@@ -46,7 +152,7 @@ method inside the top-level `java` block in your `build.gradle` such as this
 project does.
 The example project generates Javadoc for only the "main" source root.
 
-## Maven
+### Maven
 
 Use the
 [`maven-javadoc-plugin`](https://maven.apache.org/plugins/maven-javadoc-plugin/)
