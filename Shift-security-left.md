@@ -19,22 +19,32 @@ _Special thanks to Dan Wallach for ideas and review of this chapter._
 
 If you look at the _badges_ for the project code, you may note that "Snyk
 security" comes immediately after build status.
-This is intentional.  After the CI build successfully passing, there is probably
-no other check more important in terms of reliability than the security measures
-being implemented.  These checks ensure that no unexpected or malicious processes are affecting
-your build. There are many ways that problems can arise and vulnerabilities can surface (these
-are just a few):
+This is intentional.
+After the CI build successfully passing, there is probably no other check more
+important in terms of reliability than the security measures being
+implemented.
+These checks ensure that no unexpected or malicious processes are affecting
+your build.
+There are many ways that problems can arise and vulnerabilities can surface
+(these are just a few):
 - Users may share web page links internally that could include hashcodes and
   passwords
 - Security bugs in library dependencies often include functional bugs as well
 - Corner cases for functional code often include security angles as well
 
-It is our recommendation that you should always ensure that your project addresses
-security and restricted information as a first-class concern. In addition, the importance
-and status of security in your work should be communicated to stakeholders (for open source
-projects, this means the public) so that they can have confidence that your software is
-reliable as well.  Following is our list of some of the more important considerations that
-we recommend you adopt, but by no means an exhaustive list.
+We recommend that your project always addresses concerns about security and
+restricted information, and as a first-class concern.
+In addition, the importance and status of security and private information
+should be communicated to stakeholders (for open source projects, this means
+the public) so that they have confidence in your software.
+The rest of the section includes our list of some of the more important considerations to adopt, but but not an comprehensive list.
+
+### Aside: an example of going wrong
+
+The well-known [XKCD cartoon](https://xkcd.com/327/) about SQL injection
+perfectly illustrates why _your build_ should catch as many security and
+privacy concerns as early as possible before they could happen in released
+software.
   
 ## Use secrets wisely
 
