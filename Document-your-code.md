@@ -148,13 +148,81 @@ This project is JVM-based, so the tool of choice is
 
 The simplest approach with Gradle is to use the
 [`withJavadocJar()`](https://docs.gradle.org/current/dsl/org.gradle.api.plugins.JavaPluginExtension.html#org.gradle.api.plugins.JavaPluginExtension:withJavadocJar())
-method inside the top-level `java` block in your `build.gradle` such as this
-project does.
-The example project generates Javadoc for only the "main" source root.
+method inside the top-level `java` block of your `build.gradle` such as [this
+project](https://github.com/binkley/modern-java-practices/blob/master/build.gradle)
+does:
+```gradle
+java {
+    // Other configuration first ...
+
+    withJavadocJar()
+}
+```
+
+This example Gradle project generates Javadoc for only the "main" source root.
+The outputs for this project:
+<dl>
+  <dt>HTML</dt>
+  <dd>
+    <ul>
+      <li>Main code &mdash; <code>./build/docs/javadoc/index.html</code></li>
+    </ul>
+  </dd>
+
+  <dt>Jar</dt>
+  <dd>
+    <ul>
+      <li>Main code &mdash;
+        <code>./build/libs/modern-java-practices-0-SNAPSHOT-javadoc.jar</code></li>
+    </ul>
+  </dd>
+<dl>
 
 ### Maven
 
 Use the
 [`maven-javadoc-plugin`](https://maven.apache.org/plugins/maven-javadoc-plugin/)
-in your `pom.xml` such as this project does.
-The example project generates Javadoc for both "main" and "test" source roots.
+in your `pom.xml` such as [this
+project](https://github.com/binkley/modern-java-practices/blob/master/pom.xml)
+does:
+```xml
+<plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-javadoc-plugin</artifactId>
+    <version>${maven-javadoc-plugin.version}</version>
+    <executions>
+        <execution>
+            <id>javadoc-jars</id>
+            <phase>package</phase>
+            <goals>
+                <goal>jar</goal>
+                <goal>test-jar</goal>
+            </goals>
+        </execution>
+    </executions>
+</plugin>
+```
+
+This example Maven project generates Javadoc for both the "main" and "test"
+source roots.
+The outputs for this project:
+<dl>
+  <dt>HTML</dt>
+  <dd>
+    <ul>
+      <li>Main code &mdash; <code>./target/apidocs/index.html</code></li>
+      <li>Unit test code &mdash;
+        <code>./target/testapidocs/index.html</code></li>
+    </ul>
+  </dd>
+
+  <dt>Jar</dt>
+  <dd>
+    <ul>
+      <li>Main code &mdash;
+        <code>target/modern-java-practices-0-SNAPSHOT-javadoc.jar</code></li>
+      <li>Unit test code &mdash;
+        <code>target/modern-java-practices-0-SNAPSHOT-test-javadoc.jar</code></li>
+    </ul>
+  </dd>
+<dl>
