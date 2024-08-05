@@ -157,7 +157,8 @@ This example Gradle project generates Javadoc for only the "main" source root:
 java {
     // Other configuration first ...
 
-    withJavadocJar()
+    withJavadocJar() // Javadoc for "main" source code
+    // More configuration needed for "test" or "integrationTest" source code
 }
 ```
 
@@ -199,8 +200,8 @@ source roots:
             <id>javadoc-jars</id>
             <phase>package</phase>
             <goals>
-                <goal>jar</goal>
-                <goal>test-jar</goal>
+                <goal>jar</goal> <!-- Javadoc for "main" source code -->
+                <goal>test-jar</goal> <!-- Javadoc for "test" source code -->
             </goals>
         </execution>
     </executions>
