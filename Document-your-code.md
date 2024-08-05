@@ -1,13 +1,5 @@
 <img src="./img/documentation.jpg" alt="Document your code" align="right" width="20%" height="auto"/>
 
-## TODO
-* Work is in progress for Gradle and Maven.
-   See https://github.com/binkley/modern-java-practices/issues/604.
-* Discuss documenting unit or integration tests.
-* Discuss saving generated CI docs in the build run artifacts.
-
-----
-
 You do not just manage or work on code as an individual.
 It is important to share API and code details to others.
 
@@ -25,7 +17,7 @@ However, shared (public) entries to a project should be well-documented:
 saying too much in is better than saying too little, and lessens 
 under-informed conversations.
 
-### When should you document code?
+## When should you document code?
 
 (And when should you _not_ document code?)
 
@@ -133,6 +125,39 @@ Some guidelines:
 > The previous authors' documentation and comments make this much easier for
 > you.
 
+### Should you document test code?
+
+This is an interesting question.
+You will encounter a lot of views on this, and many lean towards the extreme of
+"never document".
+Let us offer a yes/no suggestion (not advice):
+
+- When a test is obvious, do not document.
+   This is most unit tests.
+- When a test is not obvious, or expresses key information, do document.
+   This also highlights an opportunity to improve the tests, or refactor the
+   production code, and may capture a key business rule (in which case the
+   production code documentation should example further).
+- For unit tests, eschew documentation and lean on good test names.
+   If a new developer on the project has difficulty understanding a unit test,
+   this is a _signal_ that either the test could be written better, or the
+   production code under test needs attention.
+- For integration tests, _lean on documentation_.
+   These higher-level tests capture important data or state changes, and are
+    some of the most informative means to communicate key details.
+    A common example is a bank account:
+    - Adding funds increases the account balance
+    - Removing funds decreases the account balance
+    - At no point should other accounts be changed
+   Your documentation for these should be sensible by those outside the code
+   developers.
+
+An example that comes up is mixing unit and integration tests.
+This may result in heavy use of mocking (test double/fakes, etc) that leads to
+"fat" tests heavily reliant on test setup.
+This is a clear signal that tests need improving, and likely the production
+code as well.
+
 ## Example code for your build
 
 This project is JVM-based, so the tool of choice is
@@ -232,6 +257,8 @@ The outputs for this project:
 </dl>
 
 ## Example code for your CI
+
+### GitHub
 
 Using GitHub as an example, you should upload your build artifacts so that
 they are visible to others, HTML or jars.
