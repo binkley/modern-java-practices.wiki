@@ -3,11 +3,9 @@
 ## TODO
 * Work is in progress for Gradle and Maven.
    See https://github.com/binkley/modern-java-practices/issues/604.
-* Decide if javadoc from unit test sources is useful.
-   Gradle does not do this without configuration; Maven does this by default.
-* Decide if javadoc from integration test sources is useful.
-   There are use cases that integration and higher-level testing provide
-   documentation useful to users and business folks.
+* Discuss when documentation makes sense and when it does _not_
+* Discuss documenting unit or integration tests.
+* Discuss saving generated CI docs in the build run artifacts.
 
 ----
 
