@@ -11,7 +11,7 @@
 You do not just manage or work on code as an individual.
 It is important to share API and code details to others.
 
-Consider code documentation as a tool for sharing with others including:
+Consider code documentation as a tool for sharing with others, including:
 - Onboarding new contributors to your project
 - Sharing code internally for review or adoption
 - Sharing code to the public (open source or perhaps business partners)
@@ -19,11 +19,11 @@ Consider code documentation as a tool for sharing with others including:
 
 The goal is to document **your code API** for review, explanation, and
 sharing.
-Typically internal "business only" code is not documented but should be
-self-explanatory through method and parameter naming.
+Typically, internal "internal/business only" code is not documented but 
+should be self-explanatory through `private` method and parameter naming.
 However, shared (public) entries to a project should be well-documented:
-saying too much in these kind of docs is better than saying too little, and
-lessens under-informed conversations.
+saying too much in is better than saying too little, and lessens 
+under-informed conversations.
 
 ### When should you document code?
 
@@ -151,7 +151,8 @@ The simplest approach with Gradle is to use the
 method inside the top-level `java` block of your `build.gradle` such as [this
 project](https://github.com/binkley/modern-java-practices/blob/master/build.gradle)
 does.
-This example Gradle project generates Javadoc for only the "main" source root:
+This example Gradle project generates Javadoc for only the "main" source root
+(but not for "test" or "integrationTest" source roots):
 
 ```gradle
 java {
@@ -188,7 +189,7 @@ in your `pom.xml` such as [this
 project](https://github.com/binkley/modern-java-practices/blob/master/pom.xml)
 does.
 This example Maven project generates Javadoc for both the "main" and "test"
-source roots:
+source roots (but not for "integrationTest" source root):
 
 ```xml
 <plugin>
@@ -228,4 +229,4 @@ The outputs for this project:
         <code>target/modern-java-practices-0-SNAPSHOT-test-javadoc.jar</code></li>
     </ul>
   </dd>
-<dl>
+</dl>
