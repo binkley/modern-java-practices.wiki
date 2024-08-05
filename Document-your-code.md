@@ -150,7 +150,9 @@ The simplest approach with Gradle is to use the
 [`withJavadocJar()`](https://docs.gradle.org/current/dsl/org.gradle.api.plugins.JavaPluginExtension.html#org.gradle.api.plugins.JavaPluginExtension:withJavadocJar())
 method inside the top-level `java` block of your `build.gradle` such as [this
 project](https://github.com/binkley/modern-java-practices/blob/master/build.gradle)
-does:
+does.
+This example Gradle project generates Javadoc for only the "main" source root:
+
 ```gradle
 java {
     // Other configuration first ...
@@ -159,7 +161,6 @@ java {
 }
 ```
 
-This example Gradle project generates Javadoc for only the "main" source root.
 The outputs for this project:
 <dl>
   <dt>HTML</dt>
@@ -184,7 +185,10 @@ Use the
 [`maven-javadoc-plugin`](https://maven.apache.org/plugins/maven-javadoc-plugin/)
 in your `pom.xml` such as [this
 project](https://github.com/binkley/modern-java-practices/blob/master/pom.xml)
-does:
+does.
+This example Maven project generates Javadoc for both the "main" and "test"
+source roots:
+
 ```xml
 <plugin>
     <groupId>org.apache.maven.plugins</groupId>
@@ -203,8 +207,6 @@ does:
 </plugin>
 ```
 
-This example Maven project generates Javadoc for both the "main" and "test"
-source roots.
 The outputs for this project:
 <dl>
   <dt>HTML</dt>
