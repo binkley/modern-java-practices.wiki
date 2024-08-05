@@ -123,12 +123,12 @@ Some guidelines:
 
 > **Aside**
 > Documenting even hidden internal code can have later benefits when you call
-> out concerns (and not write boilerplate).
+> out concerns (and not write or generate boilerplate).
 > This can be motivation for future developers to improve and clean up
 > otherwise messy or questionable code.
 > We have encountered this as we work on projects, and is an opportunity to
 > follow the "[Boy Scout
-> rule](https://dzone.com/articles/the-boy-scout-software-development-principle)"
+> principle](https://dzone.com/articles/the-boy-scout-software-development-principle)"
 > to leave code better than you found it.
 > The previous authors' documentation and comments make this much easier for
 > you.
