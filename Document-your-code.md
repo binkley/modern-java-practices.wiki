@@ -133,7 +133,7 @@ Some guidelines:
 > The previous authors' documentation and comments make this much easier for
 > you.
 
-## Example code
+## Example code for your build
 
 This project is JVM-based, so the tool of choice is
 [Javadoc](https://www.oracle.com/technical-resources/articles/java/javadoc-tool.html).
@@ -230,3 +230,48 @@ The outputs for this project:
     </ul>
   </dd>
 </dl>
+
+## Example code for your CI
+
+Using GitHub as an example, you should upload your build artifacts so that
+they are visible to others, HTML or jars.
+An [example for this
+project](https://github.com/binkley/modern-java-practices/actions/runs/10255398454#artifacts)
+is from the build implementing this feature.
+
+[This
+example](https://github.com/binkley/modern-java-practices/blob/master/.github/workflows/ci-earthly-maven.yml)
+uses Maven for building documentation for "main" and "test" classes, and the
+standard GitHub [`upload-artifact`
+action](https://github.com/actions/upload-artifact).
+Adjusting for Gradle is straight-forward:
+
+```yml
+      - name: Save Javadoc HTML for main
+        uses: actions/upload-artifact@v4
+        with:
+          name: javadoc-html-main
+          if-no-files-found: error
+          path: target/apidocs/
+
+      - name: Save Javadoc HTML Jar for main
+        uses: actions/upload-artifact@v4
+        with:
+          name: javadoc-unittests-main
+          if-no-files-found: error
+          path: target/modern-java-practices-0-SNAPSHOT-javadoc.jar
+
+      - name: Save Javadoc HTML for unit tests
+        uses: actions/upload-artifact@v4
+        with:
+          name: javadoc-html-unittests
+          if-no-files-found: error
+          path: target/testapidocs/
+
+      - name: Save Javadoc HTML Jar for unit tests
+        uses: actions/upload-artifact@v4
+        with:
+          name: javadoc-jar-unittests
+          if-no-files-found: error
+          path: target/modern-java-practices-0-SNAPSHOT-test-javadoc.jar
+```
