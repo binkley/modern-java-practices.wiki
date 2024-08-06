@@ -12,16 +12,17 @@ what is analyzed (source, compiled code, etc), and (2) the purpose of the
 analysis (bugs, code style, etc).
 
 | Analysis subject | Analysis type | Example |
-|-------|-------|---------|
+|------------------|---------------|---------|
 | Source | Build tool version | Enforcer |
 | Source | Security (dependencies) | DependencyCheck |
 | Source | Bugs | PMD |
 | Source | Style | Checkstyle |
 | Source | Legacy code | Modernizer |
-| Compiling | | The compiler |
+| Compiling | Bugs | The compiler |
 | Compiling | Bugs | error\_prone compiler |
-| Bytecode | Bugs | SpotBugs |
 | Bytecode | Security | FindSecurityBugs extension to SpotBugs |
+| Bytecode | Bugs | SpotBugs |
+| Bytecode | Bugs | PIT mutation testing |
 
 "Linting" is static code analysis with an eye towards style and dodgy source
 code constructs.
