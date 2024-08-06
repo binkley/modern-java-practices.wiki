@@ -80,6 +80,11 @@ options.
 The example for this project is from Vincent A. Cicirello:
 [jacoco-badge-generator](https://github.com/cicirello/jacoco-badge-generator).
 
+Note that this also generates a file consumed by GitHub actions visible for
+each run:
+
+![Screenshot of a build with coverage](./img/coverage-summary.png)
+
 ## Tips
 
 * With Maven, _do use_ the available BOM (bill of materials) for JUnit.
