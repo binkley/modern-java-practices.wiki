@@ -68,9 +68,10 @@ versions of Gradle or Maven and of the JVM.
 
 Gradle will complain at you when there is a newer Gradle version to use, but
 this is not quite what you want.
-So, it complains at you when you are using an older Gradle version.
+So, it complains at you when you are using an older (or newer) Gradle version.
 For you, there is [_Enforcer Gradle
 Plugin_](https://kordamp.org/enforcer-gradle-plugin/).
+You are looking at `settings.gradle` in this project.
 
 ### Maven
 

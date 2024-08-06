@@ -206,11 +206,14 @@ For now it is a separate plugin in your `pom.xml`.
   [_Takari Smart
   Builder_](http://takari.io/book/30-team-maven.html#takari-smart-builder)
   to speed it up.
-* Maven best practice is to specify the version for each plugin, _even default
-  plugins_ that come with your version of Maven. This enforces
-  **reproducible builds**. See also the
+* Gradle and Maven best practice is to specify the version for each plugin,
+  _even default plugins_ that come with your tool, and even the version of the
+  _tool itself_.
+  This enforces **reproducible builds**, and helps you verify the Software
+  Supply Chain.
+  See [Gradle Enforcer Plugin](https://kordamp.org/enforcer-gradle-plugin) and
   [Maven Enforcer Plugin](https://maven.apache.org/enforcer/maven-enforcer-plugin/)
-  to exactly specify the version of Maven for your build.
+  to specify exact versions of Gradle or Maven for your build.
 
 ## Going further
 
