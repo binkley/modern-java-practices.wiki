@@ -15,6 +15,7 @@ analysis (bugs, code style, etc).
 |------------------|---------------|---------|
 | Source | Build tool version | Enforcer |
 | Source | Security (dependencies) | DependencyCheck |
+| Source | Security (vulnerabilities) | CodeQL |
 | Source | Bugs | PMD |
 | Source | Style | Checkstyle |
 | Source | Legacy code | Modernizer |
@@ -151,8 +152,19 @@ on what problems SpotBugs focuses on.
 Use the [Find Security Bugs](https://find-sec-bugs.github.io/) extension
 for [SpotBugs](https://spotbugs.github.io/).
 
-## Tips
+## CodeQL
+[CodeQL](https://codeql.github.com/) is also provided by GitHub for helping you
+analyze and search your codebase for vulnerabilities.  The way it works is it
+builds a database of your codebase that can be scanned for potential problems
+using its own query language.  It can easily be setup in github to scan your
+codebase using query suites.  There is a default one, which focuses on finding
+high risk issues, an extended one which broadens to include ones with lower
+severity or you can create your own custom suite.  These can either be
+configured to run either on your pipeline or using their CLI tool.  For further
+reading, you can start [here](https://codeql.github.com/) or there is also a
+built in tutorial which can be found [here](https://github.com/skills/introduction-to-codeql).
 
+## Tips
 * Edit
   [`config/pmd/custom-rules.xml`](https://github.com/binkley/modern-java-practices/blob/master/config/pmd/custom-rules.xml)
   to adjust how PMD reviews your code (the sample in this project is from the
@@ -184,7 +196,6 @@ for [SpotBugs](https://spotbugs.github.io/).
 Depending on your choices, you may be interested in other code quality plugins
 such as:
 
-* [CodeQL](https://github.com/binkley/modern-java-practices/issues/564)
 * [Qodana](https://github.com/binkley/modern-java-practices/issues/527)
 * Security plugins
 * [error_prone](https://github.com/binkley/modern-java-practices/issues/492)
