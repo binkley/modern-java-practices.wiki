@@ -1,3 +1,12 @@
+## TODO in progress
+
+We are in progress for updating configuration for plugins and saving reports
+as build artifacts.
+See https://github.com/binkley/modern-java-practices/issues/607 if you are
+interested (and do please comment).
+
+---
+
 There are several senses of "how to track" your build:
 - (monitoring) I want to see build results locally.<br>
   Your local command line or IDE does that now, but maybe you focus elsewhere
@@ -96,6 +105,26 @@ $ find ./target -name \*.html  # Maven
 
 Exact reporting formats and file extensions in your search depend on how you
 configured your build.
+
+### Generating good reports
+
+All the plugins discussed in other pages provide means to generate reports in
+various formats.
+The general pattern the example project follows on configuring plugins asks
+these questions:
+
+1. Are reports HTML?<br>
+   This this the key goal.
+2. Are reports available as [SARIF](#sarif) or XML (or other formats such as
+   JSON)?<br>
+   Add these for flexibility with integration to other tools and dashboards.
+3. Does the tool generate a directory?<br>
+   Then save the directory during CI build to create a ZIP artifact.
+4. Does the tool generate just files?<br>
+   Then save the files directly during CI builds as artifacts.
+
+The example project configures plugins to provide maximum report formats, and
+we save the results for each CI build run as artifacts.
 
 ### Logging
 
