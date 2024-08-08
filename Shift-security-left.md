@@ -45,6 +45,19 @@ The well-known [XKCD cartoon](https://xkcd.com/327/) about SQL injection
 perfectly illustrates why _your build_ should catch as many security and
 privacy concerns as early as possible before they could happen in released
 software.
+
+## Leverage your build container as much as possible
+
+So what happens when a dependency or a build plugin has been hijacked, and
+wants to be malicious?
+A key defence is to run _containerized builds_ as your default practice:
+this limits damage to inside the build container.
+
+A theoretical example (there are several real world examples actually) is a
+dependency that has been tinkered with to probe the build machine (which is
+your machine when building locally) and send back telemetry to bad actors.
+Running the build in a container leaves this dependency to only probe the
+container rather than the host machine.
   
 ## Use secrets wisely
 
