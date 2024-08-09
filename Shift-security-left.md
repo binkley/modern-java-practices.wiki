@@ -92,8 +92,7 @@ project configuration into the build pipeline.
 The end result is that `OWASP_NVD_API_KEY` is handled as a secret when:
 - Building locally directly (calling `./gradlew` or `./mvnw`)
 - Building locally with a containerized build (Earthly)
-- Building in CI directly in Gradle or Maven
-- Building in CI with a containerized build
+- Building in CI with a containerized build (Earthly)
 
 ## Private information in images
 
