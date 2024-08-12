@@ -1,8 +1,8 @@
-You can always use the "Pages" UI control above this sidebar ☝ (it has a page
-count next to it) to navigate to any pages not here, or to navigate the table
-of contents for a page, or for a search box on page title.
+You can always use the "Pages" UI control above this sidebar ☝ to navigate
+around all pages alphabetically (even pages not in this sidebar), to navigate
+the outline for each page, or for a search box.
 
-Here is the reading order:
+Here is the suggested reading order:
 
 ### [[Title page]]
 ### [[Frontispiece]]
