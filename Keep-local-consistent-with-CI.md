@@ -86,6 +86,15 @@ $ earthly ls
 > your `Earthfile` such as `VERSION 0.8`.
 > You cannot specify a _patch_ level this way such as 0.8.10.
 
+> [!TIP]
+> You should use the `SAVE ARTIFACT` command in your `Earthfile` to export the
+> entire `build/` (Gradle) or `target/` (Maven) directories.
+> This will save their full contents locally.
+> This is helpful for:
+> 1. Local containerized builds can be examined for their full impact.
+> 2. CI build runs can reuse any files created by edits to only the CI
+>    configuration.
+
 > [!IMPORTANT]
 > You may encounter an issue with running Earthly where it "hangs" (pauses for
 > 30 seconds) trying to reach a MacOS-only local service.
