@@ -1,18 +1,3 @@
-## TODO page changes
-
-This content needs to be incorporated better in the explanation and
-motivation start of the page:
-* [DependencyCheck](https://owasp.org/www-project-dependency-check/) &mdash;
-  verify your project dependencies against known security issues
-* [Find known bad code patterns](https://find-sec-bugs.github.io/) &mdash; a
-  plugin for SpotBugs
-* [Configuring a pipeline to use secrets (for instance using with github actions)](https://docs.github.com/en/actions/security-guides/using-secrets-in-github-actions)
-
-See also [_Common report
-formats_](Reporting-your-build#common-report-formats) for collating concerns.
-
----
-
 _Special thanks to Dan Wallach for ideas and review of this chapter._
 
 ## Security as a first class concern
