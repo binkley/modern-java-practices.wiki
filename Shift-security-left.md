@@ -1,4 +1,11 @@
-_Special thanks to Dan Wallach for ideas and review of this chapter._
+<img src="./img/shifting-left.png" alt="Shifting to the left" align="right"
+width="20%" height="auto"/>
+
+_Special thanks to Dan Wallach for ideas and review of this page._
+
+> [!NOTE]
+> The image for this page is from economics, and shows the impact of shifting
+> concerns "to the left".
 
 ## Security as a first class concern
 

@@ -14,7 +14,7 @@ when CI would also fail so that you can catch problems earlier in your
 development process before commits are shared.
 
 > [!NOTE]
-> The image for this chapter came from whiteboard discussion with teammates.
+> The image for this page came from whiteboard discussion with teammates.
 > The key ideas are:
 > - _Code_ should flow from developers to production as quickly as possible so
 >   they can address as many issues as possible before users see those, and

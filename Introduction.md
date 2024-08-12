@@ -263,8 +263,9 @@ Here are some guidelines of what these terms may mean to you and your team:
   At an immediate level, you may consider compiling your code as a separate
   step from automated code quality checks even though you have compiler
   plugins that are checking for quality (confusing, yes, more on this in
-  another chapter). At a higher level, you may talk about local work on your
-  machine as a separate step from what your CI system does to build your code.
+  another page).
+  At a higher level, you may talk about local work on your machine as a
+  separate step from what your CI system does to build your code.
 
   So "step" is context-dependent.</dd>
 
