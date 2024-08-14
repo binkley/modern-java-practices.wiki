@@ -1,16 +1,12 @@
-## TODO in progress
-
-We are in progress for updating configuration for plugins and saving reports
-as build artifacts.
-See https://github.com/binkley/modern-java-practices/issues/607 if you are
-interested (and do please comment).
-
----
+## Monitoring and reporting your build
 
 There are several senses of "how to track" your build:
 - (monitoring) I want to see build results locally.<br>
   Your local command line or IDE does that now, but maybe you focus elsewhere
   for a time, and would like notification.
+  The [Maven Notifier](https://github.com/jcgay/maven-notifier) project is
+  helpful.
+  Note that it provides a good list of alternatives.
 - (monitoring) I want to see my build work in CI.<br>
   You can monitor the web page for your build in CI, but again, you'd like to
   focus elsewhere.
