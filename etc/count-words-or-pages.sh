@@ -40,7 +40,8 @@ A "word count" means non-whitespace sequences. See wc(1).
 Options:
   -3   Show word counts as 300 words/page rounded down.
        This changes file and summary counts into page counts.
-       This is distinct from PDF page counts
+       This is distinct from PDF page counts.
+       This only makes sense combined wtih the "S" flag
   -P   Show page counts from default PDF.
        Uses default PDF conversion, and leaves PDF files behind to explore.
        Only applies to the book repo, and ignores the 3 option
