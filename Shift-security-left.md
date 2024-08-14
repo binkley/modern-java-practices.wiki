@@ -9,29 +9,35 @@ _Special thanks to Dan Wallach for ideas and review of this page._
 > The image for this page is from economics, and shows the impact of shifting
 > concerns "to the left".
 
-## Security as a first class concern
+## Security as a first-class concern
 
 If you look at the _badges_ for the project code, you may note that "Snyk
 security" comes immediately after build status.
 This is intentional.
+But this badge is only one way to "shift security left".
+This example project should show you other ways to improve security, and 
+make security a _first-class concern_ for your project. 
+
 After the CI build successfully passing, there is probably no other check more
-important in terms of reliability than the security measures being
-implemented.
-These checks ensure that no unexpected or malicious processes are affecting
-your build.
-There are many ways that problems can arise and vulnerabilities can surface
-(these are just a few):
-- Users may share web page links internally that could include hashcodes and
-  passwords
-- Security bugs in library dependencies often include functional bugs as well
-- Corner cases for functional code often include security angles as well
+important in terms of reliability than security checks.
+These checks validate as best you can that no unexpected or malicious processes 
+are affecting your build or software.
+**You want you build to fail if you detect potential security issues.**
+
+There are many ways problems arise and vulnerabilities surface in your project.
+To list only some:
+- Security bugs in library dependencies may hide after updating.
+   CVEs and other publicly reported flaws are something you can catch by 
+   keeping dependencies current.
+- Corner cases for functional code often include security angles as well, 
+  such as a malicious user trying "unexpected" values.
 
 We recommend that your project always addresses concerns about security and
-restricted information, and as a first-class concern.
-In addition, the importance and status of security and private information
-should be communicated to stakeholders (for open source projects, this means
-the public) so that they have confidence in your software.
-The rest of the section includes our list of some of the more important considerations to adopt, but but not an comprehensive list.
+restricted information, and **treat security a first-class concern**.
+Breaches of security and private information should be communicated to 
+stakeholders (for open source projects the public after a suitable delay for 
+problems to be fixed).
+This grows confidence in your software.
 
 ### Aside: an example of going wrong
 
