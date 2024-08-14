@@ -78,11 +78,12 @@ Here is a list of terms commonly used in these pages:
 
   <dt>Software supply chain</dt>
   <dd>
-    (There are many definitions for this such as RedHat's [_What is
-    softare supply chain
-    security?_](https://www.redhat.com/en/topics/security/what-is-software-supply-chain-security).)
-    This writing understands _Software Supply Chain_ to be evidence you show
-    for **confidence** in software built locally and in CI.
+    There are many definitions such as 
+    <a
+    href="https://www.redhat.com/en/topics/security/what-is-software-supply-chain-security"><em>What
+    is software supply chain security?</em></a> (RedHat).
+    This writing understands <em>Software Supply Chain</em> to be evidence you
+    show for <b>confidence</b> in software built locally and in CI.
     That evidence is artifacts and reporting constructed automatically as part
     of your build.
   </dd>
