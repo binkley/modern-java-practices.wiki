@@ -1,5 +1,5 @@
 <a href="./LICENSE.md">
-<img src="./images/cc0.svg" alt="Creative Commons Zero 1.0 Universal"
+<img src="./img/cc0.svg" alt="Creative Commons Zero 1.0 Universal"
 align="right" width="10%" height="auto"/>
 </a>
 
