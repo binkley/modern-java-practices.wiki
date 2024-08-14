@@ -1,3 +1,5 @@
+# Terms
+
 Every group of people working in similar areas develop their own distinct
 terms or words or phrases.
 Software folks are no different.

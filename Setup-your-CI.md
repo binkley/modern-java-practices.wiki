@@ -3,6 +3,8 @@ title="Why Agile Software Development Techniques Work: Improved Feedback">
 <img src="./img/bug-costs.jpg" alt="Length of Feedback Cycle" align="right" width="20%" height="auto"/>
 </a>
 
+# Setting up your CI
+
 Your CI is your "source of truth" for successful builds. Your goal:
 _Everyone trusts a "green" CI build is solid_.
 

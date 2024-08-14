@@ -1,3 +1,5 @@
+# Use integration testing
+
 When we discuss "integration testing", we mean something beyond unit testing.
 Your team may call it by another name.
 

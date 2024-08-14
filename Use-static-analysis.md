@@ -1,3 +1,5 @@
+# Use static analysis
+
 ## TODO page changes
 
 - Update with more options for plugins. See epic

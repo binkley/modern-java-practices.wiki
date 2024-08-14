@@ -1,3 +1,5 @@
+# Getting your project started
+
 To get a project off to a good start, consider these items. Even for existing
 projects, you should address these as you go along or while refurbishing an
 existing project:

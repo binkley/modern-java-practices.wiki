@@ -3,6 +3,8 @@ title="On Pipelines">
 <img src="./img/pipeline.png" alt="Pipeline consistent from development to production" align="right" width="30%" height="auto"/>
 </a>
 
+# Keep local consistent with CI
+
 What is "local CI"?
 That sounds like a contradition.
 Tooling helps you reproduce locally the same build that CI uses, so that you

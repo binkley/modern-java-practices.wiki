@@ -1,5 +1,7 @@
 <img src="./img/maintain-build.jpg" alt="Maintain build" align="right" width="20%" height="auto"/>
 
+# Maintain your build
+
 ## TODO page needs content
 
 - After talking about the local/CI split on logging, move details to the

@@ -1,4 +1,7 @@
 <img src="./img/gear.png" alt="Gear" align="right" width="20%" height="auto"/>
+
+# Leverage the compiler
+
 Compilers targeting the JVM generally provide warning flags for dodgy code, and
 a flag to turn warnings into errors: Use them.
 The compiler is your first line of defense against code issues.

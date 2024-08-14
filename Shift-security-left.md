@@ -1,6 +1,8 @@
 <img src="./img/shifting-left.png" alt="Shifting to the left" align="right"
 width="20%" height="auto"/>
 
+# Shift security left
+
 _Special thanks to Dan Wallach for ideas and review of this page._
 
 > [!NOTE]

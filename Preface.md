@@ -3,6 +3,8 @@
 align="right" width="20%" height="auto"/>
 </a>
 
+# Preface
+
 ## Why we wrote this book
 
 The authors have long experience in the software industry, and have worked

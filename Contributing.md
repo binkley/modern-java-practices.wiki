@@ -1,3 +1,5 @@
+# Contributing
+
 See
 [`CONTRIBUTING.md`](https://github.com/binkley/modern-java-practices/blob/master/CONTRIBUTING.md).
 

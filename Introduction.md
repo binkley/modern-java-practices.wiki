@@ -3,6 +3,8 @@
  align="right" width="20%" height="auto"/>
 </a>
 
+# Introduction
+
 ## TODO page changes
 
 - Integrate the "What is ..." material into the Introduction.

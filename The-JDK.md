@@ -2,6 +2,8 @@
 <img src="./img/adoptium.png" alt="Adoptium" align="right" width="20%" height="auto"/>
 </a>
 
+# The JDK
+
 For any Modern Java/JVM project, the first decision is _which version of Java
 (the JDK)_ to use? Some guidelines:
 

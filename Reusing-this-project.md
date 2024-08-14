@@ -2,6 +2,8 @@
 <img src="./img/reuse.png" alt="Reuse" align="right" width="20%" height="auto"/>
 </a>
 
+# Reusing this project
+
 Don't forget to [_fork
 me_](https://github.com/binkley/modern-java-practices/fork) or _clone_ me! This
 is [**Public Domain**](http://unlicense.org/) software: it is meant to be

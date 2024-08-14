@@ -1,5 +1,7 @@
 <img src="./img/documentation.jpg" alt="Document your code" align="right" width="20%" height="auto"/>
 
+# Documentation
+
 You do not just manage or work on code as an individual.
 It is important to share API and code details to others.
 

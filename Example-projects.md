@@ -1,5 +1,7 @@
 <img src="./sample.svg" alt="Sample" align="right" width="20%" height="auto"/>
 
+# Example projects
+
 ## TODO book structure
 
 Redo this page illustating projects with:

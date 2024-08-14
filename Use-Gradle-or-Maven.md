@@ -4,6 +4,8 @@
 <a href="https://gradle.org/" title="Gradle">
 <img src="./img/gradle.png" alt="Gradle" align="right" width="15%" height="auto"/></a>
 
+# Use Gradle or Maven
+
 The choice between Gradle and Maven depends on your team, your broader
 ecosystem, and your project needs. In summary:
 

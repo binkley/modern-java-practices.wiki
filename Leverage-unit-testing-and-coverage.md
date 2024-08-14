@@ -1,3 +1,5 @@
+# Leverage unit testing and coverage
+
 * [JaCoCo](https://www.jacoco.org/jacoco/)
 * Use the "ratchet" pattern to fail the build when coverage drops.
   Robert Greiner talks more on this in [_Continuous Code Improvement Using 

@@ -3,6 +3,8 @@
 height="auto"/>
 </a>
 
+# Performance problems
+
 ## Why is my build stuck?
 
 Is it stuck with DependencyCheck?

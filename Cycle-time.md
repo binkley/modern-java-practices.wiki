@@ -1,3 +1,5 @@
+# Cycle time
+
 An important concept for writing programs is _cycle time_.
 This is how long it takes from having an idea until users see benefits.
 There are other definitions that break up this general concept into specific

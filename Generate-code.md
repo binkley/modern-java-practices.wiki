@@ -1,5 +1,7 @@
 <img src="./img/coffee-grinder.png" alt="Coffee grinder" align="right" width="20%" height="auto"/>
 
+# Generate code
+
 When sensible, prefer to generate rather than write code. Here's why:
 
 * [Intelligent laziness is a virtue](http://threevirtues.com/).
