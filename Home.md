@@ -28,7 +28,7 @@ For more depth consider:
   to the example project.
 - See the [build
   status](https://github.com/binkley/modern-java-practices/actions) for the
-  example code project.
+  example code project built with Gradle and Maven.
 
 > [!NOTE]
 > This project's wiki is the size of a small book written in
