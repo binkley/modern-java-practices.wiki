@@ -3,8 +3,7 @@
 align="right" width="10%" height="auto"/>
 </a>
 
-See [the code repo](/binkley/modern-java-practices) for working examples.
-
+See [the code repo](/binkley/modern-java-practices) for working examples.<br>
 This work is dedicated/deeded to the public following laws in jurisdictions
 for such purpose.
 The principal authors are:
