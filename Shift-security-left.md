@@ -46,12 +46,15 @@ perfectly illustrates why _your build_ should catch as many security and
 privacy concerns as early as possible before they could happen in released
 software.
 
-## Leverage your build container as much as possible
+## Leverage your build container for security
 
 So what happens when a dependency or a build plugin has been hijacked, and
 wants to be malicious?
-A key defence is to run _containerized builds_ as your default practice:
+A key defense is to run _containerized builds_ as your default practice:
 this limits damage to inside the build container.
+Locally developers build from the IDE or command-line; but for CI builds 
+only changes pushed to share are run from containers in your CI system 
+(such as GitLab or GitHub).
 
 A theoretical example (there are several real world examples actually) is a
 dependency that has been tinkered with to probe the build machine (which is
