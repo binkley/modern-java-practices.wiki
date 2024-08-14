@@ -76,6 +76,17 @@ Here is a list of terms commonly used in these pages:
     that developers can address these before sharing work with users.
   </dd>
 
+  <dt>Software supply chain</dt>
+  <dd>
+    (There are many definitions for this such as RedHat's [_What is
+    softare supply chain
+    security?_](https://www.redhat.com/en/topics/security/what-is-software-supply-chain-security).)
+    This writing understands _Software Supply Chain_ to be evidence you show
+    for **confidence** in software built locally and in CI.
+    That evidence is artifacts and reporting constructed automatically as part
+    of your build.
+  </dd>
+
   <dt>Static analysis</dt>
   <dd>
     These are automation tools&mdash;part of your build process&mdash;that
