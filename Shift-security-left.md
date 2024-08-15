@@ -92,10 +92,9 @@ This topic is too large to cover in this page!
 
 ### Further reading
 
-There are several tools that perform security scans at build.
+There are many tools that perform security scans at build.
 Some are commercial, and some are available for open-source as well.
-One example is [Coverity](https://scan.coverity.com/) developed for US Home
-Security (this is not an endorsement).
+One example available for open-source is [Coverity](https://scan.coverity.com/) developed for US Homeland Security (this is not an endorsement).
 
 You should do your own research: circumstances are specific to your project
 and environment, and the best choices differ for different circumstances.
