@@ -62,6 +62,17 @@ dependency that has been tinkered with to probe the build machine (which is
 your machine when building locally) and send back telemetry to bad actors.
 Running the build in a container leaves this dependency to only probe the
 container rather than the host machine.
+
+## Leverage static analysis for security
+
+Many top-level security issues can be spotted during your build!
+This project strongly recommends the [Find Security
+Bugs](https://find-sec-bugs.github.io/) plugin for [Spot
+Bugs](https://spotbugs.github.io/) which both fails your build for problems,
+and produces helpful reports.
+
+Many of the bug patterns spotted by "find-sec-bugs" are directly related to
+SQL and command injection issues: don't let "Bobby Tables" happen to you.
   
 ## Use secrets wisely
 
