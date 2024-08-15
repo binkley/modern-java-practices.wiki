@@ -79,6 +79,17 @@ rather than at runtime.
 Many of the bug patterns spotted by "find-sec-bugs" are directly related to
 SQL and command injection issues: don't let "Bobby Tables" happen to you.
 
+Security problems come in many flavors.
+Conversations with Dan Wallach, a security researcher who kindly provided
+input for this writing, highlighted these areas&mdash;but they will vary for
+you depending on your project!&mdash;:
+
+- Login concerns
+- SQL injection
+- Webapp flaws
+
+This topic is too large to cover in this page!
+
 ### Further reading
 
 There are several tools that perform security scans at build.
