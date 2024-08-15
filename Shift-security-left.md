@@ -22,7 +22,7 @@ After the CI build successfully passing, there is probably no other check more
 important in terms of reliability than security checks.
 These checks validate as best you can that no unexpected or malicious
 processes are affecting your build or software.
-**You want you build to fail if you detect potential security issues.**
+**You want your build to fail if you detect potential security issues.**
 
 There are many ways problems arise and vulnerabilities surface in your
 project.
