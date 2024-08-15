@@ -72,12 +72,24 @@ Many top-level security issues can be spotted during your build!
 This project strongly recommends the [Find Security
 Bugs](https://find-sec-bugs.github.io/) plugin for [Spot
 Bugs](https://spotbugs.github.io/) which both fails your build for problems,
-and produces helpful reports.
-See [[Leverage static analysis]] for more on finding concerns during your
-build rather than at runtime.
+and produces helpful reports (141 security bug patterns as of Aug 2024).
+See [[Use static analysis]] for more on finding concerns during your build
+rather than at runtime.
 
 Many of the bug patterns spotted by "find-sec-bugs" are directly related to
 SQL and command injection issues: don't let "Bobby Tables" happen to you.
+
+### Further reading
+
+There are several tools that perform security scans at build.
+Some are commercial, and some are available for open-source as well.
+One example is [Coverity](https://scan.coverity.com/) developed for US Home
+Security (this is not an endorsement).
+
+You should do your own research: circumstances are specific to your project
+and environment, and the best choices differ for different circumstances.
+For example, this project does not look at web security but focuses on
+JVM builds.
   
 ## Use secrets wisely
 
