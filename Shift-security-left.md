@@ -42,6 +42,9 @@ This grows confidence in your software.
 
 ### Aside: an example of going wrong
 
+<img src="https://imgs.xkcd.com/comics/exploits_of_a_mom.png"
+alt="Exploits of a Mom" align="center" width="60%" height="auto"/>
+
 The well-known [XKCD cartoon](https://xkcd.com/327/) about SQL injection
 perfectly illustrates why _your build_ should catch as many security and
 privacy concerns as early as possible before they could happen in released
