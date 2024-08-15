@@ -70,6 +70,8 @@ This project strongly recommends the [Find Security
 Bugs](https://find-sec-bugs.github.io/) plugin for [Spot
 Bugs](https://spotbugs.github.io/) which both fails your build for problems,
 and produces helpful reports.
+See [[Leverage static analysis]] for more on finding concerns during your
+build rather than at runtime.
 
 Many of the bug patterns spotted by "find-sec-bugs" are directly related to
 SQL and command injection issues: don't let "Bobby Tables" happen to you.
