@@ -57,5 +57,6 @@ Would you like to contribute to this project? See the [CONTRIBUTING](CONTRIBUTIN
 
 ### License
 
-_Modern Java practices is [licensed](LICENSE.md) under the [Public
-Domain](https://unlicense.org/)._
+_Modern Java practices is [licensed](LICENSE.md) under the
+[Creative Commons 0 Public Domain Dedication
+(CC0)](https://creativecommons.org/public-domain/cc0/).

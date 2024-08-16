@@ -5,9 +5,9 @@
 # Reusing this project
 
 Don't forget to [_fork
-me_](https://github.com/binkley/modern-java-practices/fork) or _clone_ me! This
-is [**Public Domain**](http://unlicense.org/) software: it is meant to be
-reused by you however is sensible.
+me_](https://github.com/binkley/modern-java-practices/fork) or _clone_ me!
+It is licensed under [Creative Commons 0 Public Domain
+Dedication](https://creativecommons.org/public-domain/cc0/).
 If you fork, take care that upstream pulls work; I'd like to [hear from
 you](https://github.com/binkley/modern-java-practices/issues) if you have
 trouble with forking.
@@ -81,6 +81,7 @@ noted:
   `README.md` started overlarge in earlier versions, something you may not want
   in a clone.
 * _Caution_: Not all the images used in `README.md` may be in the Public
-  Domain (this is challenging to research). Use due diligence before sharing
-  your clone, and other licenses may apply for these images in a global
-  .context
+  Domain or under CC0 (this is challenging to research).
+  Use due diligence before sharing your clone, and other licenses may apply
+  for these images in a global context.
+  We are not laywers.
