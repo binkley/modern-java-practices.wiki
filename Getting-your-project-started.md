@@ -113,34 +113,15 @@ For this example project, we use
 ### Badges: really make your README stand out
 
 One of the best ways to provide a great README is to show _badges_: short
-images that highlight status.
+images that highlight statuses.
 An image explains everything:
 
 <img src="./images/badges.png" alt="Example project badges"
 align="center" width="10%" height="auto"/>
 
-Note that this example project provides quick visuals for:
-- Build status with Gradle &mdash; _for Gradle projects; provided by GitHub_
-- Build status with Maven &mdash; _for Maven projects; provided by GitHub_
-- CodeQL status &mdash; _if you choose to use CodeQL in GitHub_
-- Snyk security status &mdash; _if you use Snyk security scans_
-- Code coverage percentile &mdash; _your coverage; JaCoCo for this project_
-- Pull request count &mdash; _provided by GitHub_
-- Issue count &mdash; _provided by GitHub_
-- Licensing &mdash; _relevant for public projects_
-
-You will not likely want all of these, and may have others you'd like to add.
-A good badge to show is "Release" with a version: this helps others know if
-they are up-to-date, and the badge points to how to download or use the latest
-version.
-
-At a minimum you should show:
-- Build status
-- Coverage checks (if you implement them)
-- Issues for a quick way for others to give your feedback and bugs
-
-Look at this project's
-[`README.md`](https://github.com/binkley/modern-java-practices/blob/master/README.md) for example Markdown for badges.
+Look into [Monitoring and reporting your
+build](./Monitoring-and-reporting-your-build#frontpage-badges) for more
+details.
 
 ## Tips
 
