@@ -38,8 +38,7 @@ One of the easiest means is showing status in your frontpage `README.md` for
 your project with _badges_: short images that highlight statuses.
 Immediately intuitive is this image:
 
-<img src="./images/badges.png" alt="Example project badges"
-align="center" width="10%" height="auto"/>
+<img src="./img/badges.png" alt="Example project badges" align="center"/>
 
 The screen capture for this example project provides quick visuals for:
 - Build status with Gradle &mdash; _for Gradle projects; provided by GitHub_

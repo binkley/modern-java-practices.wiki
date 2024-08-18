@@ -116,8 +116,7 @@ One of the best ways to provide a great README is to show _badges_: short
 images that highlight statuses.
 An image explains everything:
 
-<img src="./images/badges.png" alt="Example project badges"
-align="center" width="10%" height="auto"/>
+<img src="./img/badges.png" alt="Example project badges" align="center"/>
 
 Look into [Monitoring and reporting your
 build](./Monitoring-and-reporting-your-build#frontpage-badges) for more
