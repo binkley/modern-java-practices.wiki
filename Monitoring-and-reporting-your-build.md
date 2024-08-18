@@ -15,6 +15,8 @@ There are several senses of "how to track" your build:
 - (reporting) You'd like build reports that you can share, or use as inputs to
   other tools.
 
+### Logging
+
 [_Logging_](#logging) is a key topic for monitoring and reporting.
 The easiest sense of "logging" is _did it pass or fail_?
 All tooling supports pass/fail checking: it is simply checking the _exit
@@ -29,6 +31,45 @@ status_ of Gradle or Maven.
 > information, however this is hit-or-miss as systems and tools disagree on
 > what non-0 codes should indicate.
 > This is akin to the [xkcd _Traffic Lights_ joke](https://xkcd.com/1116/).
+
+## Frontpage badges
+
+One of the easiest means is showing status in your frontpage `README.md` for
+your project with _badges_: short images that highlight statuses.
+Immediately intuitive is this image:
+
+<img src="./images/badges.png" alt="Example project badges"
+align="center" width="10%" height="auto"/>
+
+The screen capture for this example project provides quick visuals for:
+- Build status with Gradle &mdash; _for Gradle projects; provided by GitHub_
+- Build status with Maven &mdash; _for Maven projects; provided by GitHub_
+- CodeQL status &mdash; _if you choose to use CodeQL in GitHub_
+- Snyk security status &mdash; _if you use Snyk security scans_
+- Code coverage percentile &mdash; _your coverage; JaCoCo for this project_
+- Pull request count &mdash; _provided by GitHub_
+- Issue count &mdash; _provided by GitHub_
+- Licensing &mdash; _relevant for public projects_
+
+You may not want all of these, and may have others you'd like to add.
+If your project is shared with others, a good badge to show is "Release" with
+a version: this helps others know if they are up-to-date, and the badge points
+to how to download or use the latest version.
+(This example project does not have "releases".)
+
+At a minimum you should show:
+- Build status, _ie_, latest build result (_Actions_ in GitHub, _et al_ for
+  other CI systems)
+- Security check status (varying depending on how you monitor and report
+  security)
+- Coverage checks such as JaCoCo (if you implement them, but really you
+  should)
+- Issue count to help others to share with you feedback and bugs, and check if
+  your project is keeping up to date.
+  (This could be a count from non-CI systems such as JIRA)
+
+Look at this project's
+[`README.md`](https://github.com/binkley/modern-java-practices/blob/master/README.md) for example Markdown for badges.
 
 ## Monitoring
 

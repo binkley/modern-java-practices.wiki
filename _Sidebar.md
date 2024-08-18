@@ -31,9 +31,9 @@ Here is the suggested reading order:
 ### [[Leverage unit testing and coverage]]
 ### [[Use mutation testing]]
 ### [[Use integration testing]]
+### [[Monitoring and reporting your build]]
 ## Other topics
 ### [[Commits]]
-### [[Monitoring and reporting your build]]
 ### [[Cycle time]]
 ### [[Debugging]]
 ### [[Performance problems]]
