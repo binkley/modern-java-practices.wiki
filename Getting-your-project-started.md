@@ -118,9 +118,8 @@ An image explains everything:
 
 <img src="./img/badges.png" alt="Example project badges" align="center"/>
 
-Look into [Monitoring and reporting your
-build](./Monitoring-and-reporting-your-build#frontpage-badges) for more
-details.
+Look into [Monitor and report your
+build](./Monitor-and-report-your-build#frontpage-badges) for more details.
 
 ## Tips
 

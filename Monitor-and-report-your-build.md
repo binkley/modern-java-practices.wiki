@@ -1,4 +1,4 @@
-## Monitoring and reporting your build
+## Monitor and report your build
 
 There are several senses of "how to track" your build:
 - (monitoring) I want to see build results locally.<br>
