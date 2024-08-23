@@ -202,6 +202,8 @@ function find_interesting_files_in() {
     # Let Git do most of the work -- ignore files that git ignores
     git ls-files | while read f; do
         case $f in
+        # Ignore any build artifacts
+        build/* | target/* ) ;;
         # Ignore images in git
         *.jpg | *.png | *.svg ) ;;
         # Ignore boilerplate in git
