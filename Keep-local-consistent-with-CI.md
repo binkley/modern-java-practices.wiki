@@ -132,3 +132,8 @@ $ earthly ls
    ```
    gh extension install https://github.com/nektos/gh-act
    ```
+* Newer versions of the `gh` tool support the `gh extension browse" command to
+  look through what extensions are available to you.
+  For example, last I checked ["gh-dash"](https://github.com/dlvhdr/gh-dash)
+  was the first listed, and provides an attractive full-screen app for working
+  with GitHub from your terminal.
