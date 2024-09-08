@@ -162,6 +162,10 @@ The setup for this example looks like:
 > the `--secret` command-line option.
 > The `build-as-ci-does.sh` helper script in this project is an example.
 
+> [!NOTE]
+> An alternative to a dedicated build script is a _shell alias_ such as `alias
+> earthly='earthly --secret=OWASP_NVD_API_KEY`.
+
 ## Private information in images
 
 You may find that you have images in your code repository that provides
