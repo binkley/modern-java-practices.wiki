@@ -41,6 +41,9 @@ Your decision might depend on what merge conflicts you encounter.
   to reproduce or explore locally a CI problem. The script should match the 
   actions your CI takes on pushes (this project uses GitHub actions).
 
+  It is smart enough to check if you have `gh act` available, and run your
+  workflows locally, otherwise directly call `earthly`.
+
   An example is adding new artifacts to save in CI:
   1. Update `Earthfile` to save the new artifacts (`SAVE ARTIFACT` command).
   2. Remove completely the local `build/` (Gradle) or `target/`) directories.
