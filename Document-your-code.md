@@ -241,7 +241,7 @@ The outputs for this project:
   <dt>HTML</dt>
   <dd>
     <ul>
-      <li>Main code &mdash; <code>./target/apidocs/index.html</code></li>
+      <li>Main code &mdash; <code>./target/reports/apidocs/index.html</code></li>
       <li>Unit test code &mdash;
         <code>./target/testapidocs/index.html</code></li>
     </ul>
@@ -281,7 +281,7 @@ Adjusting for Gradle is straight-forward:
         with:
           name: javadoc-html-main
           if-no-files-found: error
-          path: target/apidocs/
+          path: target/reports/apidocs/
 
       - name: Save Javadoc HTML Jar for main
         uses: actions/upload-artifact@v4
