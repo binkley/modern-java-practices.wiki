@@ -108,6 +108,9 @@ passwords, sensitive user information, etc.
 This project uses the `OWASP_NVD_API_KEY` as an example to both illustrate
 safe passing of secrets to local and CI builds, and how a containerized build
 (Earthly) can help you with this.
+This is _worth your time_ to study and **get right**:
+One example bad outcome from doing it wrong is to _save secrets into the
+Earthly image for your build_.
 
 For Earthly and GitHub, some helpful documentation:
 - https://docs.earthly.dev/docs/guides/best-practices#use-secret-not-args-to-pass-secrets-to-the-build
