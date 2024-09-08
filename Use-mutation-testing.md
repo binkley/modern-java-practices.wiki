@@ -49,6 +49,9 @@ This project provides the PIT report as part of Maven's project report.
   `<project root>/build/reports/pitest/` (Gradle) or
   `<project root>/target/pit-reports/` (Maven) path.
   The path shown in a Docker build is relative to the interior of the container
+* You can _temporarily_ disable mutation testing via `-Dpitest.skip=true` for
+  Maven (the Gradle plugin does not support this), for example while debugging
+  your build script.
 
 ## Going further
 
