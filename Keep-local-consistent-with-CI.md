@@ -112,16 +112,6 @@ $ earthly ls
 > <br/>
 > (but see https://github.com/earthly/earthly/issues/4065.)
 
-### Gradle
-
-It is helpful that your `batect.yml` calls Gradle with the `--no-daemon` flag:
-
-* There is no point in spinning up a daemon for a Docker ephemeral container;
-  but it is harmless either way
-* If you encounter troubles, run locally `./gradlew --stop` to kill any local
-  daemons: This indicates a _bug_, and "stop" is a workaround.
-  See [a suggestion of a better approach](https://github.com/batect/batect/issues/680#issuecomment-719821099)
-
 ## Tips
 
 * Earthly has its own caching strategies that apply to your build (such as
