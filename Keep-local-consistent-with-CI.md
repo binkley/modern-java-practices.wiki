@@ -44,8 +44,8 @@ tools that greatly help:
   If you like programming your build with Gradle, you may appreciate
   programming your pipeline in Dagger.<br>
 * For GitHub Actions, you may find a tool like
-  [`act`](https://nektosact.com/introduction.html) useful for locally trying
-  your CI before you push `.github/workflows` changes.
+  [`act`](https://nektosact.com/) useful to try your CI locally before pushing
+  `.github/workflows` changes.
 
 > [!NOTE]
 > For a long while, this project relied on [Batect](https://batect.dev/).
