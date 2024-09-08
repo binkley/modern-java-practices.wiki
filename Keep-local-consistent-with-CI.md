@@ -126,3 +126,9 @@ $ earthly ls
 * You may need to add a [`PROJECT`
   line](https://docs.earthly.dev/docs/earthfile#project) to the top of your
   `Earthly` file; this helps messages and integrations identify your project.
+* If you use the [`gh` CLI tool for GitHub](https://cli.github.com/), you can
+  go even further with the [act](https://nektosact.com/introduction.html) tool
+  to run GitHub workflows locally:
+   ```
+   gh extension install https://github.com/nektos/gh-act
+   ```
