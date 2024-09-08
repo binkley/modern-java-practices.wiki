@@ -73,14 +73,20 @@ Configure your local CI in [`Earthfile`](./Earthfile) with suitable tasks.
 For this project, there are example commands:
 
 ```shell
-$ earthly ls
-+base
-+build
-+build-with-gradle
-+build-with-maven
-+run
-+run-with-gradle
-+run-with-maven
+$ earthly doc
+TARGETS:
+  +build-with-gradle
+      build-with-gradle builds and tests with Gradle, and saves the build/ directory
+  +run-with-gradle
+      run-with-gradle runs the demo program with Gradle, building if needed
+  +build-with-maven
+      build-with-maven builds and tests with Maven, and saves the target/ directory
+  +run-with-maven
+      run-with-maven runs the demo program with Maven, building if needed
+  +build
+      build executes both +build-with-gradle and +build-with-maven targets
+  +run
+      run executes both +run-with-gradle and +run-with-maven targets
 ```
 
 > [!TIP]
@@ -114,6 +120,11 @@ $ earthly ls
 
 ## Tips
 
+* If the build breaks in Earthly, but works locally, you can debug the
+  container at the `RUN` step that failed by using
+   ```shell
+   $ earthly --interactive [and other options like --secret] +your-target
+   ```
 * Earthly has its own caching strategies that apply to your build (such as
   Gradle or Maven dependency downloads) based around Docker layers.
   See [_Advanced local
@@ -129,8 +140,8 @@ $ earthly ls
 * If you use the [`gh` CLI tool for GitHub](https://cli.github.com/), you can
   go even further with the [act](https://nektosact.com/introduction.html) tool
   to run GitHub workflows locally:
-   ```
-   gh extension install https://github.com/nektos/gh-act
+   ```shell
+   $ gh extension install https://github.com/nektos/gh-act
    ```
 * Newer versions of the `gh` tool support the `gh extension browse" command to
   look through what extensions are available to you.
