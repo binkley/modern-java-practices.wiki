@@ -243,7 +243,7 @@ The outputs for this project:
     <ul>
       <li>Main code &mdash; <code>./target/reports/apidocs/index.html</code></li>
       <li>Unit test code &mdash;
-        <code>./target/testapidocs/index.html</code></li>
+        <code>./target/reports/testapidocs/index.html</code></li>
     </ul>
   </dd>
 
@@ -295,7 +295,7 @@ Adjusting for Gradle is straight-forward:
         with:
           name: javadoc-html-unittests
           if-no-files-found: error
-          path: target/testapidocs/
+          path: target/reports/testapidocs/
 
       - name: Save Javadoc HTML Jar for unit tests
         uses: actions/upload-artifact@v4
