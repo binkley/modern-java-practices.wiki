@@ -333,6 +333,8 @@ Some shortcuts to speed up the red-green-refactor cycle:
 * The equivalent Maven approach for controlling the definition of "new" is to
   use [_Version number
   rules_](https://www.mojohaus.org/versions-maven-plugin/version-rules.html).
+  And see [_Ignore a specific version suffix in version
+  updates_](https://www.mojohaus.org/versions/versions-maven-plugin/examples/display-dependency-updates.html).
 * With the Gradle plugin, you can program your build to fail if dependencies are
   outdated. Read at
   [_Configuration option to fail build if stuff is out of
