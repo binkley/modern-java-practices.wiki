@@ -189,7 +189,7 @@ $ ./mvnw versions:display-property-updates  # Just lists proposed updates
 ### Gradle
 
 This project keeps version numbers for dependencies in
-[`gradle/libs.versions.toml`](https://github.com/binkley/modern-java-practices/blob/master/gradle/libs.versions.toml`)
+[`gradle/libs.versions.toml`](https://github.com/binkley/modern-java-practices/blob/master/gradle/libs.versions.toml)
 following [Gradle
 recommendations](https://docs.gradle.org/current/userguide/platforms.html).
 
